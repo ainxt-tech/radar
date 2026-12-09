@@ -5,6 +5,9 @@
 var $ = function (i) { return document.getElementById(i); };
 var LV = { 4: 'عاجل', 3: 'مهم جداً', 2: 'مهم', 1: 'عادي' };
 var CATS = ['الكل', 'الذكاء الاصطناعي', 'الهواتف والأجهزة', 'الأمن السيبراني', 'البرمجيات والتطبيقات', 'الشركات الناشئة', 'الألعاب', 'الفضاء والعلوم', 'السيارات الكهربائية'];
+CATS = CATS.concat(["الروبوتات", "إنترنت الأشياء", "الحوسبة الكمية", "أشباه الموصلات", "الحوسبة السحابية", "الطاقة والمناخ", "التقنيات الطبية والحيوية", "التقنيات التعليمية", "الواقع الممتد", "الشبكات والاتصالات", "التقنيات المالية", "المصادر المفتوحة", "الأتمتة الصناعية", "وكلاء الذكاء الاصطناعي", "المدن الذكية", "التقنيات الزراعية"]);
+var TERMS = {"الذكاء الاصطناعي":"artificial intelligence|AI|machine learning","الأمن السيبراني":"cybersecurity|infosec|malware","الروبوتات": "robotics|humanoid|robot\\b|روبوت|机器人|ロボット", "إنترنت الأشياء": "internet of things|\\bIoT\\b|smart sensor|إنترنت الأشياء|物联网", "الحوسبة الكمية": "quantum|qubit|كمية|量子", "أشباه الموصلات": "semiconductor|chipmaking|microchip|أشباه الموصلات|半导体", "الحوسبة السحابية": "cloud computing|kubernetes|data center|الحوسبة السحابية", "الطاقة والمناخ": "renewable energy|clean energy|climate tech|الطاقة النظيفة", "التقنيات الطبية والحيوية": "biotech|medical device|genomics|تقنيات طبية", "التقنيات التعليمية": "edtech|educational technology|تقنيات التعليم", "الواقع الممتد": "augmented reality|virtual reality|mixed reality|الواقع الافتراضي", "الشبكات والاتصالات": "\\b5G\\b|\\b6G\\b|telecom|الاتصالات", "التقنيات المالية": "fintech|digital payment|التقنيات المالية", "المصادر المفتوحة": "open.source|مفتوح المصدر", "الأتمتة الصناعية": "industrial automation|smart factory|الأتمتة", "وكلاء الذكاء الاصطناعي": "agentic AI|AI agents?|وكلاء الذكاء", "المدن الذكية": "smart cit|المدن الذكية", "التقنيات الزراعية": "agritech|precision agriculture|تقنيات زراعية"};
+function matches(i,q){var h=hay(i);return !q || h.includes(q.toLowerCase()) || Object.keys(TERMS).some(function(t){return t.includes(q) && q.length>2 && new RegExp(TERMS[t],"i").test(h);});}
 var REGIONS = { gulf: 'الخليج', asia: 'آسيا', europe: 'أوروبا', america: 'أمريكا', africa: 'أفريقيا', other: 'أخرى' };
 var DEV = ['model', 'repo', 'release', 'paper', 'tool'];
 var KEY = { saved: 'radar-saved-v2', theme: 'radar-theme', set: 'radar-settings-v1' };
@@ -33,7 +36,7 @@ function origin(c) { c = String(c || '').toUpperCase(); return c === 'CN' ? 'ص�
 function tm(i) { var t = Date.parse(i.ts || i.fs); return isNaN(t) ? 0 : t; }
 function ref() { var t = Date.parse(S.updated); return isNaN(t) ? Date.now() : t; }
 function isNew(i) { var t = Date.parse(i.fs); return !isNaN(t) && ref() - t < 36 * 36e5; }
-function hay(i) { return (i.title + ' ' + i.summary + ' ' + i.source + ' ' + i.cat + ' ' + i.company).toLowerCase(); }
+function hay(i) { return (i.title + ' ' + i.summary + ' ' + i.source + ' ' + i.cat + ' ' + i.company + ' ' + (i.tags||[]).join(' ')).toLowerCase(); }
 function key(i) { return i.url.replace(/[#?].*$/, '').replace(/\/$/, '').toLowerCase(); }
 
 /* ---------- توحيد البيانات: بنية news.json ---------- */
@@ -46,7 +49,7 @@ function norm(r) {
   return { id: String(r.id || u), title: t, summary: String(r.summary || '').trim(), url: u, source: String(r.source || '').trim() || new URL(u).hostname,
     country: String(r.country || ''), region: REGIONS[r.region] ? r.region : 'other', cat: c, level: Math.min(4, Math.max(1, +r.level || 1)), n: Math.max(1, +r.n || 1),
     also: (Array.isArray(r.also) ? r.also : []).map(function (a) { return { source: String((a && a.source) || ''), url: safeUrl(a && a.url) }; }).filter(function (a) { return a.source; }).slice(0, 4),
-    kind: k, company: String(r.company || ''), ts: String(r.ts || ''), fs: String(r.fs || ''), off: !!r.off, sub: String(r.sub || ''),
+    tags: Array.isArray(r.tags)?r.tags:[], kind: k, company: String(r.company || ''), ts: String(r.ts || ''), fs: String(r.fs || ''), off: !!r.off, sub: String(r.sub || ''),
     lg: String(r.lg || ''), st: nu(r.st), fk: nu(r.fk), gr: nu(r.gr), dl: nu(r.dl), prev: String(r.prev || ''), ver: String(r.ver || ''),
     sp: (Array.isArray(r.sp) ? r.sp : []).map(Number).filter(isFinite).slice(0, 30) };
 }
@@ -71,14 +74,14 @@ function spark(sp) {
 function extractive(it) { var t = (it.summary || it.title).split(/(?<=[.!؟?])\s+/).filter(function (x) { return x.length > 20; }).slice(0, 4); return t.length ? t : [it.summary || it.title]; }
 function card(it, inSaved, img) {
   var c = el('article', 'card'), m = el('div', 'meta');
-  if (img) c.appendChild(thumb(it.cat));
+  if (img && it.kind === 'news') { c.classList.add('compact-news'); c.appendChild(thumb(it.cat)); } else if (it.kind === 'news') { c.classList.add('compact-news'); c.appendChild(thumb(it.cat)); }
   m.appendChild(el('span', 'tag', it.cat));
   if (it.kind === 'model') { var o = origin(it.country); if (o) m.appendChild(el('span', 'tag org', o)); }
   if (isNew(it)) m.appendChild(el('span', 'badge new', 'جديد'));
   if (it.level >= 3) m.appendChild(el('span', 'badge' + (it.level === 4 ? ' hot' : ''), LV[it.level]));
-  if (it.kind === 'news') { if (it.n > 1) m.appendChild(el('span', 'badge conf', 'مؤكد بـ ' + num(it.n) + ' مصادر')); else if (it.level >= 3 && !it.off) m.appendChild(el('span', 'badge unc', 'غير مؤكد')); }
+  if (it.kind === 'news') { if (it.n > 1) m.appendChild(el('span', 'badge conf', 'ورد في ' + num(it.n) + ' مصادر')); else if (it.level >= 3 && !it.off) m.appendChild(el('span', 'badge unc', 'مصدر واحد')); }
   var d = fmtDate(it.ts || it.fs); if (d) m.appendChild(el('span', 'dt', d));
-  c.appendChild(m); c.appendChild(el('h2', null, it.title)); if (it.summary) c.appendChild(el('p', 'sum', it.summary));
+  c.appendChild(m); var title=el('h2',null,it.title); title.dir='auto'; c.appendChild(title); if(it.summary){var p=el('p','sum',it.summary);p.dir='auto';c.appendChild(p);}
   if (it.kind === 'release' && it.ver) { var v = el('div', 'ver'); if (it.prev) { v.appendChild(el('span', null, it.prev)); v.appendChild(el('i', null, '←')); } v.appendChild(el('span', null, it.ver)); c.appendChild(v); }
   if (it.kind === 'repo' || it.kind === 'model') {
     var nm = el('div', 'nums');
@@ -150,52 +153,30 @@ function side() {
   s.appendChild(sidePanel('إصدارات جديدة', ofKind('release').sort(function (a, b) { return tm(b) - tm(a); }).slice(0, 4), function (i) { return i.ver ? (i.prev ? i.prev + ' ← ' : '') + i.ver : fmtDate(i.ts || i.fs); }, 'releases'));
   return s;
 }
-P.home = function (v) {
-  var items = S.items.filter(allowed), day = ref() - 864e5, w = el('div', 'home');
-  var hero = el('section', 'brand-hero');
-  var heroCopy = el('div', 'brand-hero-copy');
-  heroCopy.appendChild(el('span', 'brand-kicker', 'TECH HORIZONS  ·  من ai.nxt'));
-  var heroTitle = el('h1', 'brand-title'); heroTitle.appendChild(document.createTextNode('ai')); heroTitle.appendChild(el('span', 'brand-dot', '.')); heroTitle.appendChild(document.createTextNode('nxt')); heroCopy.appendChild(heroTitle);
-  heroCopy.appendChild(el('h2', 'brand-tagline', 'مساعدك الذكي للمستقبل'));
-  heroCopy.appendChild(el('p', 'brand-intro', 'نرصد لك نبض التقنية والذكاء الاصطناعي حول العالم؛ أخبار موثوقة، نماذج صاعدة، مشاريع مفتوحة، وإصدارات تستحق المتابعة.'));
-  var heroActions = el('div', 'brand-actions');
-  var explore = el('a', 'btn primary', 'استكشف الآفاق'); explore.href = '#/news'; heroActions.appendChild(explore);
-  var aiLink = el('a', 'btn brand-outline', 'اكتشف الذكاء الاصطناعي'); aiLink.href = '#/ai'; heroActions.appendChild(aiLink);
-  heroCopy.appendChild(heroActions);
-  var heroMarks = el('div', 'brand-marks');
-  [['شبكة عصبية','نلتقط الإشارات'],['مسارات طاقة','نربط التطورات'],['مدار مستمر','نراقب المستقبل']].forEach(function (x) { var m = el('div','brand-mark'); m.appendChild(el('b',null,x[0])); m.appendChild(el('small',null,x[1])); heroMarks.appendChild(m); });
-  hero.appendChild(heroCopy); hero.appendChild(heroMarks); w.appendChild(hero);
-  var hot = ofKind('news').filter(function (i) { return i.level === 4; }).sort(function (a, b) { return tm(b) - tm(a); }).slice(0, 8);
-  if (hot.length) w.appendChild(ticker(hot));
-  var disc = items.filter(isNew).sort(function (a, b) { return b.level - a.level || tm(b) - tm(a); });
-  var st = el('div', 'stats');
-  [['أخبار 24 ساعة', ofKind('news').filter(function (i) { return tm(i) >= day; }).length, 'news'], ['اكتشافات', disc.length, 'disc'], ['مستودعات', ofKind('repo').length, 'repo'], ['نماذج', ofKind('model').length, 'model'], ['إصدارات', ofKind('release').length, 'rel', 'dk']]
-    .forEach(function (x) { var d = el('div', 'stat' + (x[3] ? ' ' + x[3] : '')), ic = el('div', 'si'), tx = el('div'); ic.appendChild(ico(SI[x[2]])); d.appendChild(ic); tx.appendChild(el('b', null, num(x[1]))); tx.appendChild(el('span', null, x[0])); d.appendChild(tx); st.appendChild(d); });
-  w.appendChild(st);
-  var gr = el('div', 'home-grid'), main = el('div', 'hmain');
-  var cc = {}; items.forEach(function (i) { if (i.company) cc[i.company] = (cc[i.company] || 0) + 1; });
-  var top = Object.keys(cc).sort(function (a, b) { return cc[b] - cc[a]; }).slice(0, 8);
-  if (top.length) { var s = el('section', 'sec'); s.appendChild(el('h2', null, 'الشركات الأكثر حضوراً')); var r = el('div', 'cos'); top.forEach(function (c) { var x = el('span', 'co', c); x.appendChild(el('b', null, num(cc[c]))); r.appendChild(x); }); s.appendChild(r); main.appendChild(s); }
-  main.appendChild(section('اكتشافات اليوم', 'عناصر ظهرت لأول مرة في قاعدة آفاق التقنية خلال 36 ساعة', disc.slice(0, 6), null));
-  main.appendChild(section('أهم الأخبار', 'مرتبة بدرجة الأهمية ثم الأحدث', ofKind('news').sort(function (a, b) { return b.level - a.level || tm(b) - tm(a); }).slice(0, 6), 'news'));
-  gr.appendChild(main); gr.appendChild(side()); w.appendChild(gr); v.appendChild(w);
-};
-
+function topicImage(cat){var k=/روبوت|أتمتة/.test(cat)?'robot':/أمن|خصوصية/.test(cat)?'security':/إنترنت|شبكات|مدن|سحاب/.test(cat)?'network':/فضاء|علوم|كمية|طبية/.test(cat)?'science':/طاقة|زراع|سيارات/.test(cat)?'energy':/هواتف|أجهزة|واقع/.test(cat)?'device':/برمج|مصادر|تعليم|ألعاب/.test(cat)?'dev':'ai';var im=el('img','editorial-image');var photos={robot:'1485827404703-89b55fcc595e',security:'1558494949-ef010cbdcc31',network:'1519608487953-e999c86e7455',science:'1532094349884-543bc11b234d',energy:'1509391366360-2e959784a276',device:'1511707171634-5f897ff02aa9',dev:'1498050108023-c5249f4df085',ai:'1518770660439-4636190af475'};im.src='https://images.unsplash.com/photo-'+photos[k]+'?w=640&h=360&fit=crop&auto=format&q=75';im.referrerPolicy='no-referrer';im.onerror=function(){im.onerror=null;im.src='assets/topic-'+k+'.svg';};im.alt='';im.loading='lazy';im.width=640;im.height=320;return im;}
+function resetNews(){S.cat='الكل';S.lv=0;S.rg='';S.sr='';S.pd='';S.so='new';S.q='';$('q').value='';}
+function topicGrid(short){var g=el('div','topic-grid');var cats=short?['الذكاء الاصطناعي','الروبوتات','إنترنت الأشياء','الأمن السيبراني','الهواتف والأجهزة','الفضاء والعلوم']:CATS.slice(1);cats.forEach(function(t){var b=btn('','topic',function(){resetNews();S.cat=t;location.hash='#/news';if(S.tab==='news')render();});b.appendChild(topicImage(t));b.appendChild(el('span',null,t));g.appendChild(b);});return g;}
+function ranked(a,b){return b.level-a.level || tm(b)-tm(a);}
+function pageLink(label,route){var a=el('a','btn',label);a.href='#/'+route;return a;}
+P.home=function(v){var h=el('section','welcome editorial-hero');var im=el('img','hero-photo');im.src='assets/horizon.webp';im.alt='يد آلية تحمل الكرة الأرضية';h.appendChild(im);var copy=el('div','hero-copy');copy.appendChild(el('h1',null,'العالم يتطور... كن جزءًا من المستقبل'));copy.appendChild(el('p',null,'أخبار التقنية والعلوم والابتكارات والأدوات الرقمية من مختلف أنحاء العالم.'));copy.appendChild(pageLink('تصفّح أخبار التقنية','news'));h.appendChild(copy);v.appendChild(h);var news=ofKind('news').sort(ranked);v.appendChild(section('أبرز أحداث اليوم','مختارات بحسب الأهمية في آخر تحديث متاح',news.slice(0,3),'news'));var t=el('section','sec');var head=el('div','sec-h');head.appendChild(el('h2',null,'اكتشف عالم التقنية'));head.appendChild(pageLink('جميع المجالات','explore'));t.appendChild(head);t.appendChild(topicGrid(true));v.appendChild(t);v.appendChild(section('أحدث الأخبار التقنية','',ofKind('news').sort(function(a,b){return tm(b)-tm(a);}).slice(0,6),'news'));[['أدوات وتطبيقات','tool','tools'],['أبحاث وابتكارات','paper','papers']].forEach(function(x){v.appendChild(section(x[0],'',ofKind(x[1]).slice(0,3),x[2]));});var extra=el('section','sec extra-links');extra.appendChild(el('h2',null,'اكتشافات أخرى'));[['مشاريع مفتوحة المصدر','github'],['نماذج الذكاء الاصطناعي','ai'],['تحديثات البرامج والمنتجات','releases'],['موجز الأخبار','report']].forEach(function(x){extra.appendChild(pageLink(x[0],x[1]));});v.appendChild(extra);var geo=el('section','sec');geo.appendChild(el('h2',null,'التقنية حول العالم'));var row=el('div','extra-links');[['سلطنة عمان','OM'],['الخليج','gulf'],['آسيا','asia'],['أوروبا','europe'],['أمريكا','america'],['أفريقيا','africa']].forEach(function(x){row.appendChild(btn(x[0],'',function(){resetNews();S.rg=x[1];location.hash='#/news';}));});geo.appendChild(row);v.appendChild(geo);};
+P.explore=function(v){v.appendChild(el('h1',null,'المجالات التقنية'));v.appendChild(topicGrid(false));};
+function discovery(v,k,title){v.appendChild(el('h1',null,title));var a=S.items.filter(function(i){return allowed(i)&&(!k||i.kind===k)&&matches(i,S.q.trim());}).sort(ranked);if(!a.length)v.appendChild(stateBox('لا نتائج','جرّب كلمة أخرى.'));v.appendChild(grid(a.slice(0,S.lim)));if(a.length>S.lim)v.appendChild(btn('عرض المزيد','',function(){S.lim+=12;render();}));}
+P.tools=function(v){discovery(v,'tool','أدوات وتطبيقات');};P.papers=function(v){discovery(v,'paper','أبحاث وابتكارات');};P.search=function(v){discovery(v,'','نتائج البحث الشامل');};
 /* ---------- الأخبار ---------- */
 function newsList() {
   var q = S.q.trim().toLowerCase(), r = ref(), per = { '24': 864e5, '3': 3 * 864e5, '7': 7 * 864e5 }[S.pd];
   var a = ofKind('news').filter(function (i) {
-    if (S.cat !== 'الكل' && i.cat !== S.cat) return false; if (S.lv && i.level < S.lv) return false; if (S.rg && i.region !== S.rg) return false;
-    if (S.sr && i.source !== S.sr) return false; if (per && r - tm(i) > per) return false; return !q || hay(i).indexOf(q) > -1; });
+    if (S.cat !== 'الكل' && i.cat !== S.cat && !i.tags.includes(S.cat)) return false; if (S.lv && i.level < S.lv) return false; if (S.rg && (S.rg==='OM'?i.country!=='OM':i.region !== S.rg)) return false;
+    if (S.sr && i.source !== S.sr) return false; if (per && r - tm(i) > per) return false; return matches(i,q); });
   var f = { 'new': function (x, y) { return tm(y) - tm(x); }, imp: function (x, y) { return y.level - x.level || tm(y) - tm(x); }, conf: function (x, y) { return y.n - x.n || tm(y) - tm(x); } }[S.so];
   return a.sort(f);
 }
 function newsFilters(box) {
-  box.appendChild(chipsRow(CATS.map(function (c) { return [c, c]; }), S.cat, function (c) { S.cat = c; S.lim = 12; render(); }));
+  box.appendChild(el('h1',null,'أخبار التقنية')); box.appendChild(sel('المجال التقني',S.cat,CATS.map(function(c){return [c,c];}),function(c){S.cat=c;S.lim=12;render();}));
   var srcs = {}; ofKind('news').forEach(function (i) { srcs[i.source] = 1; });
   var r = el('div', 'sels');
   r.appendChild(sel('الأهمية', S.lv, [[0, 'الكل'], [2, 'مهم فأعلى'], [3, 'مهم جداً فأعلى'], [4, 'عاجل فقط']], function (x) { S.lv = +x; S.lim = 12; render(); }));
-  r.appendChild(sel('المنطقة', S.rg, [['', 'الكل']].concat(Object.keys(REGIONS).map(function (k) { return [k, REGIONS[k]]; })), function (x) { S.rg = x; S.lim = 12; render(); }));
+  r.appendChild(sel('المنطقة', S.rg, [['', 'جميع المناطق'],['OM','سلطنة عمان']].concat(Object.keys(REGIONS).map(function (k) { return [k, REGIONS[k]]; })), function (x) { S.rg = x; S.lim = 12; render(); }));
   r.appendChild(sel('المصدر', S.sr, [['', 'الكل']].concat(Object.keys(srcs).sort().map(function (k) { return [k, k]; })), function (x) { S.sr = x; S.lim = 12; render(); }));
   r.appendChild(sel('الفترة', S.pd, [['', 'الكل'], ['24', 'آخر 24 ساعة'], ['3', 'آخر 3 أيام'], ['7', 'آخر أسبوع']], function (x) { S.pd = x; S.lim = 12; render(); }));
   r.appendChild(sel('الترتيب', S.so, [['new', 'الأحدث'], ['imp', 'الأهم'], ['conf', 'الأكثر تأكيداً']], function (x) { S.so = x; render(); }));
@@ -204,7 +185,7 @@ function newsFilters(box) {
 P.news = function (v) {
   var all = newsList();
   if (!all.length) { v.appendChild(stateBox('لا نتائج مطابقة', 'جرّب كلمات أخرى أو غيّر الفلاتر.', btn('مسح الفلاتر', 'primary', function () { S.cat = 'الكل'; S.lv = 0; S.rg = ''; S.sr = ''; S.pd = ''; S.q = ''; $('q').value = ''; render(); }))); return; }
-  v.appendChild(grid(all.slice(0, S.lim), false));
+  v.appendChild(grid(all.slice(0, S.lim), false, true));
   if (all.length > S.lim) { var m = el('button', 'btn more', 'تحميل المزيد (' + num(all.length - S.lim) + ')'); m.type = 'button'; m.addEventListener('click', function () { S.lim += 12; render(); }); v.appendChild(m); }
 };
 
@@ -316,7 +297,7 @@ P.saved = function (v) {
 };
 
 /* ---------- العرض والتوجيه ---------- */
-var ROUTES = ['home', 'news', 'ai', 'github', 'releases', 'companies', 'report', 'saved', 'settings'];
+var ROUTES = ['explore','tools','papers','search','home', 'news', 'ai', 'github', 'releases', 'companies', 'report', 'saved', 'settings'];
 var SEARCH_ON = { home: 1, news: 1, ai: 1, github: 1, releases: 1, saved: 1 };
 var PH = { home: 'ابحث في الأخبار: شركة، منتج، مشروع…', news: 'ابحث في الأخبار…', ai: 'ابحث في الذكاء الاصطناعي…', github: 'ابحث في المستودعات…', releases: 'ابحث في الإصدارات…', saved: 'ابحث في المحفوظات…' };
 function route() { var m = (location.hash || '').match(/^#\/([a-z]+)/); S.tab = m && ROUTES.indexOf(m[1]) > -1 ? m[1] : 'home'; }
@@ -328,9 +309,9 @@ function banner() {
 function render() {
   var t = S.tab;
   [].forEach.call(document.querySelectorAll('[data-r]'), function (a) { if (a.getAttribute('data-r') === t) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  $('searchRow').classList.toggle('hide', !SEARCH_ON[t]); $('q').placeholder = PH[t] || '';
+  $('searchRow').classList.toggle('hide', false); $('q').placeholder = 'ابحث عن خبر أو تطبيق أو ابتكار…';
   var f = $('filters'); f.textContent = ''; if (t === 'news') newsFilters(f);
-  $('stamp').textContent = S.updated ? 'آخر تحديث: ' + fmtTime(S.updated) : '';
+  $('stamp').hidden = t!=='news'; $('stamp').textContent = S.updated ? 'آخر تحديث: ' + fmtTime(S.updated) : '';
   var rb = $('refresh'); rb.disabled = S.loading; rb.firstChild.textContent = S.loading ? 'جارٍ التحديث…' : 'تحديث';
   var v = $('view'); v.textContent = '';
   if (location.protocol === 'file:') { $('banner').textContent = ''; v.appendChild(stateBox('لا يمكن فتح آفاق التقنية من ملف محلي', 'المتصفح يمنع قراءة news.json عند الفتح من file://. شغّل الأمر python -m http.server داخل مجلد المشروع ثم افتح http://localhost:8000')); return; }
@@ -354,17 +335,14 @@ function schedule() { clearInterval(timer); if (S.set.interval > 0 && location.p
 function applyTheme(t) { if (t === 'dark' || t === 'light') { document.documentElement.setAttribute('data-theme', t); var m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === 'dark' ? '#1B232B' : '#FFFFFF'; } }
 
 /* ---------- الأحداث ---------- */
-function doSearch() { S.q = $('q').value; S.lim = 12; if (S.tab === 'home' && S.q.trim()) { location.hash = '#/news'; return; } render(); }
+function doSearch() { S.q = $('q').value; S.lim=12; if(S.tab!=='search'){location.hash='#/search';return;} render(); }
 $('go').addEventListener('click', doSearch);
 $('q').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); doSearch(); } });
 $('q').addEventListener('input', function () { if (!this.value && S.q) { S.q = ''; render(); } });
 $('refresh').addEventListener('click', function () { refresh(); });
 $('theme').addEventListener('click', function () { var n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'; applyTheme(n); store(KEY.theme, n); });
 var more = $('more'), moreBtn = $('moreBtn');
-function closeMore() { more.hidden = true; moreBtn.setAttribute('aria-expanded', 'false'); }
-moreBtn.addEventListener('click', function () { var o = more.hidden; more.hidden = !o; moreBtn.setAttribute('aria-expanded', String(o)); });
-more.addEventListener('click', function (e) { if (e.target.closest('a')) closeMore(); });
-document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMore(); });
+function closeMore() {}
 window.addEventListener('hashchange', function () { closeMore(); route(); S.lim = 12; render(); window.scrollTo(0, 0); $('view').focus({ preventScroll: true }); });
 
 

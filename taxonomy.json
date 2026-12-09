@@ -1,0 +1,66 @@
+{
+  "robot": [
+    "الروبوتات",
+    "robotics|humanoid|robot\\b|روبوت|机器人|ロボット"
+  ],
+  "iot": [
+    "إنترنت الأشياء",
+    "internet of things|\\bIoT\\b|smart sensor|إنترنت الأشياء|物联网"
+  ],
+  "quantum": [
+    "الحوسبة الكمية",
+    "quantum|qubit|كمية|量子"
+  ],
+  "chip": [
+    "أشباه الموصلات",
+    "semiconductor|chipmaking|microchip|أشباه الموصلات|半导体"
+  ],
+  "cloud": [
+    "الحوسبة السحابية",
+    "cloud computing|kubernetes|data center|الحوسبة السحابية"
+  ],
+  "energy": [
+    "الطاقة والمناخ",
+    "renewable energy|clean energy|climate tech|الطاقة النظيفة"
+  ],
+  "bio": [
+    "التقنيات الطبية والحيوية",
+    "biotech|medical device|genomics|تقنيات طبية"
+  ],
+  "edu": [
+    "التقنيات التعليمية",
+    "edtech|educational technology|تقنيات التعليم"
+  ],
+  "xr": [
+    "الواقع الممتد",
+    "augmented reality|virtual reality|mixed reality|الواقع الافتراضي"
+  ],
+  "net": [
+    "الشبكات والاتصالات",
+    "\\b5G\\b|\\b6G\\b|telecom|الاتصالات"
+  ],
+  "fin": [
+    "التقنيات المالية",
+    "fintech|digital payment|التقنيات المالية"
+  ],
+  "open": [
+    "المصادر المفتوحة",
+    "open.source|مفتوح المصدر"
+  ],
+  "auto": [
+    "الأتمتة الصناعية",
+    "industrial automation|smart factory|الأتمتة"
+  ],
+  "agent": [
+    "وكلاء الذكاء الاصطناعي",
+    "agentic AI|AI agents?|وكلاء الذكاء"
+  ],
+  "city": [
+    "المدن الذكية",
+    "smart cit|المدن الذكية"
+  ],
+  "agri": [
+    "التقنيات الزراعية",
+    "agritech|precision agriculture|تقنيات زراعية"
+  ]
+}

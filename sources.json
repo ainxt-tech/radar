@@ -13,7 +13,8 @@
           "cat": "ai",
           "lang": "ar",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "tech-wd",
@@ -23,8 +24,9 @@
           "country": "",
           "cat": "sw",
           "lang": "ar",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "wamda",
@@ -35,7 +37,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "gulfbusiness",
@@ -46,7 +49,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "tahawul",
@@ -56,8 +60,9 @@
           "country": "AE",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "khaleejtimes",
@@ -68,8 +73,9 @@
           "cat": "sw",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "thenational",
@@ -80,8 +86,9 @@
           "cat": "sw",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "arabnews",
@@ -93,7 +100,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "timesofoman",
@@ -104,8 +112,9 @@
           "cat": "sw",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "muscatdaily",
@@ -117,7 +126,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "aljazeera-en",
@@ -128,8 +138,9 @@
           "cat": "sw",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "menabytes",
@@ -139,8 +150,9 @@
           "country": "",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "magnitt",
@@ -151,7 +163,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "zawya",
@@ -163,7 +176,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "arabianbusiness",
@@ -175,7 +189,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 405"
         },
         {
           "id": "gulfict",
@@ -186,7 +201,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "gccai",
@@ -196,8 +212,9 @@
           "country": "",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "omanobserver",
@@ -209,7 +226,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "ona",
@@ -221,7 +239,8 @@
           "lang": "ar",
           "tech": true,
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "fetch failed"
         },
         {
           "id": "mtcit",
@@ -232,7 +251,8 @@
           "cat": "sw",
           "lang": "ar",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "tra-om",
@@ -242,8 +262,9 @@
           "country": "OM",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "omantel",
@@ -254,7 +275,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "ooredoo-om",
@@ -265,7 +287,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "vodafone-om",
@@ -275,8 +298,9 @@
           "country": "OM",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "omanbroadband",
@@ -286,8 +310,9 @@
           "country": "OM",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "oia",
@@ -298,7 +323,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 500"
         },
         {
           "id": "omandatapark",
@@ -309,7 +335,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "fetch failed"
         },
         {
           "id": "spa",
@@ -321,7 +348,8 @@
           "lang": "ar",
           "tech": true,
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "mcit-sa",
@@ -332,7 +360,8 @@
           "cat": "sw",
           "lang": "ar",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "cst-sa",
@@ -343,7 +372,8 @@
           "cat": "sw",
           "lang": "ar",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "monshaat",
@@ -354,7 +384,8 @@
           "cat": "su",
           "lang": "ar",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "sdaia",
@@ -365,7 +396,8 @@
           "cat": "ai",
           "lang": "ar",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "stc",
@@ -376,7 +408,8 @@
           "cat": "sw",
           "lang": "ar",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "wam",
@@ -388,7 +421,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "ai-ae",
@@ -399,7 +433,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "tdra",
@@ -410,7 +445,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "hub71",
@@ -421,7 +457,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "g42",
@@ -432,7 +469,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "eand",
@@ -443,7 +481,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "qna",
@@ -455,7 +494,8 @@
           "lang": "ar",
           "tech": true,
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "peninsula-qa",
@@ -467,7 +507,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "gulf-times",
@@ -479,7 +520,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "mcit-qa",
@@ -490,7 +532,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "cra-qa",
@@ -501,7 +544,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "qstp",
@@ -512,7 +556,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "kuna",
@@ -524,7 +569,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "arabtimes-kw",
@@ -536,7 +582,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "kuwaittimes",
@@ -548,7 +595,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "citra",
@@ -559,7 +607,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "cait",
@@ -570,7 +619,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "bna",
@@ -582,7 +632,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "gdn",
@@ -594,7 +645,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "newsofbahrain",
@@ -605,8 +657,9 @@
           "cat": "sw",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "tra-bh",
@@ -617,7 +670,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "bahrainedb",
@@ -628,7 +682,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "bahrainfintechbay",
@@ -638,8 +693,20 @@
           "country": "BH",
           "cat": "su",
           "lang": "en",
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
+        },
+        {
+          "id": "aljazeera-ar",
+          "name": "الجزيرة",
+          "url": "https://www.aljazeera.net/aljazeerarss/ar.xml",
+          "type": "rss",
+          "cat": "sp",
+          "lang": "ar",
           "check": true,
-          "official": true
+          "enabled": false,
+          "tech": true
         }
       ]
     },
@@ -655,7 +722,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "ملف كبير جداً"
         },
         {
           "id": "pandaily",
@@ -665,8 +733,9 @@
           "country": "CN",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "syncedreview",
@@ -676,8 +745,9 @@
           "country": "CN",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "36kr",
@@ -688,7 +758,8 @@
           "cat": "su",
           "lang": "zh",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "ithome",
@@ -698,8 +769,9 @@
           "country": "CN",
           "cat": "sw",
           "lang": "zh",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "scmp-tech",
@@ -709,8 +781,9 @@
           "country": "HK",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "nikkei-asia",
@@ -722,7 +795,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "itmedia",
@@ -732,8 +806,9 @@
           "country": "JP",
           "cat": "sw",
           "lang": "ja",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "gigazine",
@@ -743,8 +818,9 @@
           "country": "JP",
           "cat": "sw",
           "lang": "ja",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "publickey",
@@ -754,8 +830,9 @@
           "country": "JP",
           "cat": "sw",
           "lang": "ja",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "bloter",
@@ -765,8 +842,9 @@
           "country": "KR",
           "cat": "sw",
           "lang": "ko",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "yonhap",
@@ -777,8 +855,9 @@
           "cat": "sw",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "analyticsindia",
@@ -788,8 +867,9 @@
           "country": "IN",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "inc42",
@@ -799,8 +879,9 @@
           "country": "IN",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "gadgets360",
@@ -811,7 +892,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "techinasia",
@@ -822,7 +904,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "e27",
@@ -832,8 +915,9 @@
           "country": "SG",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "itnews-au",
@@ -843,8 +927,9 @@
           "country": "AU",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "startupdaily",
@@ -854,8 +939,9 @@
           "country": "AU",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "kr-asia",
@@ -866,7 +952,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "impress-watch",
@@ -876,8 +963,9 @@
           "country": "JP",
           "cat": "ph",
           "lang": "ja",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "the-elec",
@@ -887,8 +975,9 @@
           "country": "KR",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "zdnet-kr",
@@ -898,8 +987,9 @@
           "country": "KR",
           "cat": "sw",
           "lang": "ko",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "etnews",
@@ -910,7 +1000,8 @@
           "cat": "sw",
           "lang": "ko",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "koreatechdesk",
@@ -920,8 +1011,9 @@
           "country": "KR",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "digitimes",
@@ -931,8 +1023,9 @@
           "country": "TW",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "taiwannews",
@@ -944,7 +1037,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "yourstory",
@@ -954,8 +1048,9 @@
           "country": "IN",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "et-tech",
@@ -966,7 +1061,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "moneycontrol-tech",
@@ -976,8 +1072,9 @@
           "country": "IN",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "medianama",
@@ -987,8 +1084,9 @@
           "country": "IN",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "entrackr",
@@ -998,8 +1096,9 @@
           "country": "IN",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "techjuice",
@@ -1009,8 +1108,9 @@
           "country": "PK",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "propakistani",
@@ -1020,8 +1120,9 @@
           "country": "PK",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "dailystar-tech",
@@ -1031,8 +1132,9 @@
           "country": "BD",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "dealstreetasia",
@@ -1043,7 +1145,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "techinasia-id",
@@ -1054,7 +1157,8 @@
           "cat": "su",
           "lang": "id",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "geektime",
@@ -1065,7 +1169,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "innovationaus",
@@ -1076,7 +1181,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "smartcompany",
@@ -1086,8 +1192,9 @@
           "country": "AU",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "resellernews-nz",
@@ -1097,8 +1204,9 @@
           "country": "NZ",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "nbr",
@@ -1110,7 +1218,8 @@
           "lang": "en",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         }
       ]
     },
@@ -1126,7 +1235,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "bbc-tech",
@@ -1137,7 +1247,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "bbc-arabic",
@@ -1148,7 +1259,8 @@
           "cat": "sw",
           "lang": "ar",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "guardian-tech",
@@ -1159,7 +1271,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "heise",
@@ -1170,7 +1283,8 @@
           "cat": "sw",
           "lang": "de",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "golem",
@@ -1180,8 +1294,9 @@
           "country": "DE",
           "cat": "sw",
           "lang": "de",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "tnw",
@@ -1192,7 +1307,8 @@
           "cat": "su",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "techeu",
@@ -1203,7 +1319,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "sifted",
@@ -1213,8 +1330,9 @@
           "country": "GB",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "numerama",
@@ -1224,8 +1342,9 @@
           "country": "FR",
           "cat": "sw",
           "lang": "fr",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "habr",
@@ -1235,8 +1354,9 @@
           "country": "RU",
           "cat": "sw",
           "lang": "ru",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "3dnews",
@@ -1246,8 +1366,9 @@
           "country": "RU",
           "cat": "ph",
           "lang": "ru",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "ixbt",
@@ -1257,8 +1378,9 @@
           "country": "RU",
           "cat": "ph",
           "lang": "ru",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "vcru",
@@ -1268,8 +1390,9 @@
           "country": "RU",
           "cat": "su",
           "lang": "ru",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "cnews",
@@ -1279,8 +1402,9 @@
           "country": "RU",
           "cat": "sw",
           "lang": "ru",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "eu-startups",
@@ -1291,7 +1415,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "siliconcanals",
@@ -1301,8 +1426,9 @@
           "country": "NL",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "t3n",
@@ -1312,8 +1438,9 @@
           "country": "DE",
           "cat": "su",
           "lang": "de",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "lesnumeriques",
@@ -1323,8 +1450,9 @@
           "country": "FR",
           "cat": "ph",
           "lang": "fr",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "journaldugeek",
@@ -1334,8 +1462,9 @@
           "country": "FR",
           "cat": "sw",
           "lang": "fr",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "xataka",
@@ -1346,7 +1475,8 @@
           "cat": "sw",
           "lang": "es",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "genbeta",
@@ -1357,7 +1487,8 @@
           "cat": "sw",
           "lang": "es",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "tomshw-it",
@@ -1367,8 +1498,9 @@
           "country": "IT",
           "cat": "ph",
           "lang": "it",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "computerweekly",
@@ -1379,7 +1511,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "breakit",
@@ -1389,8 +1522,9 @@
           "country": "SE",
           "cat": "su",
           "lang": "sv",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "antyweb",
@@ -1400,8 +1534,9 @@
           "country": "",
           "cat": "sw",
           "lang": "pl",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "computable",
@@ -1411,8 +1546,9 @@
           "country": "NL",
           "cat": "sw",
           "lang": "nl",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "webrazzi",
@@ -1422,8 +1558,9 @@
           "country": "",
           "cat": "su",
           "lang": "tr",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         }
       ]
     },
@@ -1439,7 +1576,8 @@
           "cat": "su",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "techpoint",
@@ -1450,7 +1588,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "disruptafrica",
@@ -1460,8 +1599,9 @@
           "country": "ZA",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "mybroadband",
@@ -1472,7 +1612,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "techmoran",
@@ -1482,8 +1623,9 @@
           "country": "KE",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "venturesafrica",
@@ -1494,7 +1636,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 526"
         },
         {
           "id": "weetracker",
@@ -1504,8 +1647,9 @@
           "country": "",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "itnewsafrica",
@@ -1516,7 +1660,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "itweb",
@@ -1526,8 +1671,9 @@
           "country": "ZA",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "techtrendske",
@@ -1537,8 +1683,9 @@
           "country": "KE",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "bi-africa",
@@ -1549,8 +1696,9 @@
           "cat": "su",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "egyptinnovate",
@@ -1561,7 +1709,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "hespress",
@@ -1572,8 +1721,9 @@
           "cat": "sw",
           "lang": "ar",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         }
       ]
     },
@@ -1589,7 +1739,8 @@
           "cat": "ph",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "techcrunch",
@@ -1600,7 +1751,8 @@
           "cat": "su",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "wired",
@@ -1611,7 +1763,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "arstechnica",
@@ -1622,7 +1775,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "engadget",
@@ -1633,7 +1787,8 @@
           "cat": "ph",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "bleepingcomputer",
@@ -1644,7 +1799,8 @@
           "cat": "sec",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "thehackernews",
@@ -1655,7 +1811,8 @@
           "cat": "sec",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "krebs",
@@ -1666,7 +1823,8 @@
           "cat": "sec",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "spacecom",
@@ -1677,7 +1835,8 @@
           "cat": "sp",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "nasaspaceflight",
@@ -1687,8 +1846,9 @@
           "country": "US",
           "cat": "sp",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "electrek",
@@ -1699,7 +1859,8 @@
           "cat": "ev",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "gamespot",
@@ -1710,7 +1871,8 @@
           "cat": "gm",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "mit-tr",
@@ -1721,7 +1883,8 @@
           "cat": "ai",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "ieee-spectrum",
@@ -1732,7 +1895,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "venturebeat",
@@ -1743,7 +1907,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 429"
         },
         {
           "id": "techmeme",
@@ -1753,8 +1918,9 @@
           "country": "US",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "importai",
@@ -1765,7 +1931,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "lastweekinai",
@@ -1775,8 +1942,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "latentspace",
@@ -1786,8 +1954,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "interconnects",
@@ -1797,8 +1966,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "simonw",
@@ -1809,7 +1979,8 @@
           "cat": "ai",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "hn",
@@ -1820,7 +1991,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "reddit-localllama",
@@ -1832,7 +2004,8 @@
           "lang": "en",
           "max": 6,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "reddit-ml",
@@ -1844,7 +2017,8 @@
           "lang": "en",
           "max": 6,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 429"
         },
         {
           "id": "cnet",
@@ -1854,8 +2028,9 @@
           "country": "US",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "geekwire",
@@ -1865,8 +2040,9 @@
           "country": "US",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "semafor",
@@ -1877,8 +2053,9 @@
           "cat": "sw",
           "lang": "en",
           "tech": true,
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "restofworld",
@@ -1888,8 +2065,9 @@
           "country": "US",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "producthunt",
@@ -1900,7 +2078,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "9to5google",
@@ -1910,8 +2089,9 @@
           "country": "US",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "9to5mac",
@@ -1921,8 +2101,9 @@
           "country": "US",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "siliconangle",
@@ -1932,8 +2113,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "betakit",
@@ -1943,8 +2125,9 @@
           "country": "CA",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "itworldcanada",
@@ -1955,7 +2138,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "mobilesyrup",
@@ -1965,8 +2149,9 @@
           "country": "CA",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "thelogic",
@@ -1976,8 +2161,9 @@
           "country": "CA",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "latamlist",
@@ -1987,8 +2173,9 @@
           "country": "",
           "cat": "su",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "contxto",
@@ -1999,7 +2186,8 @@
           "cat": "su",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "bloomberglinea",
@@ -2011,7 +2199,8 @@
           "lang": "es",
           "tech": true,
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "dplnews",
@@ -2021,8 +2210,9 @@
           "country": "",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "xataka-mx",
@@ -2033,7 +2223,8 @@
           "cat": "sw",
           "lang": "es",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "iproup",
@@ -2043,8 +2234,9 @@
           "country": "AR",
           "cat": "su",
           "lang": "es",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "startupslatam",
@@ -2054,8 +2246,9 @@
           "country": "",
           "cat": "su",
           "lang": "es",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "fayerwayer",
@@ -2065,8 +2258,9 @@
           "country": "CL",
           "cat": "sw",
           "lang": "es",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "deeplearning-batch",
@@ -2077,7 +2271,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "bair",
@@ -2087,8 +2282,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "darkreading",
@@ -2098,8 +2294,9 @@
           "country": "US",
           "cat": "sec",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "securityweek",
@@ -2109,8 +2306,9 @@
           "country": "US",
           "cat": "sec",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "therecord",
@@ -2120,8 +2318,9 @@
           "country": "US",
           "cat": "sec",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "semiengineering",
@@ -2131,8 +2330,9 @@
           "country": "US",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "eetimes",
@@ -2143,7 +2343,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "tomshardware",
@@ -2153,8 +2354,9 @@
           "country": "US",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "anandtech",
@@ -2165,7 +2367,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": false
+          "official": false,
+          "lastSnapshotStatus": "لا عناصر"
         }
       ]
     },
@@ -2181,8 +2384,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "deepmind",
@@ -2192,8 +2396,9 @@
           "country": "GB",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "google-ai",
@@ -2204,7 +2409,8 @@
           "cat": "ai",
           "lang": "en",
           "official": true,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "nvidia",
@@ -2215,7 +2421,8 @@
           "cat": "ai",
           "lang": "en",
           "official": true,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "ms-research",
@@ -2226,7 +2433,8 @@
           "cat": "ai",
           "lang": "en",
           "official": true,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "aws-ml",
@@ -2237,7 +2445,8 @@
           "cat": "ai",
           "lang": "en",
           "official": true,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "apple-ml",
@@ -2247,8 +2456,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "hf-blog",
@@ -2259,7 +2469,8 @@
           "cat": "ai",
           "lang": "en",
           "official": true,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "github-blog",
@@ -2270,7 +2481,8 @@
           "cat": "sw",
           "lang": "en",
           "official": true,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "github-changelog",
@@ -2281,7 +2493,8 @@
           "cat": "sw",
           "lang": "en",
           "official": true,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "cloudflare",
@@ -2291,8 +2504,9 @@
           "country": "US",
           "cat": "sec",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "qwen-blog",
@@ -2302,8 +2516,9 @@
           "country": "CN",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "meta-eng",
@@ -2313,8 +2528,9 @@
           "country": "US",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "anthropic-news",
@@ -2325,7 +2541,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "nvidianews",
@@ -2335,8 +2552,9 @@
           "country": "US",
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "apple-newsroom",
@@ -2346,8 +2564,9 @@
           "country": "US",
           "cat": "ph",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "google-blog",
@@ -2357,8 +2576,9 @@
           "country": "US",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "ms-source",
@@ -2368,8 +2588,9 @@
           "country": "US",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "amazon-news",
@@ -2379,8 +2600,9 @@
           "country": "US",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "meta-newsroom",
@@ -2390,8 +2612,9 @@
           "country": "US",
           "cat": "sw",
           "lang": "en",
-          "check": true,
-          "official": true
+          "check": false,
+          "official": true,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "samsung-newsroom",
@@ -2402,7 +2625,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "qualcomm-news",
@@ -2413,7 +2637,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "amd-newsroom",
@@ -2424,7 +2649,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "The operation was aborted due to timeout"
         },
         {
           "id": "intel-newsroom",
@@ -2435,7 +2661,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "huawei-news",
@@ -2446,7 +2673,8 @@
           "cat": "ph",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 403"
         },
         {
           "id": "alibaba-news",
@@ -2457,7 +2685,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         },
         {
           "id": "tencent-news",
@@ -2468,7 +2697,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "bytedance-news",
@@ -2479,7 +2709,8 @@
           "cat": "sw",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "deepseek",
@@ -2490,7 +2721,8 @@
           "cat": "ai",
           "lang": "en",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "HTTP 404"
         },
         {
           "id": "zhipu",
@@ -2501,7 +2733,8 @@
           "cat": "ai",
           "lang": "zh",
           "check": true,
-          "official": true
+          "official": true,
+          "lastSnapshotStatus": "لا عناصر"
         }
       ]
     },
@@ -2517,7 +2750,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-anthropic-sdk-python",
@@ -2528,7 +2762,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-openai-agents-python",
@@ -2539,7 +2774,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-langgraph",
@@ -2550,7 +2786,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-langchain",
@@ -2561,7 +2798,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-crewai",
@@ -2572,7 +2810,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-autogen",
@@ -2583,7 +2822,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-n8n",
@@ -2594,7 +2834,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-dify",
@@ -2605,7 +2846,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-ollama",
@@ -2616,7 +2858,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-transformers",
@@ -2627,7 +2870,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-flowise",
@@ -2638,7 +2882,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-vllm",
@@ -2649,7 +2894,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-llama.cpp",
@@ -2660,7 +2906,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "rel-pytorch",
@@ -2671,7 +2918,8 @@
           "cat": "sw",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "hf-models",
@@ -2681,7 +2929,8 @@
           "cat": "ai",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "hf-papers",
@@ -2690,8 +2939,9 @@
           "limit": 20,
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "arxiv-ai",
@@ -2701,8 +2951,9 @@
           "max": 15,
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "gh-new",
@@ -2716,7 +2967,8 @@
           "cat": "ai",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "gh-agents",
@@ -2730,7 +2982,8 @@
           "cat": "ai",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "gh-tools",
@@ -2743,8 +2996,9 @@
           ],
           "cat": "ai",
           "lang": "en",
-          "check": true,
-          "official": false
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "skills-anthropic",
@@ -2758,7 +3012,8 @@
           "cat": "ai",
           "lang": "en",
           "official": false,
-          "check": true
+          "check": false,
+          "lastSnapshotStatus": "ok"
         },
         {
           "id": "gh-skills",
@@ -2773,8 +3028,53 @@
           ],
           "cat": "ai",
           "lang": "en",
+          "check": false,
+          "official": false,
+          "lastSnapshotStatus": "ok"
+        },
+        {
+          "id": "robot-report",
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/feed/",
+          "type": "rss",
+          "cat": "robot",
+          "lang": "en",
           "check": true,
-          "official": false
+          "enabled": false,
+          "tech": false
+        },
+        {
+          "id": "robohub",
+          "name": "Robohub",
+          "url": "https://robohub.org/feed/",
+          "type": "rss",
+          "cat": "robot",
+          "lang": "en",
+          "check": true,
+          "enabled": false,
+          "tech": false
+        },
+        {
+          "id": "iotforall",
+          "name": "IoT For All",
+          "url": "https://www.iotforall.com/feed",
+          "type": "rss",
+          "cat": "iot",
+          "lang": "en",
+          "check": true,
+          "enabled": false,
+          "tech": false
+        },
+        {
+          "id": "kubernetes-blog",
+          "name": "Kubernetes Blog",
+          "url": "https://kubernetes.io/feed.xml",
+          "type": "rss",
+          "cat": "cloud",
+          "lang": "en",
+          "check": true,
+          "enabled": false,
+          "tech": false
         }
       ]
     }

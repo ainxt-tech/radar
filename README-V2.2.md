@@ -1,0 +1,1 @@
+V2.2: compact news cards with category icons. Category photos use external Unsplash image URLs with local SVG fallback. Network access was unavailable during packaging; photo availability, licensing and browser rendering have not been verified. Hero remains local. No engine changes.

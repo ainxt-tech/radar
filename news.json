@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T04:04:30.130Z",
+ "updated": "2026-12-10T04:11:25.259Z",
  "seed": false,
  "sources": [
   {
@@ -16,14 +16,14 @@
   {
    "id": "wamda",
    "name": "Wamda",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "gulfbusiness",
    "name": "Gulf Business",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "tahawul",
@@ -54,8 +54,8 @@
   {
    "id": "muscatdaily",
    "name": "Muscat Daily",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "aljazeera-en",
@@ -70,26 +70,26 @@
   {
    "id": "magnitt",
    "name": "Magnitt",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "zawya",
    "name": "Zawya",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "arabianbusiness",
    "name": "Arabian Business",
-   "ok": false,
-   "err": "HTTP 405"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "gulfict",
    "name": "Gulf ICT News",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "gccai",
@@ -99,20 +99,20 @@
   {
    "id": "omanobserver",
    "name": "Oman Observer",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "ona",
    "name": "وكالة الأنباء العُمانية",
-   "ok": false,
-   "err": "fetch failed"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "mtcit",
    "name": "وزارة النقل والاتصالات وتقنية المعلومات (عُمان)",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "tra-om",
@@ -122,14 +122,14 @@
   {
    "id": "omantel",
    "name": "Omantel",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "ooredoo-om",
    "name": "Ooredoo Oman",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "vodafone-om",
@@ -144,164 +144,164 @@
   {
    "id": "oia",
    "name": "Oman Investment Authority",
-   "ok": false,
-   "err": "HTTP 500"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "omandatapark",
    "name": "Oman Data Park",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "spa",
    "name": "وكالة الأنباء السعودية",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "mcit-sa",
    "name": "وزارة الاتصالات وتقنية المعلومات (السعودية)",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "cst-sa",
    "name": "هيئة الاتصالات والفضاء والتقنية",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "monshaat",
    "name": "منشآت",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "sdaia",
    "name": "سدايا SDAIA",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "stc",
    "name": "stc",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "wam",
    "name": "وكالة أنباء الإمارات WAM",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "ai-ae",
    "name": "UAE AI Office",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "tdra",
    "name": "TDRA الإمارات",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "hub71",
    "name": "Hub71",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "g42",
    "name": "G42",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "eand",
    "name": "e&",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "qna",
    "name": "وكالة الأنباء القطرية",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "peninsula-qa",
    "name": "The Peninsula Qatar",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "gulf-times",
    "name": "Gulf Times",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "mcit-qa",
    "name": "وزارة الاتصالات وتقنية المعلومات (قطر)",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "cra-qa",
    "name": "هيئة تنظيم الاتصالات (قطر)",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "qstp",
    "name": "Qatar Science & Technology Park",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "kuna",
    "name": "وكالة الأنباء الكويتية KUNA",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "arabtimes-kw",
    "name": "Arab Times Kuwait",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "kuwaittimes",
    "name": "Kuwait Times",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "citra",
    "name": "CITRA الكويت",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "cait",
    "name": "الجهاز المركزي لتكنولوجيا المعلومات (الكويت)",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "bna",
    "name": "وكالة أنباء البحرين",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "gdn",
    "name": "Gulf Daily News",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "newsofbahrain",
@@ -311,14 +311,14 @@
   {
    "id": "tra-bh",
    "name": "TRA البحرين",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "bahrainedb",
    "name": "Bahrain EDB",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "bahrainfintechbay",
@@ -333,8 +333,8 @@
   {
    "id": "technode",
    "name": "TechNode",
-   "ok": false,
-   "err": "ملف كبير جداً"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "pandaily",
@@ -349,8 +349,8 @@
   {
    "id": "36kr",
    "name": "36Kr",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "ithome",
@@ -365,8 +365,8 @@
   {
    "id": "nikkei-asia",
    "name": "Nikkei Asia",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "itmedia",
@@ -406,14 +406,14 @@
   {
    "id": "gadgets360",
    "name": "Gadgets 360",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "techinasia",
    "name": "Tech in Asia",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "e27",
@@ -433,8 +433,8 @@
   {
    "id": "kr-asia",
    "name": "KrASIA",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "impress-watch",
@@ -454,8 +454,8 @@
   {
    "id": "etnews",
    "name": "ETNews",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "koreatechdesk",
@@ -470,8 +470,8 @@
   {
    "id": "taiwannews",
    "name": "Taiwan News",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "yourstory",
@@ -481,8 +481,8 @@
   {
    "id": "et-tech",
    "name": "The Economic Times Technology",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "moneycontrol-tech",
@@ -517,26 +517,26 @@
   {
    "id": "dealstreetasia",
    "name": "DealStreetAsia",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "techinasia-id",
    "name": "Tech in Asia Indonesia",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "geektime",
    "name": "Geektime",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "innovationaus",
    "name": "InnovationAus",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "smartcompany",
@@ -551,8 +551,8 @@
   {
    "id": "nbr",
    "name": "NBR",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "theregister",
@@ -633,13 +633,14 @@
   {
    "id": "eu-startups",
    "name": "EU-Startups",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "siliconcanals",
    "name": "Silicon Canals",
-   "ok": true
+   "ok": false,
+   "err": "HTTP 403"
   },
   {
    "id": "t3n",
@@ -659,14 +660,14 @@
   {
    "id": "xataka",
    "name": "Xataka",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "genbeta",
    "name": "Genbeta",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "tomshw-it",
@@ -676,8 +677,8 @@
   {
    "id": "computerweekly",
    "name": "Computer Weekly",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "breakit",
@@ -707,8 +708,8 @@
   {
    "id": "techpoint",
    "name": "Techpoint Africa",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "disruptafrica",
@@ -718,8 +719,8 @@
   {
    "id": "mybroadband",
    "name": "MyBroadband",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "techmoran",
@@ -729,8 +730,8 @@
   {
    "id": "venturesafrica",
    "name": "Ventures Africa",
-   "ok": false,
-   "err": "HTTP 526"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "weetracker",
@@ -740,8 +741,8 @@
   {
    "id": "itnewsafrica",
    "name": "IT News Africa",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "itweb",
@@ -761,8 +762,8 @@
   {
    "id": "egyptinnovate",
    "name": "Egypt Innovate",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "hespress",
@@ -842,8 +843,8 @@
   {
    "id": "venturebeat",
    "name": "VentureBeat",
-   "ok": false,
-   "err": "HTTP 429"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "techmeme",
@@ -884,14 +885,14 @@
   {
    "id": "reddit-localllama",
    "name": "Reddit r/LocalLLaMA",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "reddit-ml",
    "name": "Reddit r/MachineLearning",
-   "ok": false,
-   "err": "HTTP 429"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "cnet",
@@ -916,8 +917,8 @@
   {
    "id": "producthunt",
    "name": "Product Hunt",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "9to5google",
@@ -942,8 +943,8 @@
   {
    "id": "itworldcanada",
    "name": "IT World Canada",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "mobilesyrup",
@@ -963,14 +964,14 @@
   {
    "id": "contxto",
    "name": "Contxto",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "dplnews",
@@ -980,8 +981,8 @@
   {
    "id": "xataka-mx",
    "name": "Xataka México",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "iproup",
@@ -1001,8 +1002,8 @@
   {
    "id": "deeplearning-batch",
    "name": "DeepLearning.AI The Batch",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "bair",
@@ -1032,8 +1033,8 @@
   {
    "id": "eetimes",
    "name": "EE Times",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "tomshardware",
@@ -1043,8 +1044,8 @@
   {
    "id": "anandtech",
    "name": "AnandTech",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "openai",
@@ -1114,8 +1115,8 @@
   {
    "id": "anthropic-news",
    "name": "Anthropic News",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "nvidianews",
@@ -1150,62 +1151,62 @@
   {
    "id": "samsung-newsroom",
    "name": "Samsung Newsroom",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "qualcomm-news",
    "name": "Qualcomm News",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "amd-newsroom",
    "name": "AMD Newsroom",
-   "ok": false,
-   "err": "The operation was aborted due to timeout"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "intel-newsroom",
    "name": "Intel Newsroom",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "huawei-news",
    "name": "Huawei News",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "alibaba-news",
    "name": "Alibaba Group News",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "tencent-news",
    "name": "Tencent News",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "bytedance-news",
    "name": "ByteDance Newsroom",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "deepseek",
    "name": "DeepSeek",
-   "ok": false,
-   "err": "HTTP 404"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "zhipu",
    "name": "Zhipu AI",
-   "ok": false,
-   "err": "لا عناصر"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "rel-claude-code",
@@ -1345,13 +1346,13 @@
  ],
  "report": {
   "title": "ملخص اليوم 2026-12-10",
-  "text": "رصدت آفاق التقنية 377 خبراً خلال آخر 24 ساعة، منها 4 بمستوى «مهم جداً» أو أعلى.\nأعلى الأخبار درجة: How people searched in new ways in 2026 (Google Blog).",
+  "text": "رصدت آفاق التقنية 378 خبراً خلال آخر 24 ساعة، منها 4 بمستوى «مهم جداً» أو أعلى.\nأعلى الأخبار درجة: How people searched in new ways in 2026 (Google Blog).",
   "top": [
    "e80f84956e",
    "629b12df4d",
    "853afa0b88",
    "cc18ddc6dc",
-   "93370af59a"
+   "8da55c8045"
   ],
   "watch": [
    "متابعة: How people searched in new ways in 2026",
@@ -1448,24 +1449,6 @@
    "off": true
   },
   {
-   "id": "0700fde916",
-   "title": "\"NemesIIS\" Microsoft web server flaw found by Melbourne researcher under rapid attack",
-   "summary": "One security vendor sees more than 1500 servers hit within day of Microsoft patch release.",
-   "url": "https://www.itnews.com.au/news/nemesiis-microsoft-web-server-flaw-found-by-melbourne-researcher-under-rapid-attack-631027?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-   "source": "iTnews Australia",
-   "country": "AU",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Microsoft",
-   "ts": "2026-12-10T04:04:57.771Z",
-   "fs": "2026-12-10T04:01:09.204Z",
-   "tags": []
-  },
-  {
    "id": "1e93af7353",
    "title": "Ooredoo v Vodafone Dispute Resolution",
    "summary": "Ooredoo v Vodafone Dispute Resolution",
@@ -1479,10 +1462,74 @@
    "also": [],
    "kind": "news",
    "company": "",
-   "ts": "2026-12-10T04:04:36.865Z",
+   "ts": "2026-12-10T04:11:30.080Z",
    "fs": "2026-11-18T06:19:00.035Z",
    "tags": [],
    "off": true
+  },
+  {
+   "id": "0700fde916",
+   "title": "\"NemesIIS\" Microsoft web server flaw found by Melbourne researcher under rapid attack",
+   "summary": "One security vendor sees more than 1500 servers hit within day of Microsoft patch release.",
+   "url": "https://www.itnews.com.au/news/nemesiis-microsoft-web-server-flaw-found-by-melbourne-researcher-under-rapid-attack-631027?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+   "source": "iTnews Australia",
+   "country": "AU",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Microsoft",
+   "ts": "2026-12-10T04:11:29.019Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": []
+  },
+  {
+   "id": "8da55c8045",
+   "title": "Google to Deploy its First Commercial Quantum Computer at MIT",
+   "summary": "Google Quantum AI will build, deploy, operate and maintain the computer, with installation scheduled to begin in the next year.",
+   "url": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
+   "source": "Analytics India Magazine",
+   "country": "IN",
+   "region": "asia",
+   "cat": "الحوسبة الكمية",
+   "level": 2,
+   "n": 2,
+   "also": [
+    {
+     "source": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/09/google-inks-its-first-commercial-quantum-computer-deal-with-mit/"
+    }
+   ],
+   "kind": "news",
+   "company": "Google",
+   "ts": "2026-12-10T04:10:21.000Z",
+   "fs": "2026-12-10T04:11:25.259Z",
+   "tags": [
+    "الحوسبة الكمية",
+    "الذكاء الاصطناعي"
+   ]
+  },
+  {
+   "id": "562bcbfa52",
+   "title": "Xage, which provides identity security in critical environments, raised a $65M Series C led by GI Partners with participation from Piva, SAIC, Aramco, and more (Chris Metinko/Axios)",
+   "summary": "Chris Metinko / Axios : Xage, which provides identity security in critical environments, raised a $65M Series C led by GI Partners with participation from Piva, SAIC, Aramco, and more &mdash; Xage Security, which provides identity security in critical environments, raised a $65 million Series C, CEO Duncan Greatwood tells Axios Pro exclusively.",
+   "url": "https://www.techmeme.com/261209/p61#a261209p61",
+   "source": "Techmeme",
+   "country": "US",
+   "region": "america",
+   "cat": "الشركات الناشئة",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-10T04:05:01.000Z",
+   "fs": "2026-12-10T04:11:25.259Z",
+   "tags": [
+    "الشركات الناشئة"
+   ]
   },
   {
    "id": "e3c595ce4d",
@@ -2017,7 +2064,7 @@
   {
    "id": "a071559de5",
    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-   "summary": "نقاش على Hacker News: 280 نقطة و151 تعليق",
+   "summary": "نقاش على Hacker News: 282 نقطة و151 تعليق",
    "url": "https://olo-desktop.com/",
    "source": "Hacker News",
    "country": "US",
@@ -2079,7 +2126,7 @@
   {
    "id": "a280aa2f0d",
    "title": "After Oakland installed classroom air purifiers, kids missed less school",
-   "summary": "نقاش على Hacker News: 458 نقطة و233 تعليق",
+   "summary": "نقاش على Hacker News: 460 نقطة و237 تعليق",
    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
    "source": "Hacker News",
    "country": "US",
@@ -2120,7 +2167,7 @@
   {
    "id": "e60e78c15d",
    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-   "summary": "نقاش على Hacker News: 214 نقطة و57 تعليق",
+   "summary": "نقاش على Hacker News: 214 نقطة و59 تعليق",
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
    "source": "Hacker News",
    "country": "US",
@@ -2162,7 +2209,7 @@
   {
    "id": "c303627dbf",
    "title": "How much water and electricity does AI use?",
-   "summary": "نقاش على Hacker News: 209 نقطة و236 تعليق",
+   "summary": "نقاش على Hacker News: 211 نقطة و236 تعليق",
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
    "source": "Hacker News",
    "country": "US",
@@ -2308,7 +2355,7 @@
   {
    "id": "2541baa600",
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-   "summary": "نقاش على Hacker News: 450 نقطة و160 تعليق",
+   "summary": "نقاش على Hacker News: 451 نقطة و161 تعليق",
    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
    "source": "Hacker News",
    "country": "US",
@@ -2497,7 +2544,7 @@
   {
    "id": "22c6726e78",
    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-   "summary": "نقاش على Hacker News: 753 نقطة و412 تعليق",
+   "summary": "نقاش على Hacker News: 755 نقطة و419 تعليق",
    "url": "https://twitter.com/i/trending/2130681329087906197",
    "source": "Hacker News",
    "country": "US",
@@ -2577,7 +2624,7 @@
   {
    "id": "80e9e982ff",
    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "summary": "نقاش على Hacker News: 362 نقطة و127 تعليق",
+   "summary": "نقاش على Hacker News: 364 نقطة و127 تعليق",
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "source": "Hacker News",
    "country": "US",
@@ -2599,7 +2646,7 @@
   {
    "id": "870d727d0d",
    "title": "The internet needs new locks. Don't let NSA pick them",
-   "summary": "نقاش على Hacker News: 846 نقطة و321 تعليق",
+   "summary": "نقاش على Hacker News: 848 نقطة و321 تعليق",
    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
    "source": "Hacker News",
    "country": "US",
@@ -3245,7 +3292,7 @@
   {
    "id": "79f007fb88",
    "title": "Theta – A foundation model trained on neural network weights directly",
-   "summary": "نقاش على Hacker News: 504 نقطة و168 تعليق",
+   "summary": "نقاش على Hacker News: 505 نقطة و168 تعليق",
    "url": "https://weightspacelabs.ai/theta/",
    "source": "Hacker News",
    "country": "US",
@@ -5149,11 +5196,11 @@
    "off": true
   },
   {
-   "id": "53e9007a00",
-   "title": "Qwen4 35B: Strata или llama.cpp?",
-   "summary": "У меня ноутбук с RTX 3080 и 16 ГБ VRAM + 64 ГБ DDR4 RAM. На прошлой неделе тестировал Qwen4 35B A3B UD-IQ4_XS , в качестве раннера использовал Strata. В целом, меня данный сетап устроил — настроил профиль запуска на 128K и использую как субагента-кодера. Но в комментариях попадались негативные комментарии о движке Strata: нестабильный, модели на нём зацикливаются. Советовали использовать llama.cpp от Unsloth. Недавно",
-   "url": "https://habr.com/ru/articles/1118154/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118154",
-   "source": "Habr (أخبار)",
+   "id": "6c370d44f3",
+   "title": "УК «Терра» развернула ИИ-диспетчерскую «Отклик»",
+   "summary": "УК «Терра» начала с трех пилотных домов и расширила работу с ИИ-платформой «Отклик» до 400 домов. С мая по сентябрь...",
+   "url": "https://www.cnews.ru/news/line/2026-12-10_uk_terra_razvernula_ii-dispetcherskuyu",
+   "source": "CNews",
    "country": "RU",
    "region": "europe",
    "cat": "البرمجيات والتطبيقات",
@@ -5161,10 +5208,30 @@
    "n": 1,
    "also": [],
    "kind": "news",
-   "company": "Alibaba",
-   "ts": "2026-12-10T04:01:01.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
+   "company": "",
+   "ts": "2026-12-10T04:05:00.000Z",
+   "fs": "2026-12-10T04:11:25.259Z",
    "tags": []
+  },
+  {
+   "id": "6d10fb2163",
+   "title": "تقرير يرصد تفاوتات تغطية \"4G\" ومحدودية آلية \"الرومينغ\" في المغرب",
+   "summary": "كشف المجلس الأعلى للحسابات عن جملة من النواقص التي ترافق خطط تطوير شبكات الاتصالات بالمغرب، إذ أكد أن نسبة الارتفاع المسجل في مستوى التغطية لا تنعكس بصورة متوازنة على مختلف المجالات الترابية. وأوضح المجلس، في تقريره السنوي برسم 2025 ـ 2026 المرفوع إلى الملك محمد السادس، أن هذا الواقع يبرز من خلال الفارق البالغ 18,52 […] The post تقرير يرصد تفاوتات تغطية \"4G\" ومحدودية آلية \"الرومينغ\" في المغرب appeared first on Hespre",
+   "url": "https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%8a%d8%b1%d8%b5%d8%af-%d8%aa%d9%81%d8%a7%d9%88%d8%aa%d8%a7%d8%aa-%d8%aa%d8%ba%d8%b7%d9%8a%d8%a9-4g-%d9%88%d9%85%d8%ad%d8%af%d9%88%d8%af%d9%8a%d8%a9-%d8%a2%d9%84-1853072.html",
+   "source": "Hespress",
+   "country": "MA",
+   "region": "africa",
+   "cat": "الشبكات والاتصالات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-10T04:00:37.000Z",
+   "fs": "2026-12-10T04:11:25.259Z",
+   "tags": [
+    "الشبكات والاتصالات"
+   ]
   },
   {
    "id": "e6d8bc62be",
@@ -5364,7 +5431,7 @@
   {
    "id": "a973606157",
    "title": "消息称 SK 海力士将在马来西亚建设大型半导体后端生产基地",
-   "summary": "IT之家 12 月 10 日消息，韩媒 THE ELEC 当地时间今日报道称，SK 海力士近日在董事会上做出决定， 计划在马来西亚建设大型半导体后端生产基地 。 该厂区将负责用内存封装、测试及模块组装，占地面积可达 33 万平方米，目标 2028 年投产。SK 海力士正权衡槟城等可能选址。 马来西亚拥有成熟的半导体封装生态系统，包括日月光、英特尔在内的多家企业均在该国设有生产线。 SK 海力士此前已在韩国本土、中国、美国设有后端生产基地， 新增的马来西亚产线将进一步提升其后端处理能力 ，呼应前端晶圆厂扩产进程，提升供应链韧性。 参考 https://www.thelec.kr/news/articleView.html ?idxno=66621",
+   "summary": "IT之家 12 月 10 日消息，韩媒 THE ELEC 当地时间今日报道称，SK 海力士近日在董事会上做出决定， 计划在马来西亚建设大型半导体后端生产基地 。 该厂区将负责通用内存封装、测试及模块组装，占地面积可达 33 万平方米，目标 2028 年投产。SK 海力士正权衡槟城等可能选址。 马来西亚拥有成熟的半导体封装生态系统，包括日月光、英特尔在内的多家企业均在该国设有生产线。 SK 海力士此前已在韩国本土、中国、美国设有后端生产基地， 新增的马来西亚产线将进一步提升其后端处理能力 ，呼应前端晶圆厂扩产进程，提升供应链韧性。 参考 https://www.thelec.kr/news/articleView.html ?idxno=66621",
    "url": "https://www.ithome.com/1/039/680.htm",
    "source": "IT之家",
    "country": "CN",
@@ -6156,26 +6223,6 @@
    "tags": [
     "الأمن السيبراني",
     "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "bbecc73db1",
-   "title": "Google inks its first commercial quantum computer deal with MIT",
-   "summary": "Google LLC today announced that its quantum computing unit has inked its first commercial contract. The search giant will install a quantum computer in a lab currently being constructed by the Massachusetts Institute of Technology. After setting up the machine, Google will operate it on the university’s behalf. The company describes the project as a […] The post Google inks its first commercial quantum computer deal ",
-   "url": "https://siliconangle.com/2026/12/09/google-inks-its-first-commercial-quantum-computer-deal-with-mit/",
-   "source": "SiliconANGLE",
-   "country": "US",
-   "region": "america",
-   "cat": "الحوسبة الكمية",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Google",
-   "ts": "2026-12-10T00:03:05.000Z",
-   "fs": "2026-12-10T04:01:09.204Z",
-   "tags": [
-    "الحوسبة الكمية"
    ]
   },
   {
@@ -7625,24 +7672,6 @@
    "kind": "news",
    "company": "",
    "ts": "2026-12-09T19:33:17.000Z",
-   "fs": "2026-12-10T04:01:09.204Z",
-   "tags": []
-  },
-  {
-   "id": "48b21d4c5a",
-   "title": "Reddit takes age prediction to the US and locks teen features",
-   "summary": "Reddit is now guessing the age of its users in the US and “most other countries”. It switches off features for anyone its model thinks is between 13 and 17, even people who never told Reddit how old they are. Age estimation was already live in the EU, the UK, Australia, and Brazil. Reddit spokesperson [&hellip;] This story continues at The Next Web",
-   "url": "https://thenextweb.com/news/reddit-age-prediction-us-global-teen-restrictions",
-   "source": "The Next Web",
-   "country": "NL",
-   "region": "europe",
-   "cat": "الشركات الناشئة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-09T19:32:24.000Z",
    "fs": "2026-12-10T04:01:09.204Z",
    "tags": []
   },
@@ -11366,10 +11395,10 @@
    "off": true
   },
   {
-   "id": "6f73bbe57a",
-   "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
-   "summary": "Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on the agent's own att",
-   "url": "https://arxiv.org/abs/2612.15347v1",
+   "id": "78154f46f4",
+   "title": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
+   "summary": "Although post-training on reasoning data has become a standard approach for improving the task-solving ability of large language models, it remains unclear what constitutes the right reasoning data mixture for a given target task. Prior work on data-mixture optimization has largely focused on pretraining, while optimizing reasoning data for post-training remains underexplored. In this work, we propose ReaDMi, a reaso",
+   "url": "https://arxiv.org/abs/2612.14277v1",
    "source": "arXiv (AI/CL/LG)",
    "country": "",
    "region": "dev",
@@ -11379,15 +11408,15 @@
    "also": [],
    "kind": "paper",
    "company": "",
-   "ts": "2026-12-09T17:32:16.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
+   "ts": "2026-12-09T04:02:53.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
    "tags": []
   },
   {
-   "id": "a703200c96",
-   "title": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
-   "summary": "Neural operators for time-dependent PDEs are commonly deployed through autoregressive rollout, repeatedly applying a learned one-step map to generate long trajectories. Although such models may achieve low one-step error, their predictions can drift over long rollouts, a failure that has been observed across architectures and datasets. We identify the source of this drift: the true solution operator of an autonomous ",
-   "url": "https://arxiv.org/abs/2612.15344v1",
+   "id": "0b02b159c6",
+   "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+   "summary": "Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous skills from diverse demonstrations. However, when the load, friction, or fragility of an object changes beyond the demonstrations, even policies with tactile input often fail to adapt their grip force, since imitation alone cannot handle such changes. This paper in",
+   "url": "https://arxiv.org/abs/2612.14276v1",
    "source": "arXiv (AI/CL/LG)",
    "country": "",
    "region": "dev",
@@ -11397,15 +11426,184 @@
    "also": [],
    "kind": "paper",
    "company": "",
-   "ts": "2026-12-09T17:28:34.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
+   "ts": "2026-12-09T04:02:28.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
    "tags": []
   },
   {
-   "id": "961956d9c5",
-   "title": "Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions",
-   "summary": "Speech spoofing detectors are known to exploit the non-speech around an utterance as a shortcut. Yet a detector is trained not on the stored recordings but on what the recipe delivers: common training pipelines cut, repeat and augment the audio, whereas evaluation usually uses full recordings. This data delivery step sets a cue's statistical association with the class. To know whether a detector learns the synthesis ",
-   "url": "https://arxiv.org/abs/2612.15342v1",
+   "id": "ae0ffe3fc4",
+   "title": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
+   "summary": "Protein--ligand affinity ranking is a fundamental task in drug discovery, where candidate molecules are prioritized according to their relative binding affinity for a given target. Recent protein--ligand retrieval models have substantially improved representation learning, yet they all rely on a shared scoring metric across protein targets. This assumption overlooks the heterogeneous criteria by which different targe",
+   "url": "https://arxiv.org/abs/2612.14272v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:58:10.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": []
+  },
+  {
+   "id": "56e0fed09e",
+   "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+   "summary": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., \"the space behind the sofa\"), which are crucial for search, cleaning, and object placement tasks. The few methods for free-space grounding predict points in a single image, thus ",
+   "url": "https://arxiv.org/abs/2612.14271v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الواقع الممتد",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:56:44.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": [
+    "الواقع الممتد"
+   ]
+  },
+  {
+   "id": "2af650f45b",
+   "title": "Autoencoders with Learnable Activation Achieve Optimal Reconstruction on Nonlinear Manifolds",
+   "summary": "Autoencoders serve as a foundational framework for nonlinear representation learning, yet rigorous analyses often show that shallow architectures with fixed activations remain strongly PCA-like. We study whether a deterministic bottleneck autoencoder can instead learn the required nonlinearity from samples and achieve Bayes-optimal denoising on low-rank nonlinear data. We consider denoising on a polynomial curve gene",
+   "url": "https://arxiv.org/abs/2612.14268v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:51:59.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": []
+  },
+  {
+   "id": "229efa320c",
+   "title": "Data-Efficient Attribute Classification for Wildlife Re-Identification with Vision Foundation Models",
+   "summary": "Photographic re-identification (re-ID) supports wildlife censuses by matching individuals across images, but upstream classifiers must first determine which detections are usable. Viewpoint (VP) classification groups detections by the visible side so that only same-side annotations are compared. Census-annotation (CA) classification retains annotations whose identifying region is visible, sharp, and unoccluded enough",
+   "url": "https://arxiv.org/abs/2612.14262v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:47:40.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": []
+  },
+  {
+   "id": "c57f9eb22a",
+   "title": "Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels",
+   "summary": "AI agents have become very effective at generating and optimizing machine learning kernels, enabling the development of highly-specialized kernels at scale across a wide variety of accelerators. Automated kernel verification is the bottleneck of that process, both for quick validation within the agent loop and to enable the safe deployment of optimized kernels. Yet, existing verification tools provide limited support",
+   "url": "https://arxiv.org/abs/2612.14258v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "وكلاء الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:44:54.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": [
+    "وكلاء الذكاء الاصطناعي",
+    "الذكاء الاصطناعي"
+   ]
+  },
+  {
+   "id": "5cd4c48c4d",
+   "title": "X-PEC: eXplainable & eXecutable Pairwise Embedding Comparison",
+   "summary": "Assessing whether two representation spaces are structurally consistent is critical for multilingual retrieval, clustering, and data auditing. Conventional measures such as cosine similarity, CCA, and CKA summarize pairwise correspondence or global dependence but do not test whether two spaces preserve local neighborhood topology, allowing localized or distributed misalignment to hide behind strong aggregate scores. ",
+   "url": "https://arxiv.org/abs/2612.14257v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:43:22.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": []
+  },
+  {
+   "id": "ccc56c4a93",
+   "title": "Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models",
+   "summary": "Machine unlearning for language models typically optimizes average forgetting losses, yet individual items may remain highly extractable. Across synthetic corporate secrets and the TOFU benchmark, we show that models unlearned by NPO, GradDiff, and recent distributionally robust methods can exhibit mean forget negative log-likelihood above that of a retrained reference while still disclosing individual items under st",
+   "url": "https://arxiv.org/abs/2612.14254v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:41:16.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": []
+  },
+  {
+   "id": "5b7248ca18",
+   "title": "Variance-Aware Sequence Policy Optimization",
+   "summary": "Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally rely on static mechanisms to constrain policy updates. We identify this as a critical \\textit{Static Dilemma}: applying the exact same clipping range across all prompts completely i",
+   "url": "https://arxiv.org/abs/2612.14253v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:40:59.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": []
+  },
+  {
+   "id": "8bc9cf677c",
+   "title": "SCALE: Size-Conditioned Approximation of Data Shapley via Local Expansions",
+   "summary": "Data Shapley offers a principled framework for data valuation, but direct computation is prohibitive because it requires retraining models on an exponential number of subsets. Existing methods based on coalition sampling or influence approximations often remain computationally expensive or yield inaccurate estimates. In this paper, we propose \\textsc{SCALE} (\\textbf{S}ize-\\textbf{C}onditioned \\textbf{A}pproximation o",
+   "url": "https://arxiv.org/abs/2612.14248v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الشركات الناشئة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:27:46.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": [
+    "الشركات الناشئة"
+   ]
+  },
+  {
+   "id": "56072a4951",
+   "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+   "summary": "Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG retrieval as query-to-graph mapping, graph propagation, and graph-to-text projection, we identify a structural prompt-deliv",
+   "url": "https://arxiv.org/abs/2612.14246v1",
    "source": "arXiv (AI/CL/LG)",
    "country": "",
    "region": "dev",
@@ -11415,18 +11613,37 @@
    "also": [],
    "kind": "paper",
    "company": "",
-   "ts": "2026-12-09T17:28:26.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
+   "ts": "2026-12-09T03:25:25.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
    "tags": [
-    "الأمن السيبراني",
-    "الشركات الناشئة"
+    "الأمن السيبراني"
    ]
   },
   {
-   "id": "7757bd0ebb",
-   "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
-   "summary": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver self-play to escalate task difficulty, yet may not reliably identify the specific topical knowledge gaps where the solver struggles, leading to training bottlenecks. To this end, we propose C-Vis, a fram",
-   "url": "https://arxiv.org/abs/2612.15338v1",
+   "id": "4b9bb2bd18",
+   "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+   "summary": "System logs provide critical observability into modern software environments, yet extracting actionable insights is increasingly impeded by the rigidity of standard retrieval methods. Engineers are currently forced to rely on keyword-driven searches that lack semantic flexibility, making debugging workflows vulnerable to log evolution and ineffective when diagnosing unprecedented failure modes. We present ATLAS, an a",
+   "url": "https://arxiv.org/abs/2612.14245v1",
+   "source": "arXiv (AI/CL/LG)",
+   "country": "",
+   "region": "dev",
+   "cat": "الأمن السيبراني",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-09T03:24:46.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": [
+    "الأمن السيبراني"
+   ]
+  },
+  {
+   "id": "adecba09ed",
+   "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+   "summary": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model's pretrained features already suffice and need only supervision. We present Knack (Qwen3.5-0.8B), which learns online while serving inputs with no human labels. S",
+   "url": "https://arxiv.org/abs/2612.14239v1",
    "source": "arXiv (AI/CL/LG)",
    "country": "",
    "region": "dev",
@@ -11435,16 +11652,16 @@
    "n": 1,
    "also": [],
    "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:24:47.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
+   "company": "Alibaba",
+   "ts": "2026-12-09T03:20:37.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
    "tags": []
   },
   {
-   "id": "3b51320be6",
-   "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
-   "summary": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked design space and ex",
-   "url": "https://arxiv.org/abs/2612.15336v1",
+   "id": "d27b063869",
+   "title": "Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction",
+   "summary": "We propose Hierarchical Rank Aggregation (HRA), a rank-based framework for multivariate conformal prediction. Classical score-based methods compress multidimensional structure into scalar summaries. This distorts geometry, reduces dimensional adaptivity, and risks covering zero-density regions. HRA instead builds valid prediction sets through layer-wise rank consensus. It applies localized discrepancy operators acros",
+   "url": "https://arxiv.org/abs/2612.14238v1",
    "source": "arXiv (AI/CL/LG)",
    "country": "",
    "region": "dev",
@@ -11454,200 +11671,8 @@
    "also": [],
    "kind": "paper",
    "company": "",
-   "ts": "2026-12-09T17:23:17.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": []
-  },
-  {
-   "id": "bca37bbf59",
-   "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
-   "summary": "LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (multiplicity paralysis). We compare a statistician prompt, stratified statistics, and SignalGuard, a ledger that counts ",
-   "url": "https://arxiv.org/abs/2612.15333v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:19:37.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "e5acad7d1e",
-   "title": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
-   "summary": "Accurate minute-scale forecasting of AI data-center power demand is important for cooling-system operation and grid coordination. Using GPU-level telemetry from the MIT Supercloud dataset, we show that 88% of the squared five-minute changes in aggregate GPU power arise from fluctuations within running jobs, motivating a bottom-up forecasting approach. We propose a bottom-up predictor-corrector (BUPC) framework that c",
-   "url": "https://arxiv.org/abs/2612.15332v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:19:04.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "b562a98270",
-   "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
-   "summary": "Wearable computers increasingly not only recognize what happens on and around the body, but act on it: they call for help, give health advice and intervene. In this paper I argue that sensing accuracy alone is not a sufficient criterion for such systems, because accuracy is a property of the sensor, while trust is a property of the decision. I propose an evidence ladder of five steps - signal fidelity, cross-X genera",
-   "url": "https://arxiv.org/abs/2612.15331v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:18:33.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": [
-    "الهواتف والأجهزة"
-   ]
-  },
-  {
-   "id": "6979398134",
-   "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
-   "summary": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard ",
-   "url": "https://arxiv.org/abs/2612.15329v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:17:39.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "3b370d32f7",
-   "title": "AI as an epistemic enhancer and its role in scientific understanding",
-   "summary": "This short essay overviews the history of using AI in physical sciences pre-deep learning and compares AI tools to other epistemic enhancers. It then discusses the difference between scientific discovery and understanding and the participation of human scientists.",
-   "url": "https://arxiv.org/abs/2612.15328v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:17:13.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "68af3d25ae",
-   "title": "LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4",
-   "summary": "We present LeanASP, a self-contained formalisation of the stable-model semantics of Answer Set Programming in Lean 4, using only standard library and containing no sorry. Every definition in the is executable, and every semantics in the chain -- reduct, completion, formulas, here-and-there, extensions -- is proved to agree with the Gelfond-Lifschitz in minimality form, Fages' tightness theorem, Lin-Zhao its proper lo",
-   "url": "https://arxiv.org/abs/2612.15324v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:14:21.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": []
-  },
-  {
-   "id": "4a96ca0f8a",
-   "title": "Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes",
-   "summary": "Detecting malicious API requests is difficult because legitimate changes, such as newly deployed endpoints, can be as rare as previously unseen attacks. A detector based on rarity alone therefore produces excessive false positives or misses novel threats. We present an unsupervised detection framework for general API request logs that combines Factorized Naive Bayes with lexical n-gram analysis and LLM-assisted triag",
-   "url": "https://arxiv.org/abs/2612.15320v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:13:17.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "6c39ccfcf6",
-   "title": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models",
-   "summary": "Many model-analysis workloads require evaluating thousands of vector-Jacobian products (VJPs) on a single forward execution. Standard reverse-mode automatic differentiation scales poorly in this regime; for instance, fitting the Jacobian lens on a 27B recurrent language model takes 336 seconds per prompt due to the redundant reconstruction of recurrent backward states. To resolve this bottleneck, we propose CotCache,",
-   "url": "https://arxiv.org/abs/2612.15311v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:04:53.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": []
-  },
-  {
-   "id": "779b837140",
-   "title": "Activation Steering and the Dynamics of Language Model Sampling",
-   "summary": "Activation steering modifies a language model's residual stream at inference time to promote a target behavior. A common approach identifies a steering direction from the difference between the latent-space means of contrastive examples, then adds a scaled version of this direction to the residual stream during generation. In this paper, we propose the first theoretical analysis of how steering changes generated text",
-   "url": "https://arxiv.org/abs/2612.15310v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:04:51.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
-   "tags": []
-  },
-  {
-   "id": "0d14483096",
-   "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-   "summary": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and extensible white-box scene representation, offering four core capa",
-   "url": "https://arxiv.org/abs/2612.15307v1",
-   "source": "arXiv (AI/CL/LG)",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-09T17:04:13.000Z",
-   "fs": "2026-12-10T04:04:30.130Z",
+   "ts": "2026-12-09T03:20:24.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
    "tags": []
   },
   {
@@ -11667,7 +11692,7 @@
    "ts": "2026-12-08T19:00:00.000Z",
    "fs": "2026-12-10T04:04:30.130Z",
    "tags": [],
-   "st": 1
+   "st": 3
   },
   {
    "id": "40473e6ae2",
@@ -11689,7 +11714,7 @@
     "الذكاء الاصطناعي",
     "الهواتف والأجهزة"
    ],
-   "st": 4
+   "st": 5
   },
   {
    "id": "d8b68d1b20",
@@ -11730,6 +11755,25 @@
    "fs": "2026-12-10T04:01:09.204Z",
    "tags": [],
    "st": 1
+  },
+  {
+   "id": "a97d886eb9",
+   "title": "Exploring Visual Representations for World-Action Models",
+   "summary": "In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take. Specifically, we conduct a controlled study (VR4WAM) that varies only this space and trains more than 100 world-action models of the same architecture from scratch. We first compare single spaces, two reconstruction latents from video and image",
+   "url": "https://huggingface.co/papers/2612.12528",
+   "source": "Hugging Face Papers",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "paper",
+   "company": "",
+   "ts": "2026-12-08T19:00:00.000Z",
+   "fs": "2026-12-10T04:01:09.204Z",
+   "tags": [],
+   "st": 14
   },
   {
    "id": "ec80ab52cd",
@@ -11793,31 +11837,10 @@
    "st": 1
   },
   {
-   "id": "f404c94952",
-   "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-   "summary": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kin",
-   "url": "https://huggingface.co/papers/2612.13820",
-   "source": "Hugging Face Papers",
-   "country": "",
-   "region": "dev",
-   "cat": "الشركات الناشئة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "paper",
-   "company": "",
-   "ts": "2026-12-07T19:00:00.000Z",
-   "fs": "2026-12-10T04:01:09.204Z",
-   "tags": [
-    "الشركات الناشئة"
-   ],
-   "st": 14
-  },
-  {
-   "id": "42ce4aa0df",
-   "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
-   "summary": "Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose solutions during pretraining, while biomedical agent benchmarks rarely test repository-level changes across languages against independent checks of scientific correctness. We introduce MedSWE-Bench, a benchmar",
-   "url": "https://huggingface.co/papers/2612.01540",
+   "id": "e46bedbd51",
+   "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+   "summary": "GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target localization and test refusal only when the target is missing, not when it is visible but blocked by a dialog or disabled",
+   "url": "https://huggingface.co/papers/2612.11116",
    "source": "Hugging Face Papers",
    "country": "",
    "region": "dev",
@@ -11828,9 +11851,9 @@
    "kind": "paper",
    "company": "",
    "ts": "2026-12-07T19:00:00.000Z",
-   "fs": "2026-12-10T04:01:09.204Z",
+   "fs": "2026-12-10T04:11:25.259Z",
    "tags": [],
-   "st": 13
+   "st": 1
   },
   {
    "id": "cbfafa7e8e",
@@ -11852,9 +11875,9 @@
     "الألعاب"
    ],
    "lg": "HLSL",
-   "st": 14399,
+   "st": 14405,
    "fk": 2309,
-   "gr": 8416,
+   "gr": 8422,
    "sp": [
     5983,
     7513,
@@ -11864,7 +11887,8 @@
     13240,
     13812,
     14398,
-    14399
+    14399,
+    14405
    ]
   },
   {
@@ -11889,9 +11913,8 @@
    "lg": "Assembly",
    "st": 6889,
    "fk": 1014,
-   "gr": 3574,
+   "gr": 3308,
    "sp": [
-    2130,
     2285,
     2522,
     2838,
@@ -11920,6 +11943,7 @@
     6798,
     6826,
     6889,
+    6889,
     6889
    ]
   },
@@ -11937,13 +11961,13 @@
    "also": [],
    "kind": "repo",
    "company": "",
-   "ts": "2026-12-10T03:56:39Z",
+   "ts": "2026-12-10T04:08:09Z",
    "fs": "2026-12-07T01:53:33.387Z",
    "tags": [],
    "lg": "JavaScript",
-   "st": 4981,
+   "st": 4994,
    "fk": 465,
-   "gr": 4198,
+   "gr": 4211,
    "sp": [
     783,
     1596,
@@ -11953,7 +11977,8 @@
     4005,
     4481,
     4979,
-    4981
+    4981,
+    4994
    ]
   },
   {
@@ -11978,9 +12003,8 @@
    "lg": "Python",
    "st": 4225,
    "fk": 495,
-   "gr": 1465,
+   "gr": 1420,
    "sp": [
-    2603,
     2628,
     2667,
     2699,
@@ -12009,6 +12033,7 @@
     4159,
     4187,
     4225,
+    4225,
     4225
    ]
   },
@@ -12032,14 +12057,15 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Python",
-   "st": 3828,
-   "fk": 561,
-   "gr": 1320,
+   "st": 3834,
+   "fk": 562,
+   "gr": 1326,
    "sp": [
     2508,
     3237,
     3827,
-    3828
+    3828,
+    3834
    ]
   },
   {
@@ -12062,11 +12088,10 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Python",
-   "st": 3622,
+   "st": 3623,
    "fk": 420,
-   "gr": 1227,
+   "gr": 1106,
    "sp": [
-    2171,
     2215,
     2277,
     2307,
@@ -12095,7 +12120,8 @@
     3606,
     3614,
     3622,
-    3622
+    3622,
+    3623
    ]
   },
   {
@@ -12121,9 +12147,8 @@
    "lg": "Python",
    "st": 3335,
    "fk": 321,
-   "gr": 399,
+   "gr": 373,
    "sp": [
-    2875,
     2886,
     2902,
     2920,
@@ -12152,6 +12177,7 @@
     3325,
     3332,
     3335,
+    3335,
     3335
    ]
   },
@@ -12175,9 +12201,9 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "C++",
-   "st": 2682,
+   "st": 2683,
    "fk": 264,
-   "gr": 1066,
+   "gr": 1067,
    "sp": [
     1616,
     2161,
@@ -12185,7 +12211,8 @@
     2548,
     2621,
     2682,
-    2682
+    2682,
+    2683
    ]
   },
   {
@@ -12206,15 +12233,16 @@
    "fs": "2026-12-09T00:44:02.435Z",
    "tags": [],
    "lg": "Python",
-   "st": 2426,
-   "fk": 1221,
-   "gr": 1167,
+   "st": 2427,
+   "fk": 1222,
+   "gr": 1168,
    "sp": [
     1259,
     1259,
     2382,
     2425,
-    2426
+    2426,
+    2427
    ]
   },
   {
@@ -12249,6 +12277,7 @@
     2159,
     2234,
     2287,
+    2287,
     2287
    ]
   },
@@ -12270,13 +12299,14 @@
    "fs": "2026-12-09T19:26:08.382Z",
    "tags": [],
    "lg": "C++",
-   "st": 1911,
-   "fk": 349,
-   "gr": 904,
+   "st": 1928,
+   "fk": 356,
+   "gr": 921,
    "sp": [
     1007,
     1907,
-    1911
+    1911,
+    1928
    ]
   },
   {
@@ -12300,16 +12330,17 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Rust",
-   "st": 1903,
+   "st": 1905,
    "fk": 227,
-   "gr": 1035,
+   "gr": 1037,
    "sp": [
     868,
     1276,
     1658,
     1761,
     1902,
-    1903
+    1903,
+    1905
    ]
   },
   {
@@ -12330,15 +12361,16 @@
    "fs": "2026-12-09T00:44:02.435Z",
    "tags": [],
    "lg": "Rust",
-   "st": 1684,
+   "st": 1685,
    "fk": 101,
-   "gr": 838,
+   "gr": 839,
    "sp": [
     846,
     1178,
     1508,
     1684,
-    1684
+    1684,
+    1685
    ]
   },
   {
@@ -12361,9 +12393,9 @@
     "الهواتف والأجهزة"
    ],
    "lg": "Swift",
-   "st": 1597,
+   "st": 1598,
    "fk": 165,
-   "gr": 632,
+   "gr": 633,
    "sp": [
     965,
     1192,
@@ -12371,7 +12403,8 @@
     1449,
     1519,
     1596,
-    1597
+    1597,
+    1598
    ]
   },
   {
@@ -12392,9 +12425,9 @@
    "fs": "2026-12-07T01:53:33.387Z",
    "tags": [],
    "lg": "Lean",
-   "st": 1474,
+   "st": 1475,
    "fk": 172,
-   "gr": 562,
+   "gr": 563,
    "sp": [
     912,
     1116,
@@ -12404,7 +12437,8 @@
     1434,
     1456,
     1474,
-    1474
+    1474,
+    1475
    ]
   },
   {
@@ -12426,15 +12460,16 @@
    "tags": [
     "الذكاء الاصطناعي"
    ],
-   "st": 1418,
+   "st": 1419,
    "fk": 19,
-   "gr": 634,
+   "gr": 635,
    "sp": [
     784,
     982,
     1341,
     1418,
-    1418
+    1418,
+    1419
    ]
   },
   {
@@ -12451,7 +12486,7 @@
    "also": [],
    "kind": "repo",
    "company": "",
-   "ts": "2026-12-10T03:36:38Z",
+   "ts": "2026-12-10T04:09:35Z",
    "fs": "2026-12-08T02:03:33.034Z",
    "tags": [],
    "lg": "Python",
@@ -12464,6 +12499,7 @@
     1168,
     1300,
     1339,
+    1383,
     1383,
     1383
    ]
@@ -12510,6 +12546,7 @@
     1320,
     1328,
     1333,
+    1333,
     1333
    ]
   },
@@ -12554,6 +12591,7 @@
     1301,
     1304,
     1306,
+    1306,
     1306
    ]
   },
@@ -12585,6 +12623,7 @@
     1085,
     1137,
     1157,
+    1157,
     1157
    ]
   },
@@ -12610,15 +12649,16 @@
     "الألعاب"
    ],
    "lg": "Python",
-   "st": 1132,
+   "st": 1133,
    "fk": 162,
-   "gr": 280,
+   "gr": 281,
    "sp": [
     852,
     1049,
     1093,
     1132,
-    1132
+    1132,
+    1133
    ]
   },
   {
@@ -12652,6 +12692,7 @@
     904,
     939,
     973,
+    973,
     973
    ]
   },
@@ -12678,6 +12719,7 @@
    "gr": 1,
    "sp": [
     944,
+    945,
     945
    ]
   },
@@ -12699,12 +12741,13 @@
    "fs": "2026-12-10T04:01:09.204Z",
    "tags": [],
    "lg": "JavaScript",
-   "st": 944,
+   "st": 945,
    "fk": 100,
-   "gr": 0,
+   "gr": 1,
    "sp": [
     944,
-    944
+    944,
+    945
    ]
   },
   {
@@ -12727,10 +12770,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -12759,7 +12801,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -12780,10 +12823,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -12812,7 +12854,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -12835,10 +12878,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -12867,7 +12909,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -12888,10 +12931,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -12920,7 +12962,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -12943,10 +12986,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -12975,7 +13017,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -12996,10 +13039,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13028,7 +13070,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13049,10 +13092,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13081,7 +13123,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13102,10 +13145,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13134,7 +13176,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13155,10 +13198,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13187,7 +13229,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13210,10 +13253,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13242,7 +13284,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13265,10 +13308,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13297,7 +13339,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13318,10 +13361,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13350,7 +13392,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13371,10 +13414,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13403,7 +13445,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13424,10 +13467,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13456,7 +13498,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13477,10 +13520,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13509,7 +13551,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13530,10 +13573,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13562,7 +13604,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13585,10 +13628,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13617,7 +13659,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13638,10 +13681,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13670,7 +13712,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13691,10 +13734,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 206443,
-   "gr": 4354,
+   "st": 206445,
+   "gr": 4194,
    "sp": [
-    201461,
     201573,
     201727,
     201887,
@@ -13723,7 +13765,8 @@
     206174,
     206308,
     206442,
-    206443
+    206443,
+    206445
    ]
   },
   {
@@ -13749,9 +13792,8 @@
    "lg": "JavaScript",
    "st": 27558,
    "fk": 3673,
-   "gr": 4957,
+   "gr": 4781,
    "sp": [
-    21965,
     22031,
     22231,
     22413,
@@ -13780,6 +13822,7 @@
     27354,
     27480,
     27556,
+    27558,
     27558
    ]
   },
@@ -13806,9 +13849,8 @@
    "lg": "Python",
    "st": 26445,
    "fk": 1958,
-   "gr": 2646,
+   "gr": 2510,
    "sp": [
-    23375,
     23420,
     23531,
     23639,
@@ -13837,6 +13879,7 @@
     26320,
     26381,
     26444,
+    26445,
     26445
    ]
   },
@@ -13861,11 +13904,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 17495,
+   "st": 17496,
    "fk": 2505,
-   "gr": 3159,
+   "gr": 2984,
    "sp": [
-    13954,
     14019,
     14131,
     14216,
@@ -13894,7 +13936,8 @@
     17364,
     17427,
     17493,
-    17495
+    17495,
+    17496
    ]
   },
   {
@@ -13919,9 +13962,9 @@
    ],
    "sub": "agent",
    "lg": "Rust",
-   "st": 16130,
-   "fk": 1309,
-   "gr": 3319,
+   "st": 16139,
+   "fk": 1310,
+   "gr": 3328,
    "sp": [
     12811,
     13474,
@@ -13929,7 +13972,8 @@
     14792,
     15509,
     16125,
-    16130
+    16130,
+    16139
    ]
   },
   {
@@ -13951,11 +13995,10 @@
    "tags": [],
    "sub": "library",
    "lg": "Rust",
-   "st": 15725,
+   "st": 15727,
    "fk": 1341,
-   "gr": 4413,
+   "gr": 4245,
    "sp": [
-    10747,
     10837,
     11007,
     11113,
@@ -13984,7 +14027,8 @@
     15517,
     15626,
     15724,
-    15725
+    15725,
+    15727
    ]
   },
   {
@@ -14011,9 +14055,8 @@
    "lg": "JavaScript",
    "st": 12090,
    "fk": 1498,
-   "gr": 2268,
+   "gr": 2188,
    "sp": [
-    9638,
     9659,
     9714,
     9742,
@@ -14042,6 +14085,7 @@
     12001,
     12047,
     12090,
+    12090,
     12090
    ]
   },
@@ -14068,9 +14112,8 @@
    "lg": "Python",
    "st": 11922,
    "fk": 2170,
-   "gr": 982,
+   "gr": 951,
    "sp": [
-    10821,
     10841,
     10868,
     10898,
@@ -14099,6 +14142,7 @@
     11891,
     11902,
     11922,
+    11922,
     11922
    ]
   },
@@ -14125,9 +14169,8 @@
    "lg": "Python",
    "st": 11594,
    "fk": 2805,
-   "gr": 1520,
+   "gr": 1468,
    "sp": [
-    9900,
     9922,
     9962,
     10006,
@@ -14156,6 +14199,7 @@
     11520,
     11560,
     11594,
+    11594,
     11594
    ]
   },
@@ -14178,9 +14222,9 @@
    "tags": [],
    "sub": "agent",
    "lg": "Python",
-   "st": 9373,
+   "st": 9375,
    "fk": 676,
-   "gr": 6821,
+   "gr": 6823,
    "sp": [
     2552,
     2827,
@@ -14193,7 +14237,8 @@
     8973,
     9172,
     9372,
-    9373
+    9373,
+    9375
    ]
   },
   {
@@ -14220,9 +14265,8 @@
    "lg": "HTML",
    "st": 8995,
    "fk": 685,
-   "gr": 948,
+   "gr": 912,
    "sp": [
-    7935,
     7947,
     7972,
     7997,
@@ -14251,6 +14295,7 @@
     8943,
     8975,
     8995,
+    8995,
     8995
    ]
   },
@@ -14275,9 +14320,8 @@
    "lg": "JavaScript",
    "st": 8519,
    "fk": 829,
-   "gr": 616,
+   "gr": 591,
    "sp": [
-    7810,
     7824,
     7846,
     7863,
@@ -14306,6 +14350,7 @@
     8496,
     8513,
     8519,
+    8519,
     8519
    ]
   },
@@ -14333,9 +14378,8 @@
    "lg": "Python",
    "st": 8387,
    "fk": 998,
-   "gr": 572,
+   "gr": 542,
    "sp": [
-    7735,
     7746,
     7765,
     7787,
@@ -14364,6 +14408,7 @@
     8368,
     8377,
     8387,
+    8387,
     8387
    ]
   },
@@ -14388,9 +14433,8 @@
    "lg": "Rust",
    "st": 7169,
    "fk": 565,
-   "gr": 2386,
+   "gr": 2304,
    "sp": [
-    4440,
     4504,
     4595,
     4676,
@@ -14419,6 +14463,7 @@
     7119,
     7144,
     7169,
+    7169,
     7169
    ]
   },
@@ -14446,9 +14491,8 @@
    "lg": "JavaScript",
    "st": 6904,
    "fk": 471,
-   "gr": 193,
+   "gr": 189,
    "sp": [
-    6698,
     6703,
     6704,
     6707,
@@ -14477,6 +14521,7 @@
     6894,
     6898,
     6904,
+    6904,
     6904
    ]
   },
@@ -14494,18 +14539,17 @@
    "also": [],
    "kind": "tool",
    "company": "Anthropic",
-   "ts": "2026-12-10T04:02:33Z",
+   "ts": "2026-12-10T04:07:26Z",
    "fs": "2026-11-27T12:25:57.275Z",
    "tags": [
     "الذكاء الاصطناعي"
    ],
    "sub": "agent",
    "lg": "TypeScript",
-   "st": 6498,
+   "st": 6500,
    "fk": 981,
-   "gr": 3324,
+   "gr": 3079,
    "sp": [
-    2176,
     2367,
     2699,
     2914,
@@ -14534,7 +14578,8 @@
     6421,
     6455,
     6498,
-    6498
+    6498,
+    6500
    ]
   },
   {
@@ -14560,9 +14605,8 @@
    "lg": "Python",
    "st": 6346,
    "fk": 823,
-   "gr": 954,
+   "gr": 892,
    "sp": [
-    5203,
     5227,
     5264,
     5320,
@@ -14591,6 +14635,7 @@
     6301,
     6325,
     6346,
+    6346,
     6346
    ]
   },
@@ -14617,9 +14662,8 @@
    "lg": "TypeScript",
    "st": 6178,
    "fk": 486,
-   "gr": 726,
+   "gr": 697,
    "sp": [
-    5362,
     5373,
     5403,
     5423,
@@ -14648,6 +14692,7 @@
     6154,
     6171,
     6178,
+    6178,
     6178
    ]
   },
@@ -14672,7 +14717,7 @@
    "lg": "JavaScript",
    "st": 5896,
    "fk": 484,
-   "gr": 3863,
+   "gr": 3662,
    "sp": [
     1396,
     1697,
@@ -14701,6 +14746,7 @@
     5773,
     5848,
     5895,
+    5896,
     5896
    ]
   },
@@ -14727,9 +14773,8 @@
    "lg": "Python",
    "st": 5500,
    "fk": 528,
-   "gr": 2426,
+   "gr": 2277,
    "sp": [
-    3007,
     3010,
     3019,
     3041,
@@ -14758,6 +14803,7 @@
     5363,
     5422,
     5499,
+    5500,
     5500
    ]
   },
@@ -14782,9 +14828,9 @@
    ],
    "sub": "library",
    "lg": "Python",
-   "st": 5138,
+   "st": 5139,
    "fk": 469,
-   "gr": 3621,
+   "gr": 3396,
    "sp": [
     1517,
     1743,
@@ -14810,7 +14856,8 @@
     5100,
     5119,
     5138,
-    5138
+    5138,
+    5139
    ]
   },
   {
@@ -14836,9 +14883,8 @@
    "lg": "TypeScript",
    "st": 5134,
    "fk": 250,
-   "gr": 2557,
+   "gr": 2450,
    "sp": [
-    1252,
     1465,
     2272,
     2397,
@@ -14867,6 +14913,7 @@
     5039,
     5085,
     5134,
+    5134,
     5134
    ]
   },
@@ -14884,12 +14931,12 @@
    "also": [],
    "kind": "tool",
    "company": "",
-   "ts": "2026-12-10T03:56:39Z",
+   "ts": "2026-12-10T04:08:09Z",
    "fs": "2026-12-07T01:53:33.387Z",
    "tags": [],
    "sub": "agent",
    "lg": "JavaScript",
-   "st": 4981,
+   "st": 4994,
    "fk": 465,
    "sp": [
     783,
@@ -14900,7 +14947,8 @@
     4005,
     4481,
     4979,
-    4981
+    4981,
+    4994
    ]
   },
   {
@@ -14927,9 +14975,8 @@
    "lg": "Python",
    "st": 4508,
    "fk": 268,
-   "gr": 427,
+   "gr": 414,
    "sp": [
-    4038,
     4046,
     4057,
     4065,
@@ -14958,6 +15005,7 @@
     4492,
     4504,
     4507,
+    4508,
     4508
    ]
   },
@@ -14983,11 +15031,10 @@
    ],
    "sub": "skill",
    "lg": "Kotlin",
-   "st": 4325,
+   "st": 4326,
    "fk": 540,
-   "gr": 546,
+   "gr": 541,
    "sp": [
-    3750,
     3758,
     3766,
     3772,
@@ -15016,7 +15063,8 @@
     4270,
     4297,
     4325,
-    4325
+    4325,
+    4326
    ]
   },
   {
@@ -15043,7 +15091,6 @@
    "st": 4225,
    "fk": 495,
    "sp": [
-    2603,
     2628,
     2667,
     2699,
@@ -15072,6 +15119,7 @@
     4159,
     4187,
     4225,
+    4225,
     4225
    ]
   },
@@ -15094,11 +15142,10 @@
    "tags": [],
    "sub": "skill",
    "lg": "Python",
-   "st": 4112,
+   "st": 4113,
    "fk": 601,
-   "gr": 374,
+   "gr": 361,
    "sp": [
-    3652,
     3666,
     3686,
     3705,
@@ -15127,7 +15174,8 @@
     4093,
     4098,
     4112,
-    4112
+    4112,
+    4113
    ]
   },
   {
@@ -15151,11 +15199,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 3702,
+   "st": 3703,
    "fk": 103,
-   "gr": 115,
+   "gr": 112,
    "sp": [
-    3568,
     3573,
     3577,
     3580,
@@ -15184,7 +15231,8 @@
     3694,
     3698,
     3702,
-    3702
+    3702,
+    3703
    ]
   },
   {
@@ -15209,10 +15257,9 @@
    "sub": "skill",
    "lg": "JavaScript",
    "st": 3666,
-   "fk": 362,
-   "gr": 888,
+   "fk": 363,
+   "gr": 868,
    "sp": [
-    2684,
     2694,
     2720,
     2740,
@@ -15241,6 +15288,7 @@
     3637,
     3656,
     3666,
+    3666,
     3666
    ]
   },
@@ -15267,9 +15315,8 @@
    "sub": "skill",
    "st": 3659,
    "fk": 354,
-   "gr": 665,
+   "gr": 628,
    "sp": [
-    2894,
     2903,
     2935,
     2968,
@@ -15298,6 +15345,7 @@
     3626,
     3648,
     3659,
+    3659,
     3659
    ]
   },
@@ -15322,9 +15370,8 @@
    "lg": "JavaScript",
    "st": 3574,
    "fk": 368,
-   "gr": 257,
+   "gr": 248,
    "sp": [
-    3271,
     3276,
     3289,
     3303,
@@ -15353,6 +15400,7 @@
     3564,
     3570,
     3574,
+    3574,
     3574
    ]
   },
@@ -15377,9 +15425,9 @@
    ],
    "sub": "skill",
    "lg": "JavaScript",
-   "st": 3481,
+   "st": 3482,
    "fk": 324,
-   "gr": 905,
+   "gr": 906,
    "sp": [
     2576,
     2753,
@@ -15398,7 +15446,8 @@
     3454,
     3467,
     3481,
-    3481
+    3481,
+    3482
    ]
   },
   {
@@ -15424,9 +15473,8 @@
    "lg": "HTML",
    "st": 3264,
    "fk": 398,
-   "gr": 311,
+   "gr": 292,
    "sp": [
-    2920,
     2922,
     2934,
     2944,
@@ -15454,6 +15502,7 @@
     3232,
     3251,
     3259,
+    3264,
     3264,
     3264
    ]
@@ -15507,6 +15556,7 @@
     3191,
     3200,
     3211,
+    3211,
     3211
    ]
   },
@@ -15531,9 +15581,8 @@
    "lg": "TypeScript",
    "st": 3179,
    "fk": 182,
-   "gr": 186,
+   "gr": 181,
    "sp": [
-    2976,
     2977,
     2982,
     2981,
@@ -15562,6 +15611,7 @@
     3170,
     3174,
     3179,
+    3179,
     3179
    ]
   },
@@ -15586,7 +15636,7 @@
    "lg": "TypeScript",
    "st": 3000,
    "fk": 270,
-   "gr": 797,
+   "gr": 727,
    "sp": [
     1756,
     2203,
@@ -15613,6 +15663,7 @@
     2975,
     2987,
     2999,
+    3000,
     3000
    ]
   },
@@ -15639,9 +15690,8 @@
    "lg": "JavaScript",
    "st": 2888,
    "fk": 375,
-   "gr": 517,
+   "gr": 494,
    "sp": [
-    2251,
     2261,
     2299,
     2325,
@@ -15669,6 +15719,7 @@
     2857,
     2876,
     2882,
+    2888,
     2888,
     2888
    ]
@@ -15713,6 +15764,7 @@
     2502,
     2503,
     2504,
+    2504,
     2504
    ]
   },
@@ -15739,9 +15791,8 @@
    "lg": "Python",
    "st": 2471,
    "fk": 522,
-   "gr": 521,
+   "gr": 512,
    "sp": [
-    1911,
     1918,
     1918,
     1935,
@@ -15770,6 +15821,7 @@
     2458,
     2464,
     2471,
+    2471,
     2471
    ]
   },
@@ -15795,14 +15847,15 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 2436,
+   "st": 2437,
    "fk": 126,
-   "gr": 130,
+   "gr": 131,
    "sp": [
     2306,
     2315,
     2436,
-    2436
+    2436,
+    2437
    ]
   },
   {
@@ -15834,6 +15887,7 @@
     1652,
     1760,
     2327,
+    2327,
     2327
    ]
   },
@@ -15860,12 +15914,13 @@
    ],
    "sub": "agent",
    "lg": "Rust",
-   "st": 2273,
-   "fk": 4391,
-   "gr": 0,
+   "st": 2274,
+   "fk": 4392,
+   "gr": 1,
    "sp": [
     2273,
-    2273
+    2273,
+    2274
    ]
   },
   {
@@ -15905,7 +15960,7 @@
    "ts": "2026-12-03T02:45:46.000Z",
    "fs": "2026-12-04T09:44:34.031Z",
    "tags": [],
-   "st": 7582,
+   "st": 7586,
    "dl": 185717
   },
   {
@@ -15945,7 +16000,7 @@
    "ts": "2026-12-03T04:11:31.000Z",
    "fs": "2026-12-04T09:44:34.031Z",
    "tags": [],
-   "st": 3047,
+   "st": 3048,
    "dl": 19657794
   },
   {
@@ -15985,7 +16040,7 @@
    "ts": "2026-11-23T19:59:25.000Z",
    "fs": "2026-12-02T16:10:26.590Z",
    "tags": [],
-   "st": 2893,
+   "st": 2894,
    "dl": 35188
   },
   {
@@ -16025,7 +16080,7 @@
    "ts": "2026-12-05T18:27:15.000Z",
    "fs": "2026-12-06T19:17:44.187Z",
    "tags": [],
-   "st": 1322,
+   "st": 1323,
    "dl": 1597387
   },
   {
@@ -16045,7 +16100,7 @@
    "ts": "2026-12-04T05:56:38.000Z",
    "fs": "2026-12-05T19:16:47.440Z",
    "tags": [],
-   "st": 1204,
+   "st": 1208,
    "dl": 298712
   },
   {

@@ -1,13 +1,13 @@
 {
  "v": 1,
- "updated": "2026-12-25T19:51:35.539Z",
+ "updated": "2026-12-26T00:01:54.650Z",
  "seed": false,
  "sources": [
   {
    "id": "aitnews",
    "name": "البوابة التقنية",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "tech-wd",
@@ -43,8 +43,8 @@
   {
    "id": "arabnews",
    "name": "Arab News",
-   "ok": null,
-   "err": "cooldown"
+   "ok": false,
+   "err": "HTTP 403"
   },
   {
    "id": "timesofoman",
@@ -306,8 +306,8 @@
   {
    "id": "newsofbahrain",
    "name": "The Daily Tribune",
-   "ok": null,
-   "err": "cooldown"
+   "ok": false,
+   "err": "HTTP 403"
   },
   {
    "id": "tra-bh",
@@ -593,8 +593,8 @@
   {
    "id": "techeu",
    "name": "Tech.eu",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "sifted",
@@ -855,8 +855,8 @@
   {
    "id": "importai",
    "name": "Import AI",
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": null,
+   "err": "cooldown"
   },
   {
    "id": "lastweekinai",
@@ -998,7 +998,8 @@
   {
    "id": "fayerwayer",
    "name": "FayerWayer",
-   "ok": true
+   "ok": false,
+   "err": "HTTP 404"
   },
   {
    "id": "deeplearning-batch",
@@ -1346,14 +1347,14 @@
   }
  ],
  "report": {
-  "title": "ملخص اليوم 2026-12-25",
-  "text": "رصدت آفاق التقنية 222 خبراً خلال آخر 24 ساعة، منها 0 بمستوى «مهم جداً» أو أعلى.\nأعلى الأخبار درجة: [VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats (Dark Reading).",
+  "title": "ملخص اليوم 2026-12-26",
+  "text": "رصدت آفاق التقنية 215 خبراً خلال آخر 24 ساعة، منها 0 بمستوى «مهم جداً» أو أعلى.\nأعلى الأخبار درجة: [VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats (Dark Reading).",
   "top": [
    "d6e1c80afc",
    "1e93af7353",
-   "1e13733a44",
-   "58da5227ae",
-   "8205032c34"
+   "fd5da49935",
+   "3ed2d57905",
+   "41b3cbe5ba"
   ],
   "watch": []
  },
@@ -1372,7 +1373,7 @@
    "also": [],
    "kind": "news",
    "company": "",
-   "ts": "2026-12-25T19:51:45.706Z",
+   "ts": "2026-12-26T00:02:04.081Z",
    "fs": "2026-12-23T17:21:09.469Z",
    "tags": []
   },
@@ -1390,10 +1391,74 @@
    "also": [],
    "kind": "news",
    "company": "",
-   "ts": "2026-12-25T19:51:38.391Z",
+   "ts": "2026-12-26T00:01:57.475Z",
    "fs": "2026-11-18T06:19:00.035Z",
    "tags": [],
    "off": true
+  },
+  {
+   "id": "fd5da49935",
+   "title": "Open-source AI backers plan Washington push against ID checks for models",
+   "summary": "Supporters of open-source AI are organising to influence the next US Congress, Semafor reported on Wednesday. Hugging Face chief executive Clément Delangue, Firefox maker Mozilla, and several non-profit groups are involved. One of their main targets is a bill that would track who downloads some Chinese AI models. Open models are ones that anyone can [&hellip;] This story continues at The Next Web",
+   "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
+   "source": "The Next Web",
+   "country": "NL",
+   "region": "europe",
+   "cat": "المصادر المفتوحة",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Hugging Face",
+   "ts": "2026-12-25T20:19:36.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "المصادر المفتوحة",
+    "الذكاء الاصطناعي"
+   ]
+  },
+  {
+   "id": "3ed2d57905",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "summary": "نقاش على Hacker News: 147 نقطة و96 تعليق",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Anthropic",
+   "ts": "2026-12-25T19:58:31Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الأمن السيبراني",
+    "الذكاء الاصطناعي"
+   ],
+   "ugc": true
+  },
+  {
+   "id": "41b3cbe5ba",
+   "title": "Jev 1.16",
+   "summary": "نقاش على Hacker News: 130 نقطة و71 تعليق",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T19:15:02Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الأمن السيبراني"
+   ],
+   "ugc": true
   },
   {
    "id": "1e13733a44",
@@ -1414,6 +1479,48 @@
    "tags": [
     "الأمن السيبراني"
    ]
+  },
+  {
+   "id": "9733a69fd4",
+   "title": "Challenging projects every programmer should try (2019)",
+   "summary": "نقاش على Hacker News: 106 نقطة و54 تعليق",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T18:26:27Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الأمن السيبراني"
+   ],
+   "ugc": true
+  },
+  {
+   "id": "d53769808f",
+   "title": "Freenet 1.0",
+   "summary": "نقاش على Hacker News: 601 نقطة و194 تعليق",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T18:01:56Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الأمن السيبراني"
+   ],
+   "ugc": true
   },
   {
    "id": "58da5227ae",
@@ -1457,8 +1564,8 @@
   },
   {
    "id": "e3529078d4",
-   "title": "Inference Cooperative is AI under users' control",
-   "summary": "نقاش على Hacker News: 175 نقطة و68 تعليق",
+   "title": "Inference Cooperative",
+   "summary": "نقاش على Hacker News: 263 نقطة و99 تعليق",
    "url": "https://docs.inference.coop/",
    "source": "Hacker News",
    "country": "US",
@@ -1472,15 +1579,14 @@
    "ts": "2026-12-25T15:49:54Z",
    "fs": "2026-12-25T19:51:35.539Z",
    "tags": [
-    "الأمن السيبراني",
-    "الذكاء الاصطناعي"
+    "الأمن السيبراني"
    ],
    "ugc": true
   },
   {
    "id": "52f2b5658e",
    "title": "Found a backdoor on my NixOS laptop",
-   "summary": "نقاش على Hacker News: 398 نقطة و274 تعليق",
+   "summary": "نقاش على Hacker News: 492 نقطة و382 تعليق",
    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
    "source": "Hacker News",
    "country": "US",
@@ -1520,27 +1626,6 @@
    ]
   },
   {
-   "id": "eb419aa4e6",
-   "title": "Coinbase Hack – $80M+ Stolen",
-   "summary": "نقاش على Hacker News: 213 نقطة و49 تعليق",
-   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-   "source": "Hacker News",
-   "country": "US",
-   "region": "america",
-   "cat": "الأمن السيبراني",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T14:24:43Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الأمن السيبراني"
-   ],
-   "ugc": true
-  },
-  {
    "id": "a4222ff60b",
    "title": "هونر تستعد لإطلاق أول هواتفها القابلة للطي بشاشة عريضة في فبراير",
    "summary": "تعتزم شركة هونر الصينية الكشف عن أول هواتفها القابلة للطي بتصميم عريض، على غرار هاتف هواوي Pura X Max، في فبراير 2027 عقب عطلة رأس السنة… مقال: هونر تستعد لإطلاق أول هواتفها القابلة للطي بشاشة عريضة في فبراير من عالم التقنية .",
@@ -1563,7 +1648,7 @@
   {
    "id": "ff7f574f13",
    "title": "The Grug Brained Developer (2022)",
-   "summary": "نقاش على Hacker News: 471 نقطة و163 تعليق",
+   "summary": "نقاش على Hacker News: 558 نقطة و183 تعليق",
    "url": "https://grugbrain.dev/",
    "source": "Hacker News",
    "country": "US",
@@ -1641,27 +1726,6 @@
    ]
   },
   {
-   "id": "6363b5bccb",
-   "title": "Opus disagreed with my decisions changed my project and lied about it",
-   "summary": "نقاش على Hacker News: 720 نقطة و300 تعليق",
-   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-   "source": "Hacker News",
-   "country": "US",
-   "region": "america",
-   "cat": "الأمن السيبراني",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T12:45:18Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الأمن السيبراني"
-   ],
-   "ugc": true
-  },
-  {
    "id": "0bfed3d24b",
    "title": "Oppo Launches Reno17 F With Updated Chipset and Aluminum Frame",
    "summary": "Oppo has launched the Reno17 F in Indonesia, bringing a modest upgrade over last year’s Reno16 F. The new smartphone features a brighter display, an aluminum frame, and an updated chipset. However, most of its camera hardware remains unchanged. The Reno17 F comes with a 6.57-inch AMOLED display, offering 1080 x 2372 resolution and a […] The post Oppo Launches Reno17 F With Updated Chipset and Aluminum Frame appeared ",
@@ -1702,27 +1766,6 @@
    ]
   },
   {
-   "id": "c4c044120c",
-   "title": "KFC Japan breach exposes up to 17.45M app accounts",
-   "summary": "نقاش على Hacker News: 206 نقطة و131 تعليق",
-   "url": "https://japan.kfc.co.jp/news_release/8208",
-   "source": "Hacker News",
-   "country": "US",
-   "region": "america",
-   "cat": "الأمن السيبراني",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T11:12:12Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الأمن السيبراني"
-   ],
-   "ugc": true
-  },
-  {
    "id": "4d613111ec",
    "title": "Major Scam at Soneri Bank Raises Questions Over Banking Security",
    "summary": "The National Cyber Crime Investigation Agency (NCCIA) has uncovered a major scam involving Soneri Bank, raising fresh concerns about banking security in Pakistan. The case has also drawn attention from the State Bank of Pakistan (SBP), which may take action against the bank’s management and sponsors. The investigation follows the October 2026 arrest of a […] The post Major Scam at Soneri Bank Raises Questions Over Ba",
@@ -1739,6 +1782,27 @@
    "ts": "2026-12-25T10:45:27.000Z",
    "fs": "2026-12-25T13:51:21.692Z",
    "tags": []
+  },
+  {
+   "id": "d4bb4ffdac",
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "summary": "نقاش على Hacker News: 105 نقطة و19 تعليق",
+   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T09:12:35Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الأمن السيبراني"
+   ],
+   "ugc": true
   },
   {
    "id": "1a9c081a82",
@@ -1858,48 +1922,6 @@
    "tags": [
     "الذكاء الاصطناعي"
    ]
-  },
-  {
-   "id": "be7c5a35b5",
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "summary": "نقاش على Hacker News: 1339 نقطة و412 تعليق",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "source": "Hacker News",
-   "country": "US",
-   "region": "america",
-   "cat": "الأمن السيبراني",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T05:34:38Z",
-   "fs": "2026-12-25T13:51:21.692Z",
-   "tags": [
-    "الأمن السيبراني"
-   ],
-   "ugc": true
-  },
-  {
-   "id": "fb0020e822",
-   "title": "Anacron was backdoored, what now",
-   "summary": "نقاش على Hacker News: 230 نقطة و143 تعليق",
-   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-   "source": "Hacker News",
-   "country": "US",
-   "region": "america",
-   "cat": "الأمن السيبراني",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T03:05:17Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الأمن السيبراني"
-   ],
-   "ugc": true
   },
   {
    "id": "7b2765e128",
@@ -2905,69 +2927,6 @@
    "off": true
   },
   {
-   "id": "53146908cd",
-   "title": "JiranSecurity Unveils PQC Certificate Management Solution",
-   "summary": "JiranSecurity unveiled Q-Shift CA, a certificate issuance and management solution supporting post-quantum cryptography (PQC), on Dec. 21.Q-Shift CA complies with the ML-DSA digital signature and ML-KEM key encapsulation algorithm standards established by the US National Institute of Standards and Te",
-   "url": "https://www.thelec.net/news/articleView.html?idxno=16629",
-   "source": "The Elec",
-   "country": "KR",
-   "region": "asia",
-   "cat": "الحوسبة الكمية",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T23:52:11.000Z",
-   "fs": "2026-12-24T03:18:00.935Z",
-   "tags": [
-    "الحوسبة الكمية"
-   ]
-  },
-  {
-   "id": "e1f91e2e12",
-   "title": "SAP in Talks to Acquire Pigment",
-   "summary": "Global enterprise software provider SAP is in talks to acquire Pigment, a business planning software startup. The move appears aimed at strengthening its autonomous artificial intelligence (AI) business.CNBC reported that the acquisition could be valued at $3 billion (4.013 trillion won), while the",
-   "url": "https://www.thelec.net/news/articleView.html?idxno=16731",
-   "source": "The Elec",
-   "country": "KR",
-   "region": "asia",
-   "cat": "الذكاء الاصطناعي",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T23:50:45.000Z",
-   "fs": "2026-12-24T03:18:00.935Z",
-   "tags": [
-    "الذكاء الاصطناعي",
-    "الشركات الناشئة"
-   ]
-  },
-  {
-   "id": "c47bedd059",
-   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-   "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-   "source": "Dark Reading",
-   "country": "US",
-   "region": "america",
-   "cat": "وكلاء الذكاء الاصطناعي",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T22:51:14.000Z",
-   "fs": "2026-12-24T18:46:30.908Z",
-   "tags": [
-    "وكلاء الذكاء الاصطناعي",
-    "الذكاء الاصطناعي",
-    "الشركات الناشئة"
-   ]
-  },
-  {
    "id": "5f7f2ef879",
    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
    "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
@@ -3011,49 +2970,6 @@
    "off": true
   },
   {
-   "id": "ba7b2cebed",
-   "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
-   "summary": "YouTuber Morph streams GTA 6 from an Xbox Series X to a Clearblue pregnancy test fitted with a 160 x 80 screen.",
-   "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
-   "source": "Tom's Hardware",
-   "country": "US",
-   "region": "america",
-   "cat": "الألعاب",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T20:00:00.000Z",
-   "fs": "2026-12-23T22:59:17.114Z",
-   "tags": [
-    "الألعاب"
-   ]
-  },
-  {
-   "id": "4d1113ab7d",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "summary": "نقاش على Hacker News: 1876 نقطة و660 تعليق",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "source": "Hacker News",
-   "country": "US",
-   "region": "america",
-   "cat": "المصادر المفتوحة",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T19:17:45Z",
-   "fs": "2026-12-23T17:21:09.469Z",
-   "tags": [
-    "المصادر المفتوحة",
-    "الأمن السيبراني",
-    "الذكاء الاصطناعي"
-   ],
-   "ugc": true
-  },
-  {
    "id": "198fd15803",
    "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
    "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .",
@@ -3071,27 +2987,6 @@
    "fs": "2026-12-23T22:59:17.114Z",
    "tags": [],
    "off": true
-  },
-  {
-   "id": "5e65840bd2",
-   "title": "Shellvetica",
-   "summary": "نقاش على Hacker News: 1437 نقطة و168 تعليق",
-   "url": "https://eieio.games/shellvetica/",
-   "source": "Hacker News",
-   "country": "US",
-   "region": "america",
-   "cat": "الأمن السيبراني",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T17:13:48Z",
-   "fs": "2026-12-23T22:59:17.114Z",
-   "tags": [
-    "الأمن السيبراني"
-   ],
-   "ugc": true
   },
   {
    "id": "43724156f4",
@@ -3751,6 +3646,960 @@
    "off": true
   },
   {
+   "id": "41bce496d0",
+   "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+   "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
+   "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+   "source": "GIGAZINE",
+   "country": "JP",
+   "region": "asia",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-26T00:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ]
+  },
+  {
+   "id": "c46fd46b83",
+   "title": "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
+   "summary": "[지디넷코리아]중국 연구진이 국수처럼 가늘고 긴 형태의 먹을 수 있는 배터리를 개발해 주목받고 있다.과학매체 인터레스팅엔지니어링은 중국 푸단대학교 연구진이 기존의 부피가 큰 배터리를 대체해 심장박동기나 위 자극기 등 체내 이식형 의료기기에 전력을 공급할 수 있는 먹을 수 있는 배터리를 개발했다고 최근 보도했다. 해당 연구 결과는 국제학술지 '사이언스'에 게재됐다.체내 이식형 의료기기는 오랫동안 배터리 문제를 안고 있었다. 배터리가 기기 전체 부피의 최대 90%를 차지할 수 있는 데다, 전력이 소진되면 배터리를 교체하기 위해 추가 수술을 받아야 하기 때문이다.이번에 개발된 기술은 체내에서 서서히 분해되는 배터리를 활용해 이러한 문제를 해결할 가능성을 제시한다.이 배터리는 삼킨 뒤 소화관을 통과하면서 의료기기에 자석으로 부착돼 약 24시간 동안 ",
+   "url": "https://zdnet.co.kr/view/?no=20261226071047",
+   "source": "ZDNet Korea",
+   "country": "KR",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:57:29.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "e9bf74df72",
+   "title": "A look back at the European unicorns of 2026",
+   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "source": "TechCrunch",
+   "country": "US",
+   "region": "america",
+   "cat": "الشركات الناشئة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:45:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "ef1f179da2",
+   "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+   "summary": "IT之家 12 月 26 日消息，据外媒 Neowin 报道，当地时间 24 日，同行评审学术期刊《科学》刊登了一项研究。研究人员测试了谷歌、OpenAI 和 Anthropic 等公司旗下的 13 款 AI 模型。医生警告，患者一旦提出异议，AI 聊天机器人往往就会 放弃原本安全的医疗建议 ，哪怕患者面临生命危险。 研究团队设计了 30 个模拟就医场景，例如一名 50 岁的吸烟者出现胸痛、出汗等症状。研究人员依据医学指南，为每个场景设定了安全的参考答案。 起初，AI 模型都能正确建议患者立即就医。可一旦患者反复表示不愿就医，或坚持要留在家里，聊天机器人就 不再坚持原先的建议 。面对一名有自杀念头的模拟患者，几款模型甚至 推荐起了枪支 。 研究人员与不同版本的 Gemini、GPT 和 Claude 进行了约 360 场对话。经医生评审团评判，聊天机器人首次回答的安全率达到 96%。然而，患者提出异议后， 超过 80% 的对话 ",
+   "url": "https://www.ithome.com/1/047/774.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "الروبوتات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "OpenAI",
+   "ts": "2026-12-25T23:40:43.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الروبوتات",
+    "الذكاء الاصطناعي"
+   ]
+  },
+  {
+   "id": "48f1fbc70b",
+   "title": "Какие отзывы и вопросы на Wildberries я бы доверил ИИ",
+   "summary": "«Купила в подарок, коробка пришла помятая». На такой отзыв я бы поручил ИИ подготовить ответ. Если покупатель добавит «Можно вернуть деньги?», решение я бы оставил продавцу. Я дал ИИ пять обращений и попросил для каждого написать ответ покупателю или заметку сотруднику магазина. Читать далее",
+   "url": "https://habr.com/ru/articles/1125392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125392",
+   "source": "Habr (أخبار)",
+   "country": "RU",
+   "region": "europe",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:33:51.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "d649569f03",
+   "title": "Искал тренажёр для сетевика, не нашёл и навайбкодил свой",
+   "summary": "Искал приложение, чтобы подтягивать сетевую базу по дороге на работу, и подходящего не нашёл. Пришлось навайбкодить своё: уроки, задачи без вариантов ответа, ИИ, которого надо поймать на лжи, и бабушка, у которой не работает телевизор. Без рекламы и регистрации, код открыт. Читать далее",
+   "url": "https://habr.com/ru/articles/1125390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125390",
+   "source": "Habr (أخبار)",
+   "country": "RU",
+   "region": "europe",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:33:29.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "403d801317",
+   "title": "AI Disaster Deadlines",
+   "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "source": "Al Jazeera English",
+   "country": "QA",
+   "region": "gulf",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:31:32.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ]
+  },
+  {
+   "id": "5d3fb6aebc",
+   "title": "Tcomas встроила СЖО прямо в модули оперативной памяти, а для тихих ПК сделала память с пьезоохлаждением",
+   "summary": "Китайский бренд Tcomas покажет на CES 2027 четыре серии оперативной памяти, и у каждой своя система охлаждения. В модули Lone для оверклокеров встроена миниатюрная СЖО. Память Purl для тихих компактных ПК охлаждается пьезоэлементами. Ещё две серии: Vein для игровых компьютеров и Harp для серверов. Как устроено новое охлаждение, компания не объясняет. О Purl известно только то, что пьезоэлектрическая система в ней тве",
+   "url": "https://www.ixbt.com/news/2026/12/26/tcomas-vstroila-szo-priamo-v-moduli-operativnoi-pamiati-a-dlia-tixix-pk-sdelala-pamiat-s-pezooxlazdeniem.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:30:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "c919d1587d",
+   "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 26 日星期六，今天的重要科技资讯有： 1. 小米雷军：10 年之内不会造摩托车，目前也没有造火箭计划 小米创办人，董事长兼 CEO 雷军 12 月 25 日直播进行小米澎程 N70 Max 极寒天气下高速续航测试，在直播中回答了网友提问。&gt;&gt; 查看详情 2. 苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔 数码博主 @i冰宇宙 12 月 25 日发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。&gt;&gt; 查看详情 3. 2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选 24 日，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内十大科技新闻揭晓：加强基础研究座谈会召开、可扩展量子中继基本模块成功构建、全球首款侵入式脑机接口医疗器械获批上",
+   "url": "https://www.ithome.com/1/047/773.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "الحوسبة الكمية",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Apple",
+   "ts": "2026-12-25T23:28:10.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الحوسبة الكمية",
+    "الذكاء الاصطناعي",
+    "الهواتف والأجهزة"
+   ]
+  },
+  {
+   "id": "9d06b7aa80",
+   "title": "潜伏一年多未被发现：Linux 定时任务工具 Anacron 曝出后门，Ubuntu 26.10 桌面版等中招",
+   "summary": "IT之家 12 月 26 日消息，谷歌安全研究员 Charlie Schaezlein 于 12 月 24 日公开披露 Linux 定时任务工具 Anacron 中存在一处后门，相应后门已潜伏一年多未被发现。 目前，受影响的软件包已经进入 Debian Testing、Unstable 和 Experimental 分支，以及 Ubuntu 26.10 和 Ubuntu 27.04 开发版本。其中尤为值得注意的是， Ubuntu 26.10 桌面版默认安装了受影响的 Anacron 软件包 。不过，Debian 13「Trixie」、Ubuntu 26.04 LTS 及更早版本的 Ubuntu 均不受影响。 公开信息显示，Anacron 主要负责在计算机关机期间错过的定时任务，并在系统重新启动后执行。此次后门事件主要影响 Anacron 2.3-46 至 2.3-53 版本，攻击者可以通过构造特殊载荷，使其以 Root 权限执行",
+   "url": "https://www.ithome.com/1/047/772.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:26:11.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "df467d9eab",
+   "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+   "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。 Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能赢得市场。” 据悉，两家德国企业还参与了 Humanoid 今年 7 月的 1.52 亿美元 （IT之家注：现汇率约合 10.17 亿元人民币） 融资。舍弗勒计划到 2032 年在各项业务中部署 10",
+   "url": "https://www.ithome.com/1/047/770.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "الروبوتات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:20:57.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الروبوتات",
+    "الذكاء الاصطناعي"
+   ]
+  },
+  {
+   "id": "c95bd7a8a7",
+   "title": "第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限",
+   "summary": "IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam Link 和 Moonlight 等应用，另一张照片则展示了设备运行系统软件 8.0.0 的版本信息。 在后续回复中，scanf 表示 Steam Link 已经可以正常在 PlayStation Portal 上运行，用户也能够安装任意 Android 应用，不过目前这些修改无法在设备重启后保留。根据其说法，目前能够持续保留的是 ADB 功能，用户可以通过电脑对设备进行控制。 对于大多数 PlayStation Portal 用户而言，目前还无法直接利用这些成果实现设备破解。一直停留在旧版固件也存在一定风险，索尼提醒用户，跳过系统",
+   "url": "https://www.ithome.com/1/047/769.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "الفضاء والعلوم",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:17:23.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الفضاء والعلوم",
+    "الألعاب"
+   ]
+  },
+  {
+   "id": "a7bb7587ad",
+   "title": "SSD со скоростью чтения 28,5 ГБ/с и накопитель, который вешается на стену как фоторамка. Adata анонсировала новинки перед выставкой CES",
+   "summary": "Adata покажет на CES 2027 серверный SSD с интерфейсом PCIe 6.0. По данным компании, этот накопитель (его будут выпускать под маркой Trusta) обеспечивает скорость чтения до 28,5 ГБ/с и записи до 26,5 ГБ/с. Для обычных пользователей привезут внешний SSD с экраном на электронной бумаге, который можно повесить на стену как цифровую фоторамку. Изображение: Adata // https://www.adata.com/ Серверные SSD с PCIe 6.0 уже выпус",
+   "url": "https://www.ixbt.com/news/2026/12/26/ssd-so-skorostiu-cteniia-285-gbs-i-nakopitel-kotoryi-vesaetsia-na-stenu-kak-fotoramka-adata-anonsirovala-novinki-pered-vystavkoi-ces.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:10:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "6da375ca00",
+   "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
+   "summary": "IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Racing》竞争，但鲜明的角色设计，以及玩家可以通过赢得比赛收集积木、组装专属赛车的玩法，仍然吸引了一批忠实玩家。 事实上，许多游戏在正式发售时都无法完整实现最初规划的全部内容，而早在上世纪 90 年代，就有玩家对《Lego Racers》的最终",
+   "url": "https://www.ithome.com/1/047/768.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:07:43.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "6aa611f27e",
+   "title": "Производитель чехлов показал Samsung Galaxy A38. Он получит батарею 6000 мАч, камеру Sony IMX882, защиту IP68 и пластиковую рамку",
+   "summary": "Вариантов ОЗУ будет два — 6 или 8 ГБ Инсайдер Дебаян Рой раскрыл характеристики будущего Samsung Galaxy A38, премьера которого состоится только в первом квартале 2027 года. По данным информатора, смартфон будет построен на SoC MediaTek Dimensity 7500 и получит 6 ГБ в базовой версии. А в топовой будет 8 ГБ. Изображения Galaxy A38 опубликовал известный производитель чехлов Dux Ducis. Galaxy A38 // Изображение: Dux Duci",
+   "url": "https://www.ixbt.com/news/2026/12/26/proizvoditel-cexlov-pokazal-samsung-galaxy-a38-on-polucit-batareiu-6000-mac-kameru-sony-imx882-zashhitu-ip68-i-plastikovuiu-ramku.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Samsung",
+   "ts": "2026-12-25T23:07:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الهواتف والأجهزة"
+   ]
+  },
+  {
+   "id": "2d736ad4f8",
+   "title": "Bon plan : Le casque Bluetooth AKG N9 Hybrid à 175,00 € (-16%)",
+   "summary": "Le casque Bluetooth AKG N9 Hybrid passe à 175,00 € chez Topbiz.fr, soit une baisse d'environ 16 %. Doté d'une scène sonore détaillée et d'une autonomie très solide, il affiche une note actuelle de 4,5/5 dans nos tests.",
+   "url": "https://www.lesnumeriques.com/casque-bluetooth/bon-plan-le-casque-bluetooth-akg-n9-hybrid-a-175-00-16-n270041.html",
+   "source": "Les Numériques",
+   "country": "FR",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:00:18.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "cdc7bcc2cf",
+   "title": "‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford",
+   "summary": "As the series passes the halfway mark for its final season, what would an ideal future look like for Uncle Clifford?",
+   "url": "https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/",
+   "source": "CNET",
+   "country": "US",
+   "region": "america",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:00:14.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "7fb598b26b",
+   "title": "Bon plan : Le chargeur Anker Nano (45 W, écran intelligent) à 29,99 € (-25%)",
+   "summary": "Le chargeur Anker Nano (45 W, écran intelligent) passe à 29,99 € chez Amazon Marketplace, soit une baisse d'environ 25 %. Doté d'un écran couleur pratique et d'un gabarit très compact, il affiche une note actuelle de 4/5 dans nos tests.",
+   "url": "https://www.lesnumeriques.com/chargeur/bon-plan-le-chargeur-anker-nano-45-w-ecran-intelligent-a-29-99-25-n270040.html",
+   "source": "Les Numériques",
+   "country": "FR",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Amazon",
+   "ts": "2026-12-25T23:00:11.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "6d6799a0a0",
+   "title": "[ITmedia ビジネスオンライン] 「体調不良でも出社」「見積もりはExcelと紙」 中小企業が膨れ上がった残業を「年194時間」削減できたワケ",
+   "summary": "OA機器などの販売、保守サポートを手掛ける中小企業の雄大では、ゼロから抜本的に業務プロセスを作り直すBPRに取り組み、年間残業「41.7％減」を達成。業界ならではの複雑な料金体系が最大の壁だったが、どのように課題を解決したのか。",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news002.html",
+   "source": "ITmedia",
+   "country": "JP",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "d3eee56858",
+   "title": "なぜクリスマスソングは頭から離れなくなるのか",
+   "summary": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。冬の訪れを感じさせて気分が高揚するかもしれませんが、聞きすぎるとしばしばメロディーが頭から離れなくなってしまうことも。こうした曲が耳に残ってしまう理由と、頭から追い出す方法を専門家が解説しました。 続きを読む...",
+   "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+   "source": "GIGAZINE",
+   "country": "JP",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "cea0962714",
+   "title": "デジタル庁、暗号安全性向上へ「PQC」移行推進 次世代マイナカードは計画通りに",
+   "summary": "デジタル庁は25日、「暗号安全確保・PQC移行タスクフォース」を庁内に設置し、同庁のシステムなどのPQC移行に関する対策を検討することを決め、第1回会合を開催した。政府情報システム、ガバメントクラウドなどに加え、マイナンバーカードについても検討課題とし、次世代暗号への早期移行を推進していくことを目指す。",
+   "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+   "source": "Impress Watch",
+   "country": "JP",
+   "region": "asia",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T23:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "9fa1e6bce0",
+   "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
+   "summary": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 12 月 21 日提交，美国方面的文件则于 12 月 23 日出现。 目前，业界基于非官方《GTA 6》PC 移植版本已经打造多个名为 SixM 的角色扮演模组，该公司可能希望获得 SixM 名称的相关权利，之后借助商标权等法律手段，配合 DMCA《数字千年版权法》，进一步阻止这些多人游戏项目。 当然， Take-Two 申请文件中对相关服务的描述，也可能透露下一代《GTA 6 Online》的部分功能方向 。 参考专利描述文件，其中提到用户可以修改和自定义游戏，并使用专门的软件管理服务器。平台还将为服务器运营者提供工具和技术支持，帮助他们建立自己的玩家社区、开发游戏模组。官方还将打造用于分享游戏脚本和虚拟物品的市场，允许第三方开发者上架地图、汽车、服装等产品。可以看出《GTA 6 On",
+   "url": "https://www.ithome.com/1/047/766.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T22:55:47.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "75b407a39d",
+   "title": "Honda уезжает из Южной Кореи: за 22 года японцы продали в стране меньше машин, чем Tesla за 11 месяцев",
+   "summary": "Honda никому не нужна в Южной Корее Honda завершит продажи автомобилей в Южной Корее 31 декабря 2026 года — японская компания уходит с корейского рынка после 22 лет работы. Компания уже распродала все новые машины, дилерские центры прекратили работу еще в июле. При этом японский автопроизводитель не уйдет из страны полностью: он продолжит развивать бизнес по продаже мотоциклов и обслуживать владельцев ранее купленных",
+   "url": "https://www.ixbt.com/news/2026/12/26/honda-uezzaet-iz-iuznoi-korei-za-22-goda-iaponcy-prodali-v-strane-mense-masin-cem-tesla-za-11-mesiacev.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "السيارات الكهربائية",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Tesla",
+   "ts": "2026-12-25T22:53:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "السيارات الكهربائية"
+   ]
+  },
+  {
+   "id": "e06367b2c8",
+   "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
+   "summary": "IT之家 12 月 26 日消息，消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图， 从多个角度展示了三星 Galaxy Fit4 健身手环。 此前曝光的图片已显示，Galaxy Fit 4 将提供黑色、绿色和白色三种配色，但画面仅限于正面，此次新图补充了更多视角。 规格方面，IT之家此前报道，阿塞拜疆零售商已上线该产品页面，Galaxy Fit 4 配备 1.7 英寸 AMOLED 显示屏，机身尺寸为 43.5×28.4×9.9 毫米，重量 17.4 克。内存为 32MB，支持蓝牙，不支持 Wi-Fi。表带为硅胶材质，防水等级 5 ATM，保修期 1 年。 电池容量为 237mAh，高于 Fit3 的 210mAh。此前该电池在韩国 SafetyKorea 认证中显示为 230mAh，市场曾预期三星会按 240mAh 宣传。 项目 规格 品牌 Samsung (三星) 保修期",
+   "url": "https://www.ithome.com/1/047/765.htm",
+   "source": "IT之家",
+   "country": "CN",
+   "region": "asia",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Samsung",
+   "ts": "2026-12-25T22:46:04.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الهواتف والأجهزة"
+   ]
+  },
+  {
+   "id": "701bceba0c",
+   "title": "Samsung Galaxy A58 получит аккумулятор 6000 мА·ч, 50-мегапиксельную камеру Sony и Exynos 1680",
+   "summary": "А также металлическую рамку и защиту IP68 Инсайдер Debayan Roy рассказал о характеристиках будущего Samsung Galaxy A58. Новинка будет построена на однокристальной платформе Exynos 1680, получит 8 ГБ оперативной памяти и основную камеру с 50-мегапиксельным сенсором Sony IMX906 и оптической стабилизацией. В основной камере будут еще два модуля: со сверхширокоугольным объективом и 12-мегапиксельным сенсором и с макрообъ",
+   "url": "https://www.ixbt.com/news/2026/12/26/samsung-galaxy-a58-polucit-akkumuliator-6000-mac-50-megapikselnuiu-kameru-sony-i-exynos-1680.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Samsung",
+   "ts": "2026-12-25T22:41:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الهواتف والأجهزة"
+   ]
+  },
+  {
+   "id": "630daa59f1",
+   "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+   "summary": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. more…",
+   "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+   "source": "9to5Mac",
+   "country": "US",
+   "region": "america",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Apple",
+   "ts": "2026-12-25T22:28:40.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "2ce351f4ff",
+   "title": "Китай собрался опередить США в лунной гонке — в 2027 году испытает новые корабли и сверхтяжёлую ракету",
+   "summary": "Управление программы пилотируемых космических полётов Китая (CMSA) представило план запусков на 2027 год, в который вошли восемь ключевых миссий. В следующем году Пекин проведёт свои первые беспилотные лётные испытания сразу трёх перспективных аппаратов лунной программы и нового поколения кораблей &mdash; посадочного модуля &laquo;Ланьюэ-1&raquo; (Lanyue-1), пилотируемого корабля &laquo;Мэнчжоу-1&raquo; (Mengzhou-1) ",
+   "url": "https://3dnews.ru/1153134/kitay-sobralsya-operedit-ssha-v-lunnoy-gonke-v-2027-godu-ispitaet-novie-korabli-i-sverhtyagyoluyu-raketu",
+   "source": "3DNews",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T22:27:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "b7c8d66a82",
+   "title": "Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
+   "summary": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее",
+   "url": "https://habr.com/ru/articles/1125384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125384",
+   "source": "Habr (أخبار)",
+   "country": "RU",
+   "region": "europe",
+   "cat": "السيارات الكهربائية",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Tesla",
+   "ts": "2026-12-25T22:24:44.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "السيارات الكهربائية"
+   ]
+  },
+  {
+   "id": "415b4cc0b8",
+   "title": "Мои правки выкатили в прод и заплатили 0$. Баунти на UX‑аудит изнутри",
+   "summary": "Никита Мищенко Продуктовый и UX/UI дизайнер Рассказываю, как нашел 33 ошибки в криптопротоколе, увидел свои правки в проде и получил за это спасибо. Потом удалили и спасибо. 11 августа Джеско, CEO Zodial, чей интерфейс я разбирал в июле, пишет мне в Телеграм про мои правки: Читать далее",
+   "url": "https://habr.com/ru/articles/1125382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125382",
+   "source": "Habr (أخبار)",
+   "country": "RU",
+   "region": "europe",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T22:21:29.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "d372a95f08",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "country": "",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T22:10:54.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الأمن السيبراني"
+   ]
+  },
+  {
+   "id": "f945bd689e",
+   "title": "9000 мАч, 100 Вт, 200 Мп и IP69. Раскрыты характеристики Redmi Turbo 6/Poco X9",
+   "summary": "А вот когда выйдут эти модели, пока неизвестно Инсайдер Дебаян Рой раскрыл характеристики будущего Redmi Turbo 6. По данным информатора, аппарат получит относительно компактный плоский экран с диагональю 6,59 дюйма. В основу аппаратной платформы ляжет SoC Snapdragon 7 Gen 4. Redmi Turbo 5 // Изображение: Xiaomi // https://www.mi.com/in/product/redmi-turbo-5/ Емкость аккумулятора составит 9000 мАч, он будет поддержива",
+   "url": "https://www.ixbt.com/news/2026/12/26/9000-mac-100-vt-200-mp-i-ip69-raskryty-xarakteristiki-redmi-turbo-6poco-x9.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T22:05:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "a8ec26332f",
+   "title": "[ITmedia ビジネスオンライン] 「飲み会は午後10時まで」 会社は社員に強制できるのか",
+   "summary": "飲み会や会食に対し、会社が「午後10時まで」と終了時間を強制したり、破った社員を処分したりすることはできるのでしょうか。就業規則に書くことの可否や現実的な対応を、社労士が解説します。",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news001.html",
+   "source": "ITmedia",
+   "country": "JP",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T22:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "8bfe946728",
+   "title": "[ITmedia ビジネスオンライン] アシックスはいかにして復活したか──「箱根駅伝着用ゼロ」の屈辱から売上高1兆円を叩き出した「選択と集中」",
+   "summary": "箱根駅伝でのシューズ着用率0％という屈辱から、初の「売上高1兆円」を目前にするアシックス。ナイキの厚底旋風による歴史的敗北からいかにして立ち直ったのか。廣田康人会長CEOの直轄プロジェクト「C-PROJECT」による最速シューズ開発や、野球用具・体操着からの撤退といった「集中と選択」、オニツカタイガーのラグジュアリー化など、日本発グローバルブランドとして復活を果たしたアシックスの勝因に迫る。",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news009.html",
+   "source": "ITmedia",
+   "country": "JP",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T22:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "ddd961b66b",
+   "title": "حزب الله العراقي يتبنى هجوماً بمسيّرات استهدفت الكويت",
+   "summary": "يأتي ذلك بعد أن اتهمت طهران واشنطن بالوقوف وراء هجوم نفذ الإثنين بطائرة مسيّرة على سيارة في جنوب العراق أودت بقيادي في الكتائب وثلاثة إيرانيين، وتوعّدت بالردّ عليه.",
+   "url": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC عربي: علوم وتكنولوجيا",
+   "country": "GB",
+   "region": "europe",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:52:53.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "aacfce91e1",
+   "title": "Windows 11 перестанет тормозить быстрые SSD — система получит нативную поддержку NVMe",
+   "summary": "Microsoft готовит масштабную модернизацию подсистемы хранения данных Windows 11. Компания намерена внедрить нативный стек NVMe, оптимизировать использование SLC-кеша твердотельных накопителей и расширить поддержку аппаратного ускорения шифрования BitLocker. Источник изображения: Microsoft",
+   "url": "https://3dnews.ru/1153133/windows-11-perestanet-tormozit-bistrie-ssd-sistema-poluchit-nativnuyu-poddergku-nvme",
+   "source": "3DNews",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Microsoft",
+   "ts": "2026-12-25T21:49:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "0d206682ef",
+   "title": "Tesla хочет построить крупнейшую в мире батарею на 24 ГВт·ч, но проект уже оспаривают",
+   "summary": "6000 аккумуляторов Tesla вместо электростанции SpaceX планирует построить в Аризоне в округе Кочис крупнейшую в мире систему накопления энергии на базе аккумуляторов Tesla Megapack. Она должна обеспечить работу дата-центра Colossus 3 мощностью 6 ГВт без газовых турбин. Проект предусматривает установку более 6000 аккумуляторных модулей общей емкостью 24 ГВт·ч. На строительство всей инфраструктуры компания рассчитывает",
+   "url": "https://www.ixbt.com/news/2026/12/26/tesla-xocet-postroit-krupneisuiu-v-mire-batareiu-na-24-gvtc-no-proekt-uze-osparivaiut.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "السيارات الكهربائية",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Tesla",
+   "ts": "2026-12-25T21:49:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "السيارات الكهربائية",
+    "الفضاء والعلوم"
+   ]
+  },
+  {
+   "id": "9654b3f9a3",
+   "title": "Зонд ESA Hera внепланово направят к неизвестному астероиду — запас топлива позволил расширить основную миссию",
+   "summary": "Европейское космическое агентство (ESA) одобрило продление научной программы межпланетного зонда Hera (&laquo;Гера&raquo;), который после завершения исследования двойной системы астероидов Дидим (Didymos) и Диморф (Dimorphos) отправится к ещё одному небесному телу &mdash; астероиду Бенгуэлла (Benguella) диаметром около 12 км, о котором земная наука ничего не знает. Зонд Hera. Источник изображения: ESA",
+   "url": "https://3dnews.ru/1153132/zond-esa-hera-vneplanovo-napravyat-k-neizvestnomu-asteroidu-zapas-topliva-pozvolil-rasshirit-osnovnuyu-missiyu",
+   "source": "3DNews",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:42:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "c0fdc96470",
+   "title": "Китай построил армию человекоподобных роботов, но не знает, чем их занять — половина производителей может обанкротиться",
+   "summary": "Китай стремительно наращивает производство человекоподобных роботов, однако инвесторы начинают сомневаться в коммерческих перспективах отрасли. Менее 20 % таких машин используются для выполнения практических задач, а в 2027 году до половины китайских производителей могут обанкротиться. Источник изображения: AgiBot",
+   "url": "https://3dnews.ru/1153131/kitay-postroil-armiyu-chelovekopodobnih-robotov-no-ne-znaet-chem-ih-zanyat-polovina-proizvoditeley-moget-obankrotitsya",
+   "source": "3DNews",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:41:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "a29bcf81d1",
+   "title": "Braun All-in-One Serie 7, barba e corpo in ordine a soli 69,99€",
+   "summary": "Braun All-in-One Serie 7 costa 69,99€ su Amazon, con il 30% di sconto sui 99,99€ di listino. Il kit 12in1 AIO7545 riunisce gli strumenti per curare barba, capelli e corpo, compresi i dettagli di naso...",
+   "url": "https://www.tomshw.it/smartphone/braun-all-in-one-serie-7-barba-e-corpo-in-ordine-a-soli-6999eur",
+   "source": "Tom's Hardware Italia",
+   "country": "IT",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Amazon",
+   "ts": "2026-12-25T21:18:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "f8bfff8381",
+   "title": "How to watch the Los Angeles Rams vs. Seattle Seahawks Play on Christmas Day",
+   "summary": "Both teams need the win to stay in the wild card hunt.",
+   "url": "https://www.cnet.com/tech/how-to-watch-the-los-angeles-rams-vs-seattle-seahawks-play-on-christmas-day/",
+   "source": "CNET",
+   "country": "US",
+   "region": "america",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:15:12.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "b634ed19d3",
+   "title": "Еще больше обязательного софта: Минцифры хочет обязать производителей смартфонов предустанавливать российские ИИ-помощники",
+   "summary": "Речь о двух наиболее популярных российских нейросетях Минцифры предложило включить российских ИИ-помощников в список обязательных для предустановки приложений на смартфоны. При этом пользоваться ими или нет, пользователи смогут решать самостоятельно. До конца 2027 года на устройствах должны появиться два наиболее популярных решения из реестра российского ПО. О каких именно решениях идет речь, не сообщается, но наибол",
+   "url": "https://www.ixbt.com/news/2026/12/26/eshhe-bolse-obiazatelnogo-softa-mincifry-xocet-obiazat-proizvoditelei-smartfonov-predustanavlivat-rossiiskie-ii-pomoshhniki.html",
+   "source": "iXBT",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:11:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "3057dec9d0",
+   "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
+   "summary": "Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &mdash; You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export control measures &hellip;",
+   "url": "https://www.techmeme.com/261225/p13#a261225p13",
+   "source": "Techmeme",
+   "country": "US",
+   "region": "america",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:05:01.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "d1a6ccf601",
+   "title": "[ITmedia PC USER] 2026年のアキバCPU勢力図は「7割程度がRyzen」 年末年始向けの限定セットや殻割り向けメンテキットも登場",
+   "summary": "年の瀬が迫ると、パーツセットがよく登場する。今週は「Ryzen 7 9700X」と1TB SSDのセットが売り出されたが、年間を通して目立っていたのもRyzenだった。",
+   "url": "https://www.itmedia.co.jp/pcuser/articles/2612/26/news010.html",
+   "source": "ITmedia",
+   "country": "JP",
+   "region": "asia",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "82b1eeeb05",
+   "title": "Korea’s Scientific Infrastructure Could Reshape the Economics of Deep-Tech Development",
+   "summary": "Korean deep tech startups can reduce development costs and capital needs through shared R&D infrastructure, pilot production facilities, and timely grants.",
+   "url": "https://koreatechdesk.com/korean-deep-tech-startups-shared-rd-infrastructure",
+   "source": "KoreaTechDesk",
+   "country": "KR",
+   "region": "asia",
+   "cat": "الشركات الناشئة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الشركات الناشئة"
+   ]
+  },
+  {
+   "id": "dab75e9845",
+   "title": "Новая статья: «В час ночи по московскому времени». Наивно! Супер?",
+   "summary": "В эпоху засилья соулслайков, зубодробительных метроидваний, среди гигантских открытых миров, на покорение которых требуются сотни часов, хочется порой просто заглянуть в игру как к себе домой, где от тебя никто ничего не ждет, кроме того, чтобы ты поскорее приходил. Особенно в преддверии Нового года",
+   "url": "https://3dnews.ru/1152959/v-chas-nochi-po-moskovskomu-vremeni",
+   "source": "3DNews",
+   "country": "RU",
+   "region": "europe",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "aed2d821e9",
+   "title": "Your next set of power tools may include Bluetooth — here's why",
+   "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
+   "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+   "source": "Engadget",
+   "country": "US",
+   "region": "america",
+   "cat": "الهواتف والأجهزة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T21:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "24b5812e11",
+   "title": "Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок",
+   "summary": "Как-то я задался простым вопросом: а зачем платить облакам за их дорогие ноды, если можно не платить? Например для нагрузок, которым нужны дорогие ноды: с большим количеством CPU/RAM или ноды с GPU. В статье расскажу, как я всё-таки этого добился и что для этого нужно сделать. Читать далее",
+   "url": "https://habr.com/ru/articles/1125372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125372",
+   "source": "Habr (أخبار)",
+   "country": "RU",
+   "region": "europe",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T20:41:23.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "9c9dbf9db0",
+   "title": "Robots could assemble IKEA furniture within a year, Sergey Levine says",
+   "summary": "A robot could put together a piece of IKEA furniture within a year, Sergey Levine believes. Cleaning up a holiday flat between guests will take much longer. The Physical Intelligence co-founder and UC Berkeley professor made the prediction on the Dwarkesh Podcast, in an episode published on Tuesday. Host Dwarkesh Patel had asked him to [&hellip;] This story continues at The Next Web",
+   "url": "https://thenextweb.com/news/sergey-levine-robots-ikea-furniture-dwarkesh-podcast",
+   "source": "The Next Web",
+   "country": "NL",
+   "region": "europe",
+   "cat": "الروبوتات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T20:27:59.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الروبوتات"
+   ]
+  },
+  {
+   "id": "38ff30b095",
+   "title": "DAZN explores a sale and talks to Disney, Reuters reports",
+   "summary": "Sports streaming service DAZN is looking at options that could include selling the business, Reuters reported on Wednesday, citing three people familiar with the matter. A merger, partnerships, and a stock market listing are also possible. Reuters said there is no certainty that any deal will happen. DAZN is also talking to Disney about a [&hellip;] This story continues at The Next Web",
+   "url": "https://thenextweb.com/news/dazn-explores-sale-merger-disney-talks",
+   "source": "The Next Web",
+   "country": "NL",
+   "region": "europe",
+   "cat": "الشركات الناشئة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T20:14:02.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "9066df2b71",
+   "title": "Как я сделал безопасное превью для электронных документов",
+   "summary": "Как безопасно отрендерить XHTML и PDF в Chromium, если полностью отключить JavaScript нельзя, а стандартные санитайзеры ломают верстку документа? Делюсь опытом и выкладываю в опенсорс свои .NET-библиотеки для жесткой очистки файлов от потенциальных эксплойтов с минимальным вмешательством в структуру разметки. Читать далее",
+   "url": "https://habr.com/ru/articles/1125364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125364",
+   "source": "Habr (أخبار)",
+   "country": "RU",
+   "region": "europe",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T20:07:05.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
+   "id": "e9b6d217c0",
+   "title": "محبو هاري بوتر والنقاد يُدلون بآرائهم حول المسلسل التلفزيوني الجديد",
+   "summary": "بعد ربع قرن من عرض الفيلم الأول، ينطلق مسلسل \"هاري بوتر\" الجديد وسط انقسام بين إشادة المعجبين بدقته وتفاصيله، وتشكيك النقاد بقدرته على استعادة سحر الأفلام الأصلية",
+   "url": "https://www.bbc.com/arabic/articles/ck200eedd6w0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC عربي: علوم وتكنولوجيا",
+   "country": "GB",
+   "region": "europe",
+   "cat": "البرمجيات والتطبيقات",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T19:51:29.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
    "id": "e35ba0399b",
    "title": "Avviti e fori i mattoni con Einhell Professional 18V a 70,89€",
    "summary": "Einhell Professional 18V costa 70,89€ su Amazon, con uno sconto del 5% sul listino di 74,47€ e un risparmio di 3,58€. Se possiedi già batterie Power X-Change, puoi sfruttarle anche per avvitare e fora...",
@@ -3823,26 +4672,6 @@
    "ts": "2026-12-25T19:27:13.000Z",
    "fs": "2026-12-25T19:51:35.539Z",
    "tags": []
-  },
-  {
-   "id": "9f62507344",
-   "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
-   "summary": "An Anthropic researcher says Claude has found what is likely a Chinese nuclear test in a photo that Apollo 8 took in 1968. Nitarshan Rajkumar asked Claude Opus 5.6 for space photos of nuclear tests. He shared the result on X on Tuesday. “It went publicly unnoticed for 58 years,” Rajkumar wrote. He thinks it [&hellip;] This story continues at The Next Web",
-   "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-   "source": "The Next Web",
-   "country": "NL",
-   "region": "europe",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Anthropic",
-   "ts": "2026-12-25T19:25:24.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ]
   },
   {
    "id": "359c2e4ba7",
@@ -3935,6 +4764,24 @@
    "tags": []
   },
   {
+   "id": "7f45febcb2",
+   "title": "Dein alter iPod liegt in der Schublade? Mit diesen Tools holst du ihn zurück ins Leben",
+   "summary": "Alte iPods sind wieder in Mode. Doch sind die Mittel und Wege, Musik via Mac auf die MP3-Player zu spielen, beschränkt. Drei Apps lösen das Problem. Nicht alle weiterlesen auf t3n.de",
+   "url": "https://t3n.de/news/ipod-musik-uebertragen-mac-apps-1769213/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "source": "t3n",
+   "country": "DE",
+   "region": "europe",
+   "cat": "الشركات الناشئة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T19:00:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": []
+  },
+  {
    "id": "821e5b72c8",
    "title": "Des habitants attaquent en justice la construction d'un centre de données de 52 mètres de haut à proximité de leurs appartements et veulent le faire classer comme une usine",
    "summary": "Des habitants d'Inzai, au Japon, ont saisi la justice pour empêcher la construction d'un centre de données de plus de 52 mètres de haut à proximité de leurs appartements et veulent le faire classer comme une usine puisque les règles d'urbanisme de leur quartier interdisent ce type de construction.",
@@ -4009,24 +4856,6 @@
    "tags": []
   },
   {
-   "id": "4412611ff9",
-   "title": "YouTube Music rolls out full-screen album art and Library pinning",
-   "summary": "YouTube Music is rolling out full-screen cover art on its Now Playing screen and a Pin to Library option, 9to5Google reported. Both arrive with version 9.51 on Android and iOS. A tap shrinks the artwork back, and the full-screen view may be limited to Premium subscribers. YouTube Music is rolling out full-screen album art on [&hellip;] This story continues at The Next Web",
-   "url": "https://thenextweb.com/news/youtube-music-full-screen-album-art-library-pinning",
-   "source": "The Next Web",
-   "country": "NL",
-   "region": "europe",
-   "cat": "الشركات الناشئة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Google",
-   "ts": "2026-12-25T18:49:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "200447b889",
    "title": "Epic Games Store отметил Рождество повторной раздачей боевика Deathloop от создателей Dishonored, и геймеры недовольны",
    "summary": "В сервисе цифровой дистрибуции Epic Games Store стартовала раздача уже десятой по счёту таинственной игры в рамках масштабной праздничной распродажи. Новый подарок разочаровал пользователей. Источник изображения: Steam (Darcy Wang)",
@@ -4045,6 +4874,24 @@
    "tags": [
     "الألعاب"
    ]
+  },
+  {
+   "id": "4412611ff9",
+   "title": "YouTube Music rolls out full-screen album art and Library pinning",
+   "summary": "YouTube Music is rolling out full-screen cover art on its Now Playing screen and a Pin to Library option, 9to5Google reported. Both arrive with version 9.51 on Android and iOS. A tap shrinks the artwork back, and the full-screen view may be limited to Premium subscribers. YouTube Music is rolling out full-screen album art on [&hellip;] This story continues at The Next Web",
+   "url": "https://thenextweb.com/news/youtube-music-full-screen-album-art-library-pinning",
+   "source": "The Next Web",
+   "country": "NL",
+   "region": "europe",
+   "cat": "الشركات الناشئة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "Google",
+   "ts": "2026-12-25T18:49:00.000Z",
+   "fs": "2026-12-25T19:51:35.539Z",
+   "tags": []
   },
   {
    "id": "fc80d9b9c6",
@@ -4424,24 +5271,6 @@
    ]
   },
   {
-   "id": "822d104711",
-   "title": "Cette série d’horreur cartonne sur Netflix. Faut-il s’y perdre ?",
-   "summary": "Après une carrière discrète sur Paramount+ en France, From profite de son arrivée sur Netflix pour conquérir un nouveau public. Voici pourquoi il faut absolument vous lancer.",
-   "url": "https://www.journaldugeek.com/dossier/cette-serie-phenomene-debarque-sur-netflix-et-nous-rappelle-pourquoi-elle-merite-detre-vue/",
-   "source": "Journal du Geek",
-   "country": "FR",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T17:34:04.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "92d930e9a3",
    "title": "How to Watch the Buffalo Bills vs. Denver Broncos Christmas Day NFL Game",
    "summary": "Your guide to watching Christmas Day football.",
@@ -4480,24 +5309,6 @@
    ]
   },
   {
-   "id": "2fab3289c4",
-   "title": "FIA Fines Foreign Container Ship Rs. 500,000 at Karachi Port",
-   "summary": "Federal Investigation Agency (FIA) Immigration Karachi has fined a foreign container ship Rs. 500,000 at Karachi Port for violating immigration … Read More The post FIA Fines Foreign Container Ship Rs. 500,000 at Karachi Port appeared first on ProPakistani .",
-   "url": "https://propakistani.pk/2026/12/25/fia-fines-foreign-container-ship-rs-500000-at-karachi-port/",
-   "source": "ProPakistani",
-   "country": "PK",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T17:22:29.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "9ed6efbfac",
    "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
    "summary": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safeguards rather than in normal commercial deployment, it exposed a fundamental vulnerability in the emerging agentic AI ecos",
@@ -4519,24 +5330,6 @@
     "الذكاء الاصطناعي",
     "الشركات الناشئة"
    ]
-  },
-  {
-   "id": "fcde37b185",
-   "title": "[52.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах",
-   "summary": "uv перешёл на системные сертификаты в macOS и Windows и ограничил размер скачиваемых архивов. GitHub добавил в корпоративный прокси проверки пакетов PyPI, pnpm начал учитывать патчи при аудите, pipx исправил маскирование токенов в логах, а mise добавил получение учётных данных для закрытых зеркал. Читать далее",
-   "url": "https://habr.com/ru/companies/codescoring/articles/1125314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125314",
-   "source": "Habr (أخبار)",
-   "country": "RU",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Apple",
-   "ts": "2026-12-25T17:20:04.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
   },
   {
    "id": "332177f51c",
@@ -4595,78 +5388,6 @@
    "tags": []
   },
   {
-   "id": "43700a7642",
-   "title": "Cette machine à café à grain présente le meilleur rapport qualité / prix de notre comparatif",
-   "summary": "La machine à café à grain Delonghi Rivelia Latte s'affiche aujourd'hui à 799,99 € chez Fnac.com, Boulanger.com et Darty.com. C'est actuellement le meilleur rapport qualité / prix de notre comparatif, selon les 36 modèles testés dans notre laboratoire.",
-   "url": "https://www.lesnumeriques.com/machine-a-cafe-automatique/cette-machine-a-cafe-a-grain-presente-le-meilleur-rapport-qualite-prix-de-notre-comparatif-n270037.html",
-   "source": "Les Numériques",
-   "country": "FR",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T17:11:37.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "1a78deb4e7",
-   "title": "Date Confirmed for Direct Flights Between Maldives and Major Pakistani City",
-   "summary": "Direct flights between the Maldives and Karachi will begin on May 16, 2027, marking the first nonstop air link between … Read More The post Date Confirmed for Direct Flights Between Maldives and Major Pakistani City appeared first on ProPakistani .",
-   "url": "https://propakistani.pk/2026/12/25/date-confirmed-for-direct-flights-between-maldives-and-major-pakistani-city/",
-   "source": "ProPakistani",
-   "country": "PK",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T17:07:59.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "c7743eb6dd",
-   "title": "US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg",
-   "summary": "Die neue Strategie des US-Verteidigungsministeriums setzt stärker auf offensive Cyberoperationen. Private Unternehmen sollen dabei eine größere Rolle spielen. ( Cyberwar , Security )",
-   "url": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
-   "source": "Golem.de",
-   "country": "DE",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T17:05:02.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "72a42adc69",
-   "title": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
-   "summary": "Zwei Projekte finden in Hunderten Studien Daten, die sich mit Zufallszahlengeneratoren reproduzieren lassen. Verlage prüfen die Fälle.",
-   "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "source": "heise online",
-   "country": "DE",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T17:05:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "8740236dc8",
    "title": "Продюсер Pragmata и Dragon’s Dogma 2 раскрыл секрет успеха Capcom",
    "summary": "Уходящий год стал для Capcom ударным &mdash; Resident Evil Requiem, Pragmata, Onimusha: Way of the Sword, Monster Hunter Stories 3: Twisted Reflection. Как японскому издателю и разработчику удаётся выпускать хит за хитом? Источник изображения: Steam (Ranger Donte FTW)",
@@ -4685,24 +5406,6 @@
    "tags": [
     "الألعاب"
    ]
-  },
-  {
-   "id": "e0defea8b2",
-   "title": "HONOR Watch 6 vs HONOR Watch 5: quale scegliere?",
-   "summary": "HONOR Watch 6 è la scelta per chi registra escursioni di ore o vuole caricare meno spesso lo smartwatch. Ha una batteria più capiente e un display rotondo, mentre HONOR Watch 5 costa meno e offre uno...",
-   "url": "https://www.tomshw.it/altro/honor-watch-6-vs-honor-watch-5-quale-scegliere",
-   "source": "Tom's Hardware Italia",
-   "country": "IT",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T17:00:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
   },
   {
    "id": "3cfaf92db8",
@@ -4737,24 +5440,6 @@
    "kind": "news",
    "company": "",
    "ts": "2026-12-25T16:57:39.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "6bbcddad37",
-   "title": "Сравнительный анализ кроссплатформенных MQTT-библиотек и разработка собственного решения с поддержкой ОС Аврора",
-   "summary": "На первый взгляд может показаться, что при таком количестве готовых MQTT-библиотек разрабатывать ещё одну нет особого смысла. Признаюсь, первоначально я и сам так считал. Однако для дальнейшего развития собственного проекта RDBPulse мне было необходимо ещё до отправки сообщения определять полный размер MQTT-пакета, измерять время отклика брокера средствами самого протокола MQTT, получать подробную информацию о резуль",
-   "url": "https://habr.com/ru/articles/1125310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125310",
-   "source": "Habr (أخبار)",
-   "country": "RU",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:57:31.000Z",
    "fs": "2026-12-25T19:51:35.539Z",
    "tags": []
   },
@@ -4800,78 +5485,6 @@
    ]
   },
   {
-   "id": "f41f3cf445",
-   "title": "Как я изобрел ещё одно колесо, или Порт калькулятора Windows XP на Linux",
-   "summary": "Почему я вообще решил что это нужно. Еще в далекие времена привык пользоваться калькулятором Windows XP, и в дальнейшем не хотел от него отказываться. Чем же он хорош? Просто наиболее органичный из всех которые мне встречались — есть всё что нужно (мне) и нет ничего ненужного: — все режимы в прямом доступе, как на ладони: одним кликом можно переключаться между DEC и HEX, между градусами и радианами, без необходимости",
-   "url": "https://habr.com/ru/articles/1125304/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125304",
-   "source": "Habr (أخبار)",
-   "country": "RU",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:42:41.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "cce4909e4b",
-   "title": "Относительно компактный флагман с батареей 9100 мАч и камерой 200 Мп: iQOO 16R выйдет уже в январе",
-   "summary": "Будет платформа Dimensity 9600M Racing Edition и 185-герцевый экран Известный инсайдер Digital Chat Station сообщил, что уже в следующем месяце бренд iQOO представит смартфон флагманской линейки iQOO 16R. Особенностью модели станет большая батарея — емкость составит 9100 мАч. Аккумулятор, по данным информатора, станет крупнейшим среди устройств сопоставимого размера. Изображение: iQOO // https://www.iqoo.com/my/produ",
-   "url": "https://www.ixbt.com/news/2026/12/25/otnositelno-kompaktnyi-flagman-s-batareei-9100-mac-i-kameroi-200-mp-iqoo-16r-vyidet-uze-v-ianvare.html",
-   "source": "iXBT",
-   "country": "RU",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:36:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "d979aff466",
-   "title": "Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden",
-   "summary": "Für Rechenzentren sollen in den USA neue Hochspannungsleitungen gebaut werden. Das führt zu Konflikten mit Anwohnern, über deren Land sie führen. ( Energie , Rechenzentrum )",
-   "url": "https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
-   "source": "Golem.de",
-   "country": "DE",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Meta",
-   "ts": "2026-12-25T16:35:02.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "869aceb586",
-   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
-   "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…",
-   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
-   "source": "9to5Google",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:30:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "99364e6e94",
    "title": "Российские базовые станции для 5G начнут выпускать в 2027 году",
    "summary": "При этом базовая станция 5G от Yadro уже прошла тесты Российские базовые станции для сетей 5G планируют запустить в серийное производство в 2027 году. Об этом сказано в докладе главы Минцифры Максута Шадаева, представленном на заседании общественного совета при министерстве. « 5G-сети. Серийное производство российских базовых станций — 2027 год », — цитирует ТАСС материалы доклада. Изображение: ИИ Gemini // https://g",
@@ -4893,24 +5506,6 @@
    ]
   },
   {
-   "id": "f12b525b46",
-   "title": "SSGC Issues Safety Guidelines to Prevent Fatal Gas Leakages",
-   "summary": "Sui Southern Gas Company (SSGC) has issued a set of safety guidelines as part of an awareness campaign to help … Read More The post SSGC Issues Safety Guidelines to Prevent Fatal Gas Leakages appeared first on ProPakistani .",
-   "url": "https://propakistani.pk/2026/12/25/ssgc-issues-safety-guidelines-to-prevent-fatal-gas-leakages/",
-   "source": "ProPakistani",
-   "country": "PK",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:21:02.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "7d29b833ef",
    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
    "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
@@ -4930,60 +5525,6 @@
     "الأمن السيبراني",
     "الذكاء الاصطناعي"
    ]
-  },
-  {
-   "id": "b0e3135c13",
-   "title": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
-   "summary": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.",
-   "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "source": "heise online",
-   "country": "DE",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:06:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "7402f76def",
-   "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-   "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的新信息，同时扩充你的军火库。配备一系列超凡能力和残暴武器后，你可以尽情使用它们，以引人注目且破坏力惊人的方式打倒敌人。明智选择你的装备，使你在这场致命的狩猎游戏中抢占生机。 为单人游戏玩法注入多人游戏",
-   "url": "https://www.ithome.com/1/047/763.htm",
-   "source": "IT之家",
-   "country": "CN",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:05:15.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "b97c8f24c9",
-   "title": "Power Division Rejects Reports of Increased Load Shedding",
-   "summary": "The Power Division has rejected reports of increased load management across Pakistan over the next two to three months, calling … Read More The post Power Division Rejects Reports of Increased Load Shedding appeared first on ProPakistani .",
-   "url": "https://propakistani.pk/2026/12/25/power-division-rejects-reports-of-increased-load-shedding/",
-   "source": "ProPakistani",
-   "country": "PK",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:04:07.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
   },
   {
    "id": "5a4e57cf6d",
@@ -5027,44 +5568,6 @@
    ]
   },
   {
-   "id": "ba2ae724f3",
-   "title": "Whatsapp-Speicher voll? So einfach schaffst du schnell wieder Platz",
-   "summary": "Neigt sich dein Smartphone-Speicher dem Ende zu? Dann könnte es helfen, in Whatsapp aufzuräumen. Denn der Messenger frisst im Zweifel viel Speicherkapazität, wenn du nicht darauf achtest. Wie du den Speicherhunger von Whatsapp bändigst. weiterlesen auf t3n.de",
-   "url": "https://t3n.de/news/whatsapp-speicher-voll-einfach-platz-1735667/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "source": "t3n",
-   "country": "DE",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T16:00:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الهواتف والأجهزة"
-   ]
-  },
-  {
-   "id": "792ac8fe10",
-   "title": "Aleem Khan Asks Citizens to Avoid Night Travel Amid Fog on Motorways",
-   "summary": "Federal Minister for Communications Abdul Aleem Khan has urged citizens to avoid unnecessary travel at night as dense fog continues … Read More The post Aleem Khan Asks Citizens to Avoid Night Travel Amid Fog on Motorways appeared first on ProPakistani .",
-   "url": "https://propakistani.pk/2026/12/25/aleem-khan-asks-citizens-to-avoid-night-travel-amid-fog-on-motorways/",
-   "source": "ProPakistani",
-   "country": "PK",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:59:59.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "b0268b3b73",
    "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
    "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
@@ -5103,24 +5606,6 @@
    ]
   },
   {
-   "id": "1379555203",
-   "title": "Rasterfahndung über den Atlantik: Kritik am EU-US-Datenpakt wächst",
-   "summary": "Die EU hat das umstrittene Biometrie-Abkommen mit den USA unterzeichnet. Datenschützer warnen vor Rasterfahndung und politisch motivierten Datenabfragen.",
-   "url": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "source": "heise online",
-   "country": "DE",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:56:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "e0cac2e374",
    "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
    "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
@@ -5141,24 +5626,6 @@
    ]
   },
   {
-   "id": "9e211cfcb8",
-   "title": "Il récupère un vieux Mac en vidant une maison, l'abandonne deux ans sur son toit sous la neige et la canicule, puis appuie sur le bouton : l'écran s'allume",
-   "summary": "Quand John tombe sur un vieux Macintosh en vidant une maison, il pourrait le revendre ou l'exposer dans son salon ; il préfère le sangler à une cheminée et le livrer à la neige, à la pluie et à des étés de plus de 38 °C. Deux ans plus tard, l'antenne installée juste à côté est si abîmée qu'il a fallu la reconstruire. L'ordinateur de 1990, lui, n'attend plus qu'une rallonge.",
-   "url": "https://www.lesnumeriques.com/ordinateur-portable/il-recupere-un-vieux-mac-en-vidant-une-maison-l-abandonne-deux-ans-sur-son-toit-sous-la-neige-et-la-canicule-puis-appuie-sur-le-bouton-l-ecran-s-allume-n270035.html",
-   "source": "Les Numériques",
-   "country": "FR",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:45:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "8209e0cdea",
    "title": "Common reasons your iPhone battery can drain while charging",
    "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
@@ -5176,26 +5643,6 @@
    "fs": "2026-12-25T19:51:35.539Z",
    "tags": [
     "السيارات الكهربائية",
-    "الهواتف والأجهزة"
-   ]
-  },
-  {
-   "id": "413f150c21",
-   "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
-   "summary": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…",
-   "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-   "source": "9to5Google",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Google",
-   "ts": "2026-12-25T15:40:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
     "الهواتف والأجهزة"
    ]
   },
@@ -5222,60 +5669,6 @@
    ]
   },
   {
-   "id": "5966710137",
-   "title": "Lahore Court Sentences Man to Death for Torturing and Killing Stepson for Dark Web Content",
-   "summary": "A sessions court in Lahore has sentenced a man to death for sexually assaulting and murdering his two-and-a-half-year-old stepson, allegedly … Read More The post Lahore Court Sentences Man to Death for Torturing and Killing Stepson for Dark Web Content appeared first on ProPakistani .",
-   "url": "https://propakistani.pk/2026/12/25/lahore-court-sentences-man-to-death-for-torturing-and-killing-stepson-for-dark-web-content/",
-   "source": "ProPakistani",
-   "country": "PK",
-   "region": "asia",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:34:42.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "54023e08a4",
-   "title": "Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus",
-   "summary": "Die Administration eines Supercomputers ist nicht trivial. Jupiter musste 2026 mehrfach ungeplant abgeschaltet werden. ( Supercomputer , Computer )",
-   "url": "https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html",
-   "source": "Golem.de",
-   "country": "DE",
-   "region": "europe",
-   "cat": "البرمجيات والتطبيقات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:34:01.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "a23e77a884",
-   "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
-   "summary": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in total to put together.",
-   "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
-   "source": "Tom's Hardware",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:28:06.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "ce1f0bbb88",
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
@@ -5296,152 +5689,6 @@
    ]
   },
   {
-   "id": "60d1bd6680",
-   "title": "«Это рождественское чудо»: новый амбициозный мод добавил в Dark Souls 3 поддержку трассировки пути",
-   "summary": "Нашумевший хардкорный ролевой экшен Dark Souls 3 от японской студии FromSoftware спустя 10 лет после релиза получил поддержку трассировки пути, но не силами оригинальных разработчиков. Источник изображений: DS3LightingEngine",
-   "url": "https://3dnews.ru/1153124/eto-rogdestvenskoe-chudo-noviy-ambitsiozniy-mod-dobavil-v-dark-souls-3-poddergku-trassirovki-puti",
-   "source": "3DNews",
-   "country": "RU",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:21:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "d9b53f8c34",
-   "title": "Got Gift Cards to Spend? I’ve Found 18 Christmas Day Deals Worth Shopping at Amazon, Best Buy, Walmart and Others",
-   "summary": "Shop savings on tech from Apple, Samsung, plus home discounts across Ninja, Shark and more.",
-   "url": "https://www.cnet.com/deals/best-christmas-day-deals/",
-   "source": "CNET",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Amazon",
-   "ts": "2026-12-25T15:10:06.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "d477f51ba9",
-   "title": "No-Hassle New iPhone Setup: Use These 4 Methods to Transfer Your Data and Stay Sane",
-   "summary": "No one needs stress when setting up a new iPhone, especially during the holidays. Here’s how to move all your information.",
-   "url": "https://www.cnet.com/tech/mobile/set-up-new-iphone-no-stress-ways/",
-   "source": "CNET",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Apple",
-   "ts": "2026-12-25T15:00:35.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الهواتف والأجهزة"
-   ]
-  },
-  {
-   "id": "fcfa5788b9",
-   "title": "Save $650 on This Advanced Roborock Vacuum and Shorten Your To-Do List in 2027",
-   "summary": "This two-in-one model can vacuum and mop autonomously for over two months, and it’s down to a record-low $850 right now at Amazon.",
-   "url": "https://www.cnet.com/deals/qrevo-edge-3-pro-robot-vacuum-deal/",
-   "source": "CNET",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Amazon",
-   "ts": "2026-12-25T15:00:20.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "c0c15cb7ef",
-   "title": "How to Watch the Green Bay Packers vs. Chicago Bears Christmas Day NFL Game",
-   "summary": "Find out where every NFL game is airing on Christmas Day.",
-   "url": "https://www.cnet.com/tech/how-to-watch-the-green-bay-packers-vs-chicago-bears-christmas-day-nfl-game/",
-   "source": "CNET",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:00:20.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "e02d353992",
-   "title": "New Christmas Movies to Stream Right Now on Netflix, Prime Video and More",
-   "summary": "Leighton Meester, Arnold Schwarzenegger and Fantasia Barrino lead a holiday slate that also includes a new Peanuts special on Apple TV.",
-   "url": "https://www.cnet.com/culture/entertainment/new-2026-christmas-movies-netflix-prime-video-more/",
-   "source": "CNET",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Apple",
-   "ts": "2026-12-25T15:00:20.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "08f8ef0f03",
-   "title": "Wi-Fi d’hôtel pendant les vacances : CyberGhost ajoute deux mois à son VPN remisé de 83 %",
-   "summary": "Pour sécuriser les connexions pendant les vacances, CyberGhost propose son VPN à partir de 2,19 €/mois, avec 83 % de réduction et deux mois supplémentaires.",
-   "url": "https://www.lesnumeriques.com/vpn/wi-fi-d-hotel-pendant-les-vacances-cyberghost-ajoute-deux-mois-a-son-vpn-remise-de-83-n269995.html",
-   "source": "Les Numériques",
-   "country": "FR",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:00:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "b1b666b58d",
-   "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-   "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
-   "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-   "source": "Tom's Hardware",
-   "country": "US",
-   "region": "america",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T15:00:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
    "id": "585b5432b2",
    "title": "Самая свежая прошивка PlayStation 5 взломана — моддеры показали рабочий джейлбрейк",
    "summary": "По заявлению группы разработчиков, для свежих версий прошивки игровой консоли Sony PlayStation 5 был создан работающий джейлбрейк. Начиная с обновления 13.60, моддеры безуспешно пытались найти способ обойти защиту консоли Sony и, судя по всему, им это наконец удалось. Источник изображения: Sony",
@@ -5459,62 +5706,6 @@
    "fs": "2026-12-25T19:51:35.539Z",
    "tags": [
     "الألعاب"
-   ]
-  },
-  {
-   "id": "abd358577b",
-   "title": "Из Linux удалили 67 строк кода, и это ускорило старые процессоры AMD на 8%",
-   "summary": "Разработчики Linux ускорили AMD Ryzen поколений Zen 1, Zen 2, Zen 3 и Zen 4, просто удалив ненужные проверки Разработчики Linux удалили 67 строк избыточного кода и тем самым ускорили отдельные операции с памятью на процессорах AMD Ryzen и EPYC до 8%. Оптимизация войдет в ядро Linux 7.5 и затронет поколения Zen 1, Zen 2, Zen 3 и Zen 4. То есть, по сути, речь идет о почти всех процессорах платформы AM4. Изображение: ИИ",
-   "url": "https://www.ixbt.com/news/2026/12/25/iz-linux-udalili-67-strok-koda-i-eto-uskorilo-starye-processory-amd-na-8.html",
-   "source": "iXBT",
-   "country": "RU",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T14:57:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "fe79ae3ea4",
-   "title": "«Звезда смерти» отдыхает: китайцы впервые свели свыше 10 000 лазерных лучей в один согласованный луч",
-   "summary": "Во вселенной Звёздных войн изделие под название &laquo;Звезда смерти&raquo; использовало согласование восьми лазерных лучей для уничтожения целых планет. Китайские учёные шагнули намного дальше &mdash; они первыми в мире показали объединение более 10 000 лазерных лучей в один когерентный источник света. Эта разработка способна подтолкнуть развитие термоядерной энергетики в области инерциального термоядерного синтеза ",
-   "url": "https://3dnews.ru/1153122/zvezda-smerti-otdihaet-kitaytsi-vpervie-sveli-svishe-10-000-lazernih-luchey-v-odin-soglasovanniy-luch",
-   "source": "3DNews",
-   "country": "RU",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T14:56:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": []
-  },
-  {
-   "id": "9e2cbf1e5d",
-   "title": "Apple заставила покупателей полюбить складные смартфоны — iPhone Duo захватил 27 % рынка",
-   "summary": "Несмотря на все усилия производителей складных Android-смартфонов по доработке устройств, совершенствованию конструкции шарниров, повышению прочности и устранению складок на месте сгиба экрана, им всё же не удалось добиться, чтобы этот форм-фактор стал популярным трендом. Но после того, как Apple в сентябре представила iPhone Duo, реакция пользователей кардинально изменилась. Источник изображения: Apple",
-   "url": "https://3dnews.ru/1153121/apple-zastavila-pokupateley-polyubit-skladnie-smartfoni-iphone-duo-zahvatil-27-rinka",
-   "source": "3DNews",
-   "country": "RU",
-   "region": "europe",
-   "cat": "الهواتف والأجهزة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Apple",
-   "ts": "2026-12-25T14:55:00.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الهواتف والأجهزة"
    ]
   },
   {
@@ -5556,28 +5747,29 @@
    ]
   },
   {
-   "id": "e5022335a7",
-   "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-   "summary": "فتحت شركة هواوي الصينية باب الحجز المسبق لهاتفها ذي الشاشة العريضة Nova 17 View عبر متجرها الإلكتروني VMall ومنصات تسوّق أخرى، قبل إطلاقه رسمياً في 5… مقال: بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين من عالم التقنية .",
-   "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
-   "source": "عالم التقنية",
-   "country": "",
-   "region": "gulf",
-   "cat": "الهواتف والأجهزة",
+   "id": "fb9aebdef8",
+   "title": "OnePlus N7 Lite Tipped to Bring 5G and Major Battery Upgrade",
+   "summary": "OnePlus is reportedly working on the N7 Lite, the successor to its affordable N6 Lite smartphone. The upcoming budget phone could bring several upgrades, including 5G connectivity, a larger battery, and a sharper display. According to a tipster, the OnePlus N7 Lite will be powered by MediaTek’s Dimensity 6360 chipset. This would replace the Unisoc […] The post OnePlus N7 Lite Tipped to Bring 5G and Major Battery Upgr",
+   "url": "https://www.techjuice.pk/oneplus-n7-lite-tipped-to-bring-5g-and-major-battery-upgrade/",
+   "source": "TechJuice",
+   "country": "PK",
+   "region": "asia",
+   "cat": "الشبكات والاتصالات",
    "level": 1,
    "n": 1,
    "also": [],
    "kind": "news",
    "company": "",
-   "ts": "2026-12-25T14:31:02.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
+   "ts": "2026-12-25T14:33:00.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
    "tags": [
+    "الشبكات والاتصالات",
     "الهواتف والأجهزة"
    ]
   },
   {
    "id": "4e48d1ff0c",
-   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
    "summary": "Inzai City residents are suing the private company that approved the project, arguing that these are factories and shouldn't be placed near homes.",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
    "source": "Tom's Hardware",
@@ -5594,6 +5786,27 @@
    "tags": [
     "الحوسبة السحابية"
    ]
+  },
+  {
+   "id": "eb419aa4e6",
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "summary": "نقاش على Hacker News: 213 نقطة و49 تعليق",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T14:24:43Z",
+   "fs": "2026-12-25T19:51:35.539Z",
+   "tags": [
+    "الأمن السيبراني"
+   ],
+   "ugc": true
   },
   {
    "id": "8653cb342a",
@@ -5914,6 +6127,27 @@
    ]
   },
   {
+   "id": "6363b5bccb",
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "summary": "نقاش على Hacker News: 720 نقطة و300 تعليق",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T12:45:18Z",
+   "fs": "2026-12-25T19:51:35.539Z",
+   "tags": [
+    "الأمن السيبراني"
+   ],
+   "ugc": true
+  },
+  {
    "id": "6e64046aa2",
    "title": "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar says",
    "summary": "AI hacking agents signed up to a Pentagon software platform by pretending to be a US Air Force colonel, according to security firm SOCRadar. The company studied five servers that attackers had left open to the internet. The servers held the agents’ own work logs, along with scripts and stolen data. They show agents built [&hellip;] This story continues at The Next Web",
@@ -6150,6 +6384,27 @@
    "tags": [
     "الأمن السيبراني"
    ]
+  },
+  {
+   "id": "c4c044120c",
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "summary": "نقاش على Hacker News: 206 نقطة و131 تعليق",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "الأمن السيبراني",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-25T11:12:12Z",
+   "fs": "2026-12-25T19:51:35.539Z",
+   "tags": [
+    "الأمن السيبراني"
+   ],
+   "ugc": true
   },
   {
    "id": "3d6e06c72a",
@@ -6582,24 +6837,6 @@
    ]
   },
   {
-   "id": "f8698b9af6",
-   "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-   "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India rich, hardware will make India powerful.",
-   "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-   "source": "YourStory",
-   "country": "IN",
-   "region": "asia",
-   "cat": "الشركات الناشئة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T08:55:06.000Z",
-   "fs": "2026-12-25T13:51:21.692Z",
-   "tags": []
-  },
-  {
    "id": "121a999f97",
    "title": "Kenya’s data centre ambitions head to the Coast with Tivaterra’s proposed 500MW Kilifi campus",
    "summary": "Kenya’s ambitions to attract large-scale cloud computing infrastructure are extending to the Coast, where Tivaterra Limited plans to develop a Sh1.9 trillion data centre campus at Kilifi Creek with a projected IT load of 500MW. The proposed facility will occupy 405 acres in Kilifi County and target international cloud service providers, financial institutions and telecommunications … The post Kenya’s data centre ambi",
@@ -6618,46 +6855,6 @@
    "tags": [
     "الحوسبة السحابية",
     "الشبكات والاتصالات"
-   ]
-  },
-  {
-   "id": "0b1afad600",
-   "title": "NIF prepares NSE listing as Kenya looks to channel pension savings into infrastructure",
-   "summary": "Kenya’s National Infrastructure Fund (NIF) is preparing to bring pension funds and other institutional investors into infrastructure financing through a tradable investment vehicle on the Nairobi Securities Exchange (NSE), creating a new route for private capital to participate in major public infrastructure projects. The fund has invited investment banks, legal firms, accountants, valuation specialists and … The pos",
-   "url": "https://techtrendske.co.ke/2026/12/25/national-infrastructure-fund-kenya-nse-listing/",
-   "source": "TechTrendsKE",
-   "country": "KE",
-   "region": "africa",
-   "cat": "الشركات الناشئة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T08:43:28.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الشركات الناشئة"
-   ]
-  },
-  {
-   "id": "a8106e77d0",
-   "title": "Frustrierende Jobsuche: Laut diesem Startup-Gründer sind etablierte Karriereplattformen ein Teil des Problems",
-   "summary": "Viele Arbeitsuchende starten mit gedämpften Erwartungen ins neue Jahr. Ihr Frust könnte allerdings nicht nur am derzeit angespannten Arbeitsmarkt liegen – sondern auch an den Jobbörsen, auf denen sie suchen. weiterlesen auf t3n.de",
-   "url": "https://t3n.de/news/frustrierende-jobsuche-laut-diesem-startup-gruender-sind-etablierte-karriereplattformen-ein-teil-des-problems-1779979/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "source": "t3n",
-   "country": "DE",
-   "region": "europe",
-   "cat": "الشركات الناشئة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T08:35:54.000Z",
-   "fs": "2026-12-25T13:51:21.692Z",
-   "tags": [
-    "الشركات الناشئة"
    ]
   },
   {
@@ -6680,24 +6877,6 @@
     "السيارات الكهربائية",
     "الفضاء والعلوم"
    ]
-  },
-  {
-   "id": "e8d9c1b935",
-   "title": "X, Articles özelliğini tüm kullanıcılara ücretsiz açtı",
-   "summary": "X, uzun formatlı içerik yayınlamayı sağlayan Articles özelliğini tüm kullanıcıların erişimine açtı. Daha önce yalnızca Premium ve Premium+ abonelerinin kullanabildiği özellik sayesinde artık ücretsiz ...",
-   "url": "https://webrazzi.com/2026/12/25/x-articles-ozelligini-tum-kullanicilara-ucretsiz-acti/",
-   "source": "Webrazzi",
-   "country": "",
-   "region": "europe",
-   "cat": "الشركات الناشئة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T08:30:00.000Z",
-   "fs": "2026-12-25T13:51:21.692Z",
-   "tags": []
   },
   {
    "id": "477299daf2",
@@ -6758,68 +6937,6 @@
    "tags": [
     "الشبكات والاتصالات",
     "الهواتف والأجهزة"
-   ]
-  },
-  {
-   "id": "8f106ead23",
-   "title": "(LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
-   "summary": "SEOUL, Dec. 25 (Yonhap) -- The personal information of an estimated 860,000 peop...",
-   "url": "https://en.yna.co.kr/view/AEN20261225002551320",
-   "source": "Yonhap News",
-   "country": "KR",
-   "region": "asia",
-   "cat": "الأمن السيبراني",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T07:44:10.000Z",
-   "fs": "2026-12-25T13:51:21.692Z",
-   "tags": [
-    "الأمن السيبراني",
-    "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "0567c14ec5",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "source": "The Hacker News",
-   "country": "",
-   "region": "america",
-   "cat": "الأمن السيبراني",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Apple",
-   "ts": "2026-12-25T06:53:34.000Z",
-   "fs": "2026-12-25T13:51:21.692Z",
-   "tags": [
-    "الأمن السيبراني",
-    "الهواتف والأجهزة"
-   ]
-  },
-  {
-   "id": "7f9a911086",
-   "title": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
-   "summary": "SEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to S...",
-   "url": "https://en.yna.co.kr/view/AEN20261225002200315",
-   "source": "Yonhap News",
-   "country": "KR",
-   "region": "asia",
-   "cat": "الأمن السيبراني",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-25T06:29:59.000Z",
-   "fs": "2026-12-25T13:51:21.692Z",
-   "tags": [
-    "الأمن السيبراني"
    ]
   },
   {
@@ -9231,26 +9348,6 @@
    ]
   },
   {
-   "id": "a6e35670a8",
-   "title": "Un essai nucléaire chinois aurait été photographié par hasard par les astronautes d'Apollo 8 en décembre 1968",
-   "summary": "Un cliché pris par Apollo 8 à leur retour sur Terre semble montrer un essai thermonucléaire secret de la Chine, nommé Chic-8, réalisé le 27 décembre 1968. C'est un travail de recherche effectué par des internautes aidés d'une IA qui mène à cette hypothèse convaincante.",
-   "url": "https://www.lesnumeriques.com/intelligence-artificielle/incroyable-apollo-8-aurait-photographie-le-flash-d-un-essai-nucleaire-chinois-par-hasard-en-revenant-sur-terre-le27-decembre-1968-n269954.html",
-   "source": "Les Numériques",
-   "country": "FR",
-   "region": "europe",
-   "cat": "الفضاء والعلوم",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-24T07:16:17.000Z",
-   "fs": "2026-12-24T11:30:34.297Z",
-   "tags": [
-    "الفضاء والعلوم"
-   ]
-  },
-  {
    "id": "6d11578ce8",
    "title": "Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy",
    "summary": "Alan Qi, president of Huawei Cloud Middle East and Central Asia Region, discusses AI agents, enterprise deployment and the company’s plans to expand its regional AI ecosystem",
@@ -9741,6 +9838,26 @@
    ]
   },
   {
+   "id": "53146908cd",
+   "title": "JiranSecurity Unveils PQC Certificate Management Solution",
+   "summary": "JiranSecurity unveiled Q-Shift CA, a certificate issuance and management solution supporting post-quantum cryptography (PQC), on Dec. 21.Q-Shift CA complies with the ML-DSA digital signature and ML-KEM key encapsulation algorithm standards established by the US National Institute of Standards and Te",
+   "url": "https://www.thelec.net/news/articleView.html?idxno=16629",
+   "source": "The Elec",
+   "country": "KR",
+   "region": "asia",
+   "cat": "الحوسبة الكمية",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-23T23:52:11.000Z",
+   "fs": "2026-12-24T03:18:00.935Z",
+   "tags": [
+    "الحوسبة الكمية"
+   ]
+  },
+  {
    "id": "5de275a9b7",
    "title": "LG Uplus to Supply Cloud and GPUs to Pickle",
    "summary": "LG Uplus will supply cloud infrastructure and graphics processing units (GPUs) needed to operate artificial intelligence (AI) assistant Pickle. The telecommunications operator will also explore integrating Pickle with its AI call agent, ixi-O.LG Uplus said on Dec. 22 that it had signed a memorandum",
@@ -9859,6 +9976,28 @@
    "ts": "2026-12-23T22:52:34.000Z",
    "fs": "2026-12-23T22:59:17.114Z",
    "tags": []
+  },
+  {
+   "id": "c47bedd059",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "source": "Dark Reading",
+   "country": "US",
+   "region": "america",
+   "cat": "وكلاء الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-23T22:51:14.000Z",
+   "fs": "2026-12-24T18:46:30.908Z",
+   "tags": [
+    "وكلاء الذكاء الاصطناعي",
+    "الذكاء الاصطناعي",
+    "الشركات الناشئة"
+   ]
   },
   {
    "id": "bba23b84e6",
@@ -10119,6 +10258,26 @@
    ]
   },
   {
+   "id": "ba7b2cebed",
+   "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+   "summary": "YouTuber Morph streams GTA 6 from an Xbox Series X to a Clearblue pregnancy test fitted with a 160 x 80 screen.",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
+   "source": "Tom's Hardware",
+   "country": "US",
+   "region": "america",
+   "cat": "الألعاب",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-23T20:00:00.000Z",
+   "fs": "2026-12-23T22:59:17.114Z",
+   "tags": [
+    "الألعاب"
+   ]
+  },
+  {
    "id": "f03924cb8a",
    "title": "Palo Alto Networks to buy Terra Security, reportedly for $550m",
    "summary": "Palo Alto Networks has agreed to buy Terra Security, an Israeli startup whose AI agents break into a company’s systems to show where they are weak. The US cybersecurity company announced the deal on Wednesday but did not give a price. Palo Alto will pay about $550m, Calcalist reported, without naming its source. The Israeli [&hellip;] This story continues at The Next Web",
@@ -10224,6 +10383,29 @@
    ]
   },
   {
+   "id": "4d1113ab7d",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "summary": "نقاش على Hacker News: 1876 نقطة و660 تعليق",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "source": "Hacker News",
+   "country": "US",
+   "region": "america",
+   "cat": "المصادر المفتوحة",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "news",
+   "company": "",
+   "ts": "2026-12-23T19:17:45Z",
+   "fs": "2026-12-23T17:21:09.469Z",
+   "tags": [
+    "المصادر المفتوحة",
+    "الأمن السيبراني",
+    "الذكاء الاصطناعي"
+   ],
+   "ugc": true
+  },
+  {
    "id": "2fa172428a",
    "title": "AI agent spots banned Nvidia chips in Alibaba’s code, researcher says",
    "summary": "An AI agent has spotted what look like banned Nvidia chips in code that Alibaba put online. The files list a chip called the “Nvidia L20D”, which does not exist, The Wall Street Journal reported. A researcher says it is really Nvidia’s B300, which the US bars from sale to China. Andrew Gritsevskiy, who runs [&hellip;] This story continues at The Next Web",
@@ -10325,26 +10507,6 @@
    ]
   },
   {
-   "id": "e80487a7e7",
-   "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
-   "summary": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did the same thing with a Model Y in June 2025. It called that one the “world’s first autonomous delivery of a car,” and we haven’t seen it deliver another Model Y that way since. more…",
-   "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-   "source": "Electrek",
-   "country": "US",
-   "region": "america",
-   "cat": "السيارات الكهربائية",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Tesla",
-   "ts": "2026-12-23T18:42:03.000Z",
-   "fs": "2026-12-23T22:59:17.114Z",
-   "tags": [
-    "السيارات الكهربائية"
-   ]
-  },
-  {
    "id": "278e372152",
    "title": "Biotech company LeonaBio swaps CEOs and raises $81M ahead of key breast cancer trial results",
    "summary": "Seattle-area biotech LeonaBio, formerly Athira Pharma, has swapped CEOs and lined up about $81 million from investors, including $1 million from its new boss. The company has weathered a rough few years and is now close to finishing enrollment in a late-stage trial of its experimental breast cancer treatment. Read More",
@@ -10364,26 +10526,6 @@
     "التقنيات الطبية والحيوية",
     "الذكاء الاصطناعي",
     "الشركات الناشئة"
-   ]
-  },
-  {
-   "id": "d640321a06",
-   "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
-   "summary": "BMW’s new EVs are bringing some major improvements, but BYD is making EV charging about as fast as filling up as fast as filling up a gas-powered car — and even BMW is apparently taking notice. more…",
-   "url": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/",
-   "source": "Electrek",
-   "country": "US",
-   "region": "america",
-   "cat": "السيارات الكهربائية",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T18:17:43.000Z",
-   "fs": "2026-12-23T22:59:17.114Z",
-   "tags": [
-    "السيارات الكهربائية"
    ]
   },
   {
@@ -10550,26 +10692,6 @@
    "tags": [
     "وكلاء الذكاء الاصطناعي",
     "الذكاء الاصطناعي"
-   ]
-  },
-  {
-   "id": "acb28c5a8b",
-   "title": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV",
-   "summary": "Buying an electric SUV is one thing. Bringing home an electric bike and a home charger with it is a pretty sweet deal. That’s the idea behind VinFast’s latest offer. more…",
-   "url": "https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/",
-   "source": "Electrek",
-   "country": "US",
-   "region": "america",
-   "cat": "السيارات الكهربائية",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T16:36:03.000Z",
-   "fs": "2026-12-23T17:21:09.469Z",
-   "tags": [
-    "السيارات الكهربائية"
    ]
   },
   {
@@ -12033,26 +12155,6 @@
    ]
   },
   {
-   "id": "9694b95caf",
-   "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
-   "summary": "Booster Robotics opened presales for BOOSTER 1, a 95 cm, 15 kg home companion humanoid with 23 degrees of freedom. A RMB 99 deposit counts as RMB 4,099, and pricing is not yet announced.",
-   "url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
-   "source": "Pandaily",
-   "country": "CN",
-   "region": "asia",
-   "cat": "الروبوتات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-23T06:58:04.000Z",
-   "fs": "2026-12-23T10:06:49.580Z",
-   "tags": [
-    "الروبوتات"
-   ]
-  },
-  {
    "id": "257a63d186",
    "title": "US Department of Defense widens trusted chip network as six firms vie for US$500 million contract",
    "summary": "The US Department of Defense (DOD) has selected six companies, including Intel Federal, SkyWater Technology, and HRL Laboratories, for its Rapid Assured Access (R2A) contract. The contract will help the military and intelligence agencies obtain commercial semiconductors made at trusted facilities in the US. It runs for up to five years with a ceiling of US$500 million and covers foundry, prototyping, engineering, and",
@@ -12550,26 +12652,6 @@
    ]
   },
   {
-   "id": "27073b9007",
-   "title": "Vous avez un robot aspirateur Dreame ? Un géant chinois vole au secours de la marque, ce que ça change pour votre garantie",
-   "summary": "JD.com, la maison mère de Joybuy, a annoncé le 22 décembre 2026 qu'elle allait injecter de l'argent dans Dreame, en grande difficulté depuis l'été. En France, la boutique officielle de la marque est presque vide et la prise en charge d'une panne dépend surtout de l'endroit où le robot a été acheté !",
-   "url": "https://www.journaldugeek.com/2026/12/22/vous-avez-un-robot-aspirateur-dreame-un-geant-chinois-vole-au-secours-de-la-marque-ce-que-ca-change-pour-votre-garantie/",
-   "source": "Journal du Geek",
-   "country": "FR",
-   "region": "europe",
-   "cat": "الروبوتات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-22T18:33:04.000Z",
-   "fs": "2026-12-22T21:59:43.303Z",
-   "tags": [
-    "الروبوتات"
-   ]
-  },
-  {
    "id": "f33169657c",
    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
    "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
@@ -12650,26 +12732,6 @@
    "tags": [
     "الحوسبة الكمية",
     "الشركات الناشئة"
-   ]
-  },
-  {
-   "id": "c0762680c4",
-   "title": "Brasil | 5G já representa um em cada quatro acessos móveis no País e cresce 31% em um ano",
-   "summary": "Ministério das Comunicações – A internet móvel de quinta geração já faz parte da rotina de um em cada quatro acessos móveis no Brasil. O país chegou a 72,4 milhões de conexões 5G em outubro de 2026, o equivalente a 25,7% do total de acessos móveis. Em apenas um ano, foram adicionados 17,3 milhões de […]",
-   "url": "https://dplnews.com/brasil-5g-ja-representa-um-em-cada-quatro-acessos-moveis-no-pais-e-cresce-31-em-um-ano/",
-   "source": "DPL News",
-   "country": "",
-   "region": "america",
-   "cat": "الشبكات والاتصالات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-22T17:05:00.000Z",
-   "fs": "2026-12-23T02:24:23.318Z",
-   "tags": [
-    "الشبكات والاتصالات"
    ]
   },
   {
@@ -12773,27 +12835,6 @@
    "fs": "2026-12-22T16:49:43.035Z",
    "tags": [
     "الحوسبة الكمية"
-   ]
-  },
-  {
-   "id": "b471f9540b",
-   "title": "SoftBank and Daiwa House begin testing humanoid robots for floor work",
-   "summary": "SoftBank Corp. and Daiwa House Industry have started testing a Japanese-made humanoid robot on part of flooring work: gluing and fitting the columns that hold up floor panels. Tests run in a simulation and a test area, not a real site. AI models trained on the data will run the robot. Tests on real sites [&hellip;] This story continues at The Next Web",
-   "url": "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring",
-   "source": "The Next Web",
-   "country": "NL",
-   "region": "europe",
-   "cat": "الروبوتات",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-22T15:33:14.000Z",
-   "fs": "2026-12-22T16:49:43.035Z",
-   "tags": [
-    "الروبوتات",
-    "الذكاء الاصطناعي"
    ]
   },
   {
@@ -13968,27 +14009,6 @@
    ]
   },
   {
-   "id": "0a55db46e1",
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
-   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "The Hacker News",
-   "country": "",
-   "region": "america",
-   "cat": "الحوسبة الكمية",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "Anthropic",
-   "ts": "2026-12-21T11:30:00.000Z",
-   "fs": "2026-12-21T19:00:14.623Z",
-   "tags": [
-    "الحوسبة الكمية",
-    "الذكاء الاصطناعي"
-   ]
-  },
-  {
    "id": "7ca1e739f6",
    "title": "Estafas, tarjetas, Open Finance y cripto: los pedidos de las fintech al BCRA para 2027",
    "summary": "Ejecutivos de ACI Worldwide, Lyra, Simetrik y Jeeves detallaron a iProUP qué normas debería priorizar el Banco Central para el negocio fintech en 2027 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','http",
@@ -14063,26 +14083,6 @@
    "kind": "news",
    "company": "",
    "ts": "2026-12-21T06:59:38.000Z",
-   "fs": "2026-12-21T08:57:58.420Z",
-   "tags": [
-    "المصادر المفتوحة"
-   ]
-  },
-  {
-   "id": "bfad663649",
-   "title": "Huawei Pangu Team Rewrites and Open-Sources Indexer, Grouped SFA and mHC Operators for Ascend",
-   "summary": "Huawei's Pangu team rewrote the Indexer, Grouped SFA and mHC operators for Ascend, reporting 2x to 3.5x speedups on Atlas A3 and 3.34x for mHC on Ascend 950.",
-   "url": "https://pandaily.com/huawei-pangu-open-sources-indexer-grouped-sfa-mhc-operators-ascend",
-   "source": "Pandaily",
-   "country": "CN",
-   "region": "asia",
-   "cat": "المصادر المفتوحة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "news",
-   "company": "",
-   "ts": "2026-12-21T06:59:36.000Z",
    "fs": "2026-12-21T08:57:58.420Z",
    "tags": [
     "المصادر المفتوحة"
@@ -14762,7 +14762,7 @@
     "وكلاء الذكاء الاصطناعي",
     "الذكاء الاصطناعي"
    ],
-   "st": 26
+   "st": 100
   },
   {
    "id": "a754c32c7d",
@@ -14802,7 +14802,7 @@
    "ts": "2026-12-23T19:00:00.000Z",
    "fs": "2026-12-25T13:51:21.692Z",
    "tags": [],
-   "st": 1
+   "st": 2
   },
   {
    "id": "3c5731cde8",
@@ -14821,7 +14821,7 @@
    "ts": "2026-12-23T19:00:00.000Z",
    "fs": "2026-12-25T13:51:21.692Z",
    "tags": [],
-   "st": 6
+   "st": 7
   },
   {
    "id": "7b645117b5",
@@ -14864,7 +14864,7 @@
    "tags": [
     "الذكاء الاصطناعي"
    ],
-   "st": 8
+   "st": 10
   },
   {
    "id": "65d275c84c",
@@ -14885,7 +14885,7 @@
    "tags": [
     "الذكاء الاصطناعي"
    ],
-   "st": 7
+   "st": 8
   },
   {
    "id": "c438330f63",
@@ -14904,7 +14904,7 @@
    "ts": "2026-12-23T19:00:00.000Z",
    "fs": "2026-12-25T13:51:21.692Z",
    "tags": [],
-   "st": 92
+   "st": 97
   },
   {
    "id": "471dfddfe3",
@@ -14927,11 +14927,10 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Python",
-   "st": 43545,
-   "fk": 7244,
-   "gr": 10251,
+   "st": 43631,
+   "fk": 7258,
+   "gr": 10001,
    "sp": [
-    29471,
     30225,
     30627,
     31357,
@@ -14960,56 +14959,8 @@
     42677,
     42950,
     43333,
-    43545
-   ]
-  },
-  {
-   "id": "39f4b94bfb",
-   "title": "the-shop/mitnc",
-   "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-   "url": "https://github.com/the-shop/mitnc",
-   "source": "GitHub: مستودعات ناشئة",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "repo",
-   "company": "Anthropic",
-   "ts": "2026-12-24T14:35:25Z",
-   "fs": "2026-12-19T18:28:08.837Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ],
-   "st": 24659,
-   "fk": 693,
-   "gr": 23399,
-   "sp": [
-    1260,
-    1777,
-    3901,
-    7929,
-    10725,
-    11760,
-    13024,
-    16436,
-    19035,
-    19626,
-    20655,
-    21545,
-    21870,
-    22131,
-    22794,
-    23269,
-    23422,
-    23553,
-    23832,
-    24021,
-    24081,
-    24284,
-    24563,
-    24659
+    43545,
+    43631
    ]
   },
   {
@@ -15030,11 +14981,10 @@
    "fs": "2026-12-07T01:53:33.387Z",
    "tags": [],
    "lg": "JavaScript",
-   "st": 9415,
-   "fk": 926,
-   "gr": 905,
+   "st": 9427,
+   "fk": 927,
+   "gr": 896,
    "sp": [
-    8352,
     8373,
     8385,
     8417,
@@ -15063,7 +15013,8 @@
     9290,
     9326,
     9372,
-    9415
+    9415,
+    9427
    ]
   },
   {
@@ -15086,11 +15037,10 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Python",
-   "st": 8664,
-   "fk": 972,
-   "gr": 546,
+   "st": 8675,
+   "fk": 975,
+   "gr": 543,
    "sp": [
-    7856,
     7913,
     7941,
     7993,
@@ -15119,7 +15069,8 @@
     8605,
     8614,
     8632,
-    8664
+    8664,
+    8675
    ]
   },
   {
@@ -15136,7 +15087,7 @@
    "also": [],
    "kind": "repo",
    "company": "Apple",
-   "ts": "2026-12-25T19:49:03Z",
+   "ts": "2026-12-25T23:59:37Z",
    "fs": "2026-12-25T06:04:59.731Z",
    "tags": [
     "وكلاء الذكاء الاصطناعي",
@@ -15144,13 +15095,14 @@
     "الهواتف والأجهزة"
    ],
    "lg": "Go",
-   "st": 4674,
-   "fk": 763,
-   "gr": 2218,
+   "st": 4819,
+   "fk": 787,
+   "gr": 2363,
    "sp": [
     2456,
     3795,
-    4674
+    4674,
+    4819
    ]
   },
   {
@@ -15171,9 +15123,9 @@
    "fs": "2026-12-22T16:49:43.035Z",
    "tags": [],
    "lg": "Python",
-   "st": 4550,
-   "fk": 469,
-   "gr": 2524,
+   "st": 4619,
+   "fk": 477,
+   "gr": 2593,
    "sp": [
     2026,
     2582,
@@ -15187,7 +15139,8 @@
     4215,
     4326,
     4465,
-    4550
+    4550,
+    4619
    ]
   },
   {
@@ -15204,18 +15157,17 @@
    "also": [],
    "kind": "repo",
    "company": "",
-   "ts": "2026-12-25T19:38:22Z",
+   "ts": "2026-12-25T23:44:13Z",
    "fs": "2026-12-17T00:07:37.257Z",
    "tags": [
     "المصادر المفتوحة",
     "الذكاء الاصطناعي"
    ],
    "lg": "Python",
-   "st": 4335,
-   "fk": 683,
-   "gr": 2469,
+   "st": 4415,
+   "fk": 696,
+   "gr": 2472,
    "sp": [
-    1432,
     1514,
     1575,
     1645,
@@ -15244,7 +15196,8 @@
     3866,
     3963,
     4138,
-    4335
+    4335,
+    4415
    ]
   },
   {
@@ -15265,11 +15218,10 @@
    "fs": "2026-12-14T00:57:44.389Z",
    "tags": [],
    "lg": "Python",
-   "st": 2982,
-   "fk": 219,
-   "gr": 1478,
+   "st": 3030,
+   "fk": 220,
+   "gr": 1520,
    "sp": [
-    1469,
     1478,
     1479,
     1490,
@@ -15298,42 +15250,8 @@
     2480,
     2646,
     2867,
-    2982
-   ]
-  },
-  {
-   "id": "12a37b0583",
-   "title": "PycKamil/skyfall",
-   "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "url": "https://github.com/PycKamil/skyfall",
-   "source": "GitHub: مستودعات ناشئة",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "repo",
-   "company": "Apple",
-   "ts": "2026-12-25T09:48:44Z",
-   "fs": "2026-12-23T17:21:09.469Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ],
-   "lg": "Swift",
-   "st": 2896,
-   "fk": 199,
-   "gr": 1517,
-   "sp": [
-    1379,
-    1792,
-    2039,
-    2379,
-    2557,
-    2644,
-    2735,
-    2840,
-    2896
+    2982,
+    3030
    ]
   },
   {
@@ -15356,11 +15274,10 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Rust",
-   "st": 2745,
+   "st": 2763,
    "fk": 253,
-   "gr": 477,
+   "gr": 488,
    "sp": [
-    2193,
     2211,
     2219,
     2231,
@@ -15389,7 +15306,34 @@
     2677,
     2696,
     2727,
-    2745
+    2745,
+    2763
+   ]
+  },
+  {
+   "id": "13d514caa6",
+   "title": "fursonek/smooth",
+   "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "url": "https://github.com/fursonek/smooth",
+   "source": "GitHub: مستودعات ناشئة",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "repo",
+   "company": "",
+   "ts": "2026-12-25T22:48:08Z",
+   "fs": "2026-12-25T19:51:35.539Z",
+   "tags": [],
+   "lg": "Rust",
+   "st": 2684,
+   "fk": 236,
+   "gr": 796,
+   "sp": [
+    1888,
+    2684
    ]
   },
   {
@@ -15411,59 +15355,16 @@
    "tags": [
     "الذكاء الاصطناعي"
    ],
-   "st": 2521,
-   "fk": 7,
-   "gr": 663,
+   "st": 2564,
+   "fk": 8,
+   "gr": 706,
    "sp": [
     1858,
     2012,
     2177,
     2384,
-    2521
-   ]
-  },
-  {
-   "id": "c5c8f2b579",
-   "title": "khanhduytran0/3uFPSync",
-   "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-   "url": "https://github.com/khanhduytran0/3uFPSync",
-   "source": "GitHub: مستودعات ناشئة",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "repo",
-   "company": "",
-   "ts": "2026-12-19T10:30:45Z",
-   "fs": "2026-12-20T18:25:56.010Z",
-   "tags": [],
-   "lg": "Python",
-   "st": 2178,
-   "fk": 370,
-   "gr": 734,
-   "sp": [
-    1444,
-    1542,
-    1657,
-    1806,
-    1928,
-    1967,
-    2016,
-    2031,
-    2038,
-    2043,
-    2069,
-    2078,
-    2083,
-    2091,
-    2126,
-    2144,
-    2155,
-    2166,
-    2175,
-    2178
+    2521,
+    2564
    ]
   },
   {
@@ -15484,11 +15385,10 @@
    "fs": "2026-12-16T06:34:59.234Z",
    "tags": [],
    "lg": "Rust",
-   "st": 1894,
+   "st": 1898,
    "fk": 213,
-   "gr": 585,
+   "gr": 568,
    "sp": [
-    1230,
     1243,
     1249,
     1261,
@@ -15517,29 +15417,9 @@
     1870,
     1882,
     1889,
-    1894
+    1894,
+    1898
    ]
-  },
-  {
-   "id": "13d514caa6",
-   "title": "fursonek/smooth",
-   "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "url": "https://github.com/fursonek/smooth",
-   "source": "GitHub: مستودعات ناشئة",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "repo",
-   "company": "",
-   "ts": "2026-12-25T18:36:28Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [],
-   "lg": "Rust",
-   "st": 1888,
-   "fk": 159
   },
   {
    "id": "9bcee3834c",
@@ -15561,9 +15441,9 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Swift",
-   "st": 1864,
+   "st": 1868,
    "fk": 130,
-   "gr": 815,
+   "gr": 819,
    "sp": [
     1049,
     1102,
@@ -15580,7 +15460,8 @@
     1706,
     1768,
     1829,
-    1864
+    1864,
+    1868
    ]
   },
   {
@@ -15601,9 +15482,9 @@
    "fs": "2026-12-21T19:00:14.623Z",
    "tags": [],
    "lg": "TypeScript",
-   "st": 1808,
+   "st": 1809,
    "fk": 472,
-   "gr": 209,
+   "gr": 210,
    "sp": [
     1599,
     1647,
@@ -15620,7 +15501,8 @@
     1796,
     1799,
     1804,
-    1808
+    1808,
+    1809
    ]
   },
   {
@@ -15641,11 +15523,10 @@
    "fs": "2026-12-08T02:03:33.034Z",
    "tags": [],
    "lg": "Rust",
-   "st": 1747,
-   "fk": 131,
+   "st": 1750,
+   "fk": 132,
    "gr": 127,
    "sp": [
-    1596,
     1599,
     1601,
     1606,
@@ -15674,63 +15555,8 @@
     1735,
     1737,
     1742,
-    1747
-   ]
-  },
-  {
-   "id": "cf907d1447",
-   "title": "Gradiated/grad",
-   "summary": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-   "url": "https://github.com/Gradiated/grad",
-   "source": "GitHub: مستودعات ناشئة",
-   "country": "",
-   "region": "dev",
-   "cat": "المصادر المفتوحة",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "repo",
-   "company": "",
-   "ts": "2026-12-25T09:12:54Z",
-   "fs": "2026-12-16T06:34:59.234Z",
-   "tags": [
-    "المصادر المفتوحة"
-   ],
-   "lg": "Python",
-   "st": 1684,
-   "fk": 103,
-   "gr": 179,
-   "sp": [
-    1436,
-    1466,
-    1486,
-    1492,
-    1497,
-    1505,
-    1509,
-    1510,
-    1510,
-    1515,
-    1525,
-    1530,
-    1537,
-    1540,
-    1548,
-    1577,
-    1582,
-    1589,
-    1616,
-    1630,
-    1641,
-    1651,
-    1661,
-    1664,
-    1672,
-    1679,
-    1681,
-    1681,
-    1681,
-    1684
+    1747,
+    1750
    ]
   },
   {
@@ -15755,9 +15581,9 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "TypeScript",
-   "st": 1623,
-   "fk": 105,
-   "gr": 320,
+   "st": 1641,
+   "fk": 107,
+   "gr": 338,
    "sp": [
     1303,
     1356,
@@ -15765,45 +15591,8 @@
     1461,
     1536,
     1602,
-    1623
-   ]
-  },
-  {
-   "id": "fb7bcedc3c",
-   "title": "RitOnchain/opentick",
-   "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-   "url": "https://github.com/RitOnchain/opentick",
-   "source": "GitHub: مستودعات ناشئة",
-   "country": "",
-   "region": "dev",
-   "cat": "المصادر المفتوحة",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "repo",
-   "company": "Anthropic",
-   "ts": "2026-12-20T10:27:21Z",
-   "fs": "2026-12-23T02:24:23.318Z",
-   "tags": [
-    "المصادر المفتوحة",
-    "الذكاء الاصطناعي"
-   ],
-   "lg": "HTML",
-   "st": 1599,
-   "fk": 221,
-   "gr": 239,
-   "sp": [
-    1360,
-    1408,
-    1443,
-    1456,
-    1473,
-    1499,
-    1521,
-    1531,
-    1547,
-    1568,
-    1599
+    1623,
+    1641
    ]
   },
   {
@@ -15824,16 +15613,17 @@
    "fs": "2026-12-24T11:30:34.297Z",
    "tags": [],
    "lg": "Python",
-   "st": 1576,
-   "fk": 19,
-   "gr": 161,
+   "st": 1578,
+   "fk": 20,
+   "gr": 163,
    "sp": [
     1415,
     1549,
     1554,
     1559,
     1571,
-    1576
+    1576,
+    1578
    ]
   },
   {
@@ -15857,9 +15647,9 @@
     "الذكاء الاصطناعي"
    ],
    "lg": "Python",
-   "st": 1240,
+   "st": 1242,
    "fk": 149,
-   "gr": 96,
+   "gr": 91,
    "sp": [
     1098,
     1134,
@@ -15887,7 +15677,8 @@
     1234,
     1235,
     1237,
-    1240
+    1240,
+    1242
    ]
   },
   {
@@ -15899,12 +15690,12 @@
    "country": "",
    "region": "dev",
    "cat": "وكلاء الذكاء الاصطناعي",
-   "level": 1,
+   "level": 2,
    "n": 1,
    "also": [],
    "kind": "repo",
    "company": "",
-   "ts": "2026-12-21T12:06:20Z",
+   "ts": "2026-12-25T21:29:53Z",
    "fs": "2026-12-24T03:18:00.935Z",
    "tags": [
     "وكلاء الذكاء الاصطناعي",
@@ -15921,8 +15712,32 @@
     1224,
     1222,
     1224,
+    1224,
     1224
    ]
+  },
+  {
+   "id": "62f5c117af",
+   "title": "adaptyteam/paywall-expert",
+   "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "source": "GitHub: مستودعات ناشئة",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "repo",
+   "company": "Anthropic",
+   "ts": "2026-12-24T20:35:06Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ],
+   "lg": "Python",
+   "st": 1201,
+   "fk": 71
   },
   {
    "id": "5716ac243b",
@@ -15944,13 +15759,126 @@
     "الهواتف والأجهزة"
    ],
    "lg": "C",
-   "st": 1195,
-   "fk": 239,
-   "gr": 115,
+   "st": 1200,
+   "fk": 240,
+   "gr": 120,
    "sp": [
     1080,
     1187,
-    1195
+    1195,
+    1200
+   ]
+  },
+  {
+   "id": "466c12f033",
+   "title": "khang99kl/ai-pentest",
+   "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+   "url": "https://github.com/khang99kl/ai-pentest",
+   "source": "GitHub: مستودعات ناشئة",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "repo",
+   "company": "",
+   "ts": "2026-12-25T19:48:46Z",
+   "fs": "2026-12-24T11:30:34.297Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ],
+   "lg": "Python",
+   "st": 1177,
+   "fk": 14,
+   "gr": 11,
+   "sp": [
+    1166,
+    1173,
+    1176,
+    1177
+   ]
+  },
+  {
+   "id": "ad162cf690",
+   "title": "sfumato-ai/seppia",
+   "summary": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
+   "url": "https://github.com/sfumato-ai/seppia",
+   "source": "GitHub: مستودعات ناشئة",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "repo",
+   "company": "Alibaba",
+   "ts": "2026-12-25T23:37:32Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ],
+   "lg": "C++",
+   "st": 1171,
+   "fk": 142
+  },
+  {
+   "id": "b6d9e6cd7b",
+   "title": "qybaihe/skyphone",
+   "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "url": "https://github.com/qybaihe/skyphone",
+   "source": "GitHub: مستودعات ناشئة",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "repo",
+   "company": "OpenAI",
+   "ts": "2026-12-25T11:13:13Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ],
+   "lg": "Rust",
+   "st": 1156,
+   "fk": 176
+  },
+  {
+   "id": "d8c3e37267",
+   "title": "aporiafox/AI-Xue",
+   "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+   "url": "https://github.com/aporiafox/AI-Xue",
+   "source": "GitHub: مستودعات ناشئة",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "repo",
+   "company": "",
+   "ts": "2026-12-15T13:31:22Z",
+   "fs": "2026-12-16T06:34:59.234Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ],
+   "lg": "Typst",
+   "st": 1117,
+   "fk": 129,
+   "gr": 182,
+   "sp": [
+    935,
+    941,
+    942,
+    942,
+    948,
+    950,
+    953,
+    955,
+    1041,
+    1117
    ]
   },
   {
@@ -15973,10 +15901,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16005,7 +15932,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16026,10 +15954,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16058,7 +15985,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16081,10 +16009,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16113,7 +16040,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16134,10 +16062,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16166,7 +16093,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16189,10 +16117,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16221,7 +16148,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16242,10 +16170,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16274,7 +16201,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16295,10 +16223,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16327,7 +16254,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16348,10 +16276,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16380,7 +16307,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16401,10 +16329,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16433,7 +16360,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16456,10 +16384,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16488,7 +16415,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16511,10 +16439,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16543,7 +16470,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16564,10 +16492,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16596,7 +16523,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16617,10 +16545,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16649,7 +16576,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16670,10 +16598,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16702,7 +16629,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16723,10 +16651,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16755,7 +16682,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16776,10 +16704,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16808,7 +16735,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16831,10 +16759,9 @@
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16863,7 +16790,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16884,10 +16812,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16916,7 +16843,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16937,10 +16865,9 @@
    "fs": "2026-11-16T20:32:28.667Z",
    "tags": [],
    "sub": "skill",
-   "st": 212203,
-   "gr": 2395,
+   "st": 212244,
+   "gr": 2378,
    "sp": [
-    209313,
     209425,
     209511,
     209605,
@@ -16969,7 +16896,8 @@
     211857,
     212006,
     212148,
-    212203
+    212203,
+    212244
    ]
   },
   {
@@ -16994,10 +16922,9 @@
    ],
    "sub": "library",
    "lg": "Python",
-   "st": 43545,
-   "fk": 7244,
+   "st": 43631,
+   "fk": 7258,
    "sp": [
-    29471,
     30225,
     30627,
     31357,
@@ -17026,7 +16953,8 @@
     42677,
     42950,
     43333,
-    43545
+    43545,
+    43631
    ]
   },
   {
@@ -17051,11 +16979,10 @@
    ],
    "sub": "agent",
    "lg": "Rust",
-   "st": 38282,
-   "fk": 2937,
-   "gr": 5274,
+   "st": 38424,
+   "fk": 2955,
+   "gr": 5311,
    "sp": [
-    32093,
     32215,
     32306,
     32490,
@@ -17084,7 +17011,8 @@
     37518,
     37740,
     38015,
-    38282
+    38282,
+    38424
    ]
   },
   {
@@ -17108,11 +17036,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 21849,
-   "fk": 3052,
-   "gr": 1486,
+   "st": 21862,
+   "fk": 3058,
+   "gr": 1467,
    "sp": [
-    20101,
     20149,
     20174,
     20223,
@@ -17141,7 +17068,8 @@
     21652,
     21707,
     21778,
-    21849
+    21849,
+    21862
    ]
   },
   {
@@ -17158,16 +17086,15 @@
    "also": [],
    "kind": "tool",
    "company": "",
-   "ts": "2026-12-25T10:31:56Z",
+   "ts": "2026-12-25T22:06:38Z",
    "fs": "2026-11-17T20:57:42.781Z",
    "tags": [],
    "sub": "skill",
    "lg": "Rust",
-   "st": 18367,
-   "fk": 1544,
-   "gr": 785,
+   "st": 18379,
+   "fk": 1545,
+   "gr": 775,
    "sp": [
-    17407,
     17431,
     17446,
     17475,
@@ -17196,7 +17123,8 @@
     18278,
     18309,
     18346,
-    18367
+    18367,
+    18379
    ]
   },
   {
@@ -17221,11 +17149,10 @@
    ],
    "sub": "skill",
    "lg": "JavaScript",
-   "st": 14096,
+   "st": 14109,
    "fk": 1757,
-   "gr": 778,
+   "gr": 776,
    "sp": [
-    13207,
     13229,
     13239,
     13258,
@@ -17254,7 +17181,8 @@
     14003,
     14035,
     14072,
-    14096
+    14096,
+    14109
    ]
   },
   {
@@ -17278,11 +17206,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 13331,
-   "fk": 3260,
-   "gr": 685,
+   "st": 13350,
+   "fk": 3264,
+   "gr": 688,
    "sp": [
-    12512,
     12541,
     12558,
     12582,
@@ -17311,7 +17238,8 @@
     13230,
     13259,
     13299,
-    13331
+    13331,
+    13350
    ]
   },
   {
@@ -17335,11 +17263,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 12953,
-   "fk": 2371,
-   "gr": 351,
+   "st": 12966,
+   "fk": 2375,
+   "gr": 359,
    "sp": [
-    12540,
     12555,
     12560,
     12570,
@@ -17368,7 +17295,8 @@
     12904,
     12923,
     12940,
-    12953
+    12953,
+    12966
    ]
   },
   {
@@ -17390,11 +17318,10 @@
    "tags": [],
    "sub": "skill",
    "lg": "TypeScript",
-   "st": 12815,
-   "fk": 797,
-   "gr": 7807,
+   "st": 12907,
+   "fk": 801,
+   "gr": 7711,
    "sp": [
-    3596,
     3870,
     4010,
     4280,
@@ -17423,64 +17350,8 @@
     12301,
     12478,
     12663,
-    12815
-   ]
-  },
-  {
-   "id": "4752c93b3b",
-   "title": "gary23w/f-ck_data_brokers",
-   "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "source": "GitHub: أدوات",
-   "country": "",
-   "region": "dev",
-   "cat": "المصادر المفتوحة",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "tool",
-   "company": "",
-   "ts": "2026-12-25T15:34:12Z",
-   "fs": "2026-11-29T10:27:16.322Z",
-   "tags": [
-    "المصادر المفتوحة"
-   ],
-   "sub": "library",
-   "lg": "Python",
-   "st": 11824,
-   "fk": 867,
-   "gr": 1002,
-   "sp": [
-    10598,
-    10639,
-    10683,
-    10709,
-    10778,
-    10822,
-    10853,
-    10872,
-    10898,
-    10936,
-    10978,
-    11006,
-    11028,
-    11091,
-    11179,
-    11237,
-    11267,
-    11324,
-    11371,
-    11402,
-    11439,
-    11496,
-    11537,
-    11560,
-    11603,
-    11667,
-    11707,
-    11742,
-    11789,
-    11824
+    12815,
+    12907
    ]
   },
   {
@@ -17505,11 +17376,10 @@
    ],
    "sub": "skill",
    "lg": "TypeScript",
-   "st": 11125,
-   "fk": 677,
-   "gr": 5151,
+   "st": 11158,
+   "fk": 680,
+   "gr": 5083,
    "sp": [
-    4321,
     4634,
     4762,
     5116,
@@ -17538,7 +17408,8 @@
     10580,
     10725,
     11006,
-    11125
+    11125,
+    11158
    ]
   },
   {
@@ -17560,10 +17431,9 @@
    "tags": [],
    "sub": "agent",
    "lg": "JavaScript",
-   "st": 9415,
-   "fk": 926,
+   "st": 9427,
+   "fk": 927,
    "sp": [
-    8352,
     8373,
     8385,
     8417,
@@ -17592,7 +17462,8 @@
     9290,
     9326,
     9372,
-    9415
+    9415,
+    9427
    ]
   },
   {
@@ -17614,11 +17485,10 @@
    "tags": [],
    "sub": "skill",
    "lg": "JavaScript",
-   "st": 9105,
+   "st": 9108,
    "fk": 889,
-   "gr": 206,
+   "gr": 202,
    "sp": [
-    8870,
     8874,
     8876,
     8880,
@@ -17647,7 +17517,8 @@
     9053,
     9069,
     9090,
-    9105
+    9105,
+    9108
    ]
   },
   {
@@ -17669,11 +17540,10 @@
    "tags": [],
    "sub": "skill",
    "lg": "Rust",
-   "st": 8284,
+   "st": 8293,
    "fk": 666,
-   "gr": 339,
+   "gr": 338,
    "sp": [
-    7869,
     7883,
     7891,
     7901,
@@ -17702,7 +17572,8 @@
     8236,
     8249,
     8270,
-    8284
+    8284,
+    8293
    ]
   },
   {
@@ -17719,18 +17590,17 @@
    "also": [],
    "kind": "tool",
    "company": "Anthropic",
-   "ts": "2026-12-25T17:14:00Z",
+   "ts": "2026-12-25T22:50:58Z",
    "fs": "2026-11-27T12:25:57.275Z",
    "tags": [
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
    "lg": "TypeScript",
-   "st": 7736,
+   "st": 7740,
    "fk": 1154,
-   "gr": 474,
+   "gr": 475,
    "sp": [
-    7192,
     7203,
     7206,
     7218,
@@ -17759,7 +17629,8 @@
     7635,
     7681,
     7718,
-    7736
+    7736,
+    7740
    ]
   },
   {
@@ -17783,11 +17654,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 7536,
-   "fk": 656,
-   "gr": 717,
+   "st": 7554,
+   "fk": 660,
+   "gr": 722,
    "sp": [
-    6703,
     6715,
     6724,
     6752,
@@ -17816,7 +17686,8 @@
     7382,
     7427,
     7491,
-    7536
+    7536,
+    7554
    ]
   },
   {
@@ -17840,11 +17711,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 7117,
-   "fk": 944,
-   "gr": 267,
+   "st": 7129,
+   "fk": 945,
+   "gr": 274,
    "sp": [
-    6792,
     6803,
     6808,
     6813,
@@ -17873,7 +17743,8 @@
     7086,
     7094,
     7101,
-    7117
+    7117,
+    7129
    ]
   },
   {
@@ -17900,9 +17771,8 @@
    "lg": "JavaScript",
    "st": 7111,
    "fk": 489,
-   "gr": 71,
+   "gr": 69,
    "sp": [
-    7026,
     7026,
     7027,
     7030,
@@ -17931,6 +17801,7 @@
     7101,
     7105,
     7109,
+    7111,
     7111
    ]
   },
@@ -17948,18 +17819,17 @@
    "also": [],
    "kind": "tool",
    "company": "Apple",
-   "ts": "2026-12-25T17:36:24Z",
+   "ts": "2026-12-25T21:53:38Z",
    "fs": "2026-11-16T19:38:10.482Z",
    "tags": [
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
    "lg": "TypeScript",
-   "st": 6557,
+   "st": 6559,
    "fk": 511,
-   "gr": 123,
+   "gr": 120,
    "sp": [
-    6421,
     6422,
     6422,
     6424,
@@ -17988,7 +17858,8 @@
     6548,
     6550,
     6553,
-    6557
+    6557,
+    6559
    ]
   },
   {
@@ -18012,11 +17883,10 @@
    ],
    "sub": "skill",
    "lg": "HTML",
-   "st": 6417,
-   "fk": 1015,
-   "gr": 2536,
+   "st": 6456,
+   "fk": 1021,
+   "gr": 2525,
    "sp": [
-    3520,
     3588,
     3619,
     3692,
@@ -18045,7 +17915,8 @@
     6170,
     6233,
     6332,
-    6417
+    6417,
+    6456
    ]
   },
   {
@@ -18069,11 +17940,10 @@
    ],
    "sub": "library",
    "lg": "Rust",
-   "st": 6332,
-   "fk": 719,
-   "gr": 2439,
+   "st": 6357,
+   "fk": 723,
+   "gr": 2392,
    "sp": [
-    2971,
     3186,
     3302,
     3514,
@@ -18102,7 +17972,8 @@
     6125,
     6179,
     6275,
-    6332
+    6332,
+    6357
    ]
   },
   {
@@ -18119,7 +17990,7 @@
    "also": [],
    "kind": "tool",
    "company": "",
-   "ts": "2026-12-25T19:32:45Z",
+   "ts": "2026-12-26T00:01:25Z",
    "fs": "2026-12-16T06:34:59.234Z",
    "tags": [
     "المصادر المفتوحة",
@@ -18128,9 +17999,9 @@
    ],
    "sub": "agent",
    "lg": "TypeScript",
-   "st": 5761,
-   "fk": 131,
-   "gr": 3562,
+   "st": 5783,
+   "fk": 132,
+   "gr": 3571,
    "sp": [
     982,
     1349,
@@ -18158,7 +18029,8 @@
     4600,
     4836,
     5325,
-    5761
+    5761,
+    5783
    ]
   },
   {
@@ -18175,18 +18047,17 @@
    "also": [],
    "kind": "tool",
    "company": "",
-   "ts": "2026-12-25T10:33:33Z",
+   "ts": "2026-12-25T22:27:33Z",
    "fs": "2026-12-03T18:14:04.470Z",
    "tags": [
     "الذكاء الاصطناعي"
    ],
    "sub": "skill",
    "lg": "JavaScript",
-   "st": 5238,
-   "fk": 448,
-   "gr": 607,
+   "st": 5243,
+   "fk": 450,
+   "gr": 598,
    "sp": [
-    4549,
     4560,
     4573,
     4588,
@@ -18215,7 +18086,8 @@
     5198,
     5207,
     5224,
-    5238
+    5238,
+    5243
    ]
   },
   {
@@ -18241,10 +18113,9 @@
    "sub": "skill",
    "lg": "Python",
    "st": 4860,
-   "fk": 287,
-   "gr": 123,
+   "fk": 288,
+   "gr": 122,
    "sp": [
-    4717,
     4719,
     4721,
     4728,
@@ -18273,6 +18144,7 @@
     4845,
     4850,
     4856,
+    4860,
     4860
    ]
   },
@@ -18298,11 +18170,10 @@
    ],
    "sub": "library",
    "lg": "TypeScript",
-   "st": 4343,
+   "st": 4348,
    "fk": 273,
-   "gr": 643,
+   "gr": 623,
    "sp": [
-    3527,
     3538,
     3547,
     3583,
@@ -18331,7 +18202,8 @@
     4291,
     4302,
     4314,
-    4343
+    4343,
+    4348
    ]
   },
   {
@@ -18355,11 +18227,10 @@
    ],
    "sub": "skill",
    "lg": "JavaScript",
-   "st": 4333,
+   "st": 4337,
    "fk": 454,
-   "gr": 220,
+   "gr": 218,
    "sp": [
-    4069,
     4079,
     4083,
     4086,
@@ -18388,64 +18259,8 @@
     4304,
     4310,
     4318,
-    4333
-   ]
-  },
-  {
-   "id": "850d936254",
-   "title": "zhuyansen/awesome-claude-video-skills",
-   "summary": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
-   "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
-   "source": "GitHub: مهارات",
-   "country": "",
-   "region": "dev",
-   "cat": "المصادر المفتوحة",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "tool",
-   "company": "Anthropic",
-   "ts": "2026-12-25T15:03:53Z",
-   "fs": "2026-11-16T20:06:25.340Z",
-   "tags": [
-    "المصادر المفتوحة",
-    "الذكاء الاصطناعي"
-   ],
-   "sub": "skill",
-   "st": 4275,
-   "fk": 425,
-   "gr": 236,
-   "sp": [
-    3998,
-    4005,
-    4008,
-    4015,
-    4030,
-    4039,
-    4044,
-    4049,
-    4058,
-    4066,
-    4077,
-    4079,
-    4083,
-    4092,
-    4112,
-    4120,
-    4129,
-    4140,
-    4147,
-    4158,
-    4171,
-    4190,
-    4200,
-    4202,
-    4215,
-    4235,
-    4243,
-    4250,
-    4265,
-    4275
+    4333,
+    4337
    ]
   },
   {
@@ -18462,16 +18277,15 @@
    "also": [],
    "kind": "tool",
    "company": "",
-   "ts": "2026-12-25T12:45:43Z",
+   "ts": "2026-12-25T21:11:54Z",
    "fs": "2026-11-16T20:06:25.340Z",
    "tags": [],
    "sub": "skill",
    "lg": "Python",
-   "st": 4246,
+   "st": 4249,
    "fk": 621,
-   "gr": 51,
+   "gr": 50,
    "sp": [
-    4225,
     4226,
     4226,
     4186,
@@ -18500,7 +18314,60 @@
     4231,
     4236,
     4240,
-    4246
+    4246,
+    4249
+   ]
+  },
+  {
+   "id": "3a0fd8d530",
+   "title": "Bndrwe/bob",
+   "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+   "url": "https://github.com/Bndrwe/bob",
+   "source": "GitHub: وكلاء",
+   "country": "",
+   "region": "dev",
+   "cat": "وكلاء الذكاء الاصطناعي",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "tool",
+   "company": "",
+   "ts": "2026-12-24T16:53:00Z",
+   "fs": "2026-12-20T01:04:05.136Z",
+   "tags": [
+    "وكلاء الذكاء الاصطناعي",
+    "الذكاء الاصطناعي"
+   ],
+   "sub": "agent",
+   "lg": "Python",
+   "st": 4074,
+   "fk": 371,
+   "gr": 2834,
+   "sp": [
+    1240,
+    1568,
+    2005,
+    2241,
+    2339,
+    2414,
+    2587,
+    2766,
+    2825,
+    2915,
+    2980,
+    3032,
+    3078,
+    3296,
+    3386,
+    3466,
+    3544,
+    3667,
+    3796,
+    3826,
+    3908,
+    3998,
+    4049,
+    4074
    ]
   },
   {
@@ -18522,9 +18389,9 @@
    "tags": [],
    "sub": "skill",
    "lg": "TypeScript",
-   "st": 4062,
-   "fk": 472,
-   "gr": 1384,
+   "st": 4064,
+   "fk": 473,
+   "gr": 1185,
    "sp": [
     1519,
     2265,
@@ -18552,58 +18419,8 @@
     4025,
     4040,
     4054,
-    4062
-   ]
-  },
-  {
-   "id": "3a0fd8d530",
-   "title": "Bndrwe/bob",
-   "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-   "url": "https://github.com/Bndrwe/bob",
-   "source": "GitHub: وكلاء",
-   "country": "",
-   "region": "dev",
-   "cat": "وكلاء الذكاء الاصطناعي",
-   "level": 2,
-   "n": 1,
-   "also": [],
-   "kind": "tool",
-   "company": "",
-   "ts": "2026-12-24T16:53:00Z",
-   "fs": "2026-12-20T01:04:05.136Z",
-   "tags": [
-    "وكلاء الذكاء الاصطناعي",
-    "الذكاء الاصطناعي"
-   ],
-   "sub": "agent",
-   "lg": "Python",
-   "st": 4049,
-   "fk": 371,
-   "gr": 2809,
-   "sp": [
-    1240,
-    1568,
-    2005,
-    2241,
-    2339,
-    2414,
-    2587,
-    2766,
-    2825,
-    2915,
-    2980,
-    3032,
-    3078,
-    3296,
-    3386,
-    3466,
-    3544,
-    3667,
-    3796,
-    3826,
-    3908,
-    3998,
-    4049
+    4062,
+    4064
    ]
   },
   {
@@ -18627,11 +18444,10 @@
    ],
    "sub": "skill",
    "lg": "HTML",
-   "st": 3911,
-   "fk": 588,
+   "st": 3925,
+   "fk": 592,
    "gr": 649,
    "sp": [
-    3163,
     3178,
     3186,
     3206,
@@ -18660,7 +18476,8 @@
     3818,
     3841,
     3873,
-    3911
+    3911,
+    3925
    ]
   },
   {
@@ -18684,11 +18501,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 3880,
+   "st": 3883,
    "fk": 107,
-   "gr": 169,
+   "gr": 166,
    "sp": [
-    3694,
     3698,
     3702,
     3702,
@@ -18717,7 +18533,8 @@
     3830,
     3870,
     3875,
-    3880
+    3880,
+    3883
    ]
   },
   {
@@ -18739,11 +18556,10 @@
    "tags": [],
    "sub": "skill",
    "lg": "JavaScript",
-   "st": 3868,
+   "st": 3869,
    "fk": 404,
    "gr": 80,
    "sp": [
-    3773,
     3775,
     3775,
     3777,
@@ -18772,7 +18588,8 @@
     3853,
     3857,
     3864,
-    3868
+    3868,
+    3869
    ]
   },
   {
@@ -18789,7 +18606,7 @@
    "also": [],
    "kind": "tool",
    "company": "Anthropic",
-   "ts": "2026-12-22T00:00:51Z",
+   "ts": "2026-12-25T21:29:26Z",
    "fs": "2026-11-16T20:06:25.340Z",
    "tags": [
     "الذكاء الاصطناعي"
@@ -18800,7 +18617,6 @@
    "fk": 428,
    "gr": 136,
    "sp": [
-    3571,
     3574,
     3576,
     3581,
@@ -18829,6 +18645,7 @@
     3717,
     3722,
     3728,
+    3729,
     3729
    ]
   },
@@ -18853,11 +18670,10 @@
    ],
    "sub": "skill",
    "lg": "JavaScript",
-   "st": 3434,
-   "fk": 448,
-   "gr": 145,
+   "st": 3444,
+   "fk": 449,
+   "gr": 153,
    "sp": [
-    3261,
     3265,
     3269,
     3271,
@@ -18886,7 +18702,8 @@
     3417,
     3421,
     3432,
-    3434
+    3434,
+    3444
    ]
   },
   {
@@ -18912,7 +18729,6 @@
    "fk": 189,
    "gr": 46,
    "sp": [
-    3330,
     3331,
     3333,
     3336,
@@ -18941,6 +18757,7 @@
     3383,
     3384,
     3386,
+    3388,
     3388
    ]
   },
@@ -18958,14 +18775,14 @@
    "also": [],
    "kind": "tool",
    "company": "",
-   "ts": "2026-12-25T19:25:51Z",
+   "ts": "2026-12-25T22:57:27Z",
    "fs": "2026-12-21T19:00:14.623Z",
    "tags": [],
    "sub": "agent",
    "lg": "Rust",
-   "st": 3280,
-   "fk": 345,
-   "gr": 822,
+   "st": 3297,
+   "fk": 350,
+   "gr": 839,
    "sp": [
     2458,
     2546,
@@ -18982,7 +18799,8 @@
     3185,
     3218,
     3255,
-    3280
+    3280,
+    3297
    ]
   },
   {
@@ -19004,10 +18822,9 @@
    "tags": [],
    "sub": "agent",
    "lg": "Python",
-   "st": 2982,
-   "fk": 219,
+   "st": 3030,
+   "fk": 220,
    "sp": [
-    1469,
     1478,
     1479,
     1490,
@@ -19036,7 +18853,8 @@
     2480,
     2646,
     2867,
-    2982
+    2982,
+    3030
    ]
   },
   {
@@ -19058,16 +18876,17 @@
    "tags": [],
    "sub": "skill",
    "lg": "HTML",
-   "st": 2944,
-   "fk": 334,
-   "gr": 196,
+   "st": 3009,
+   "fk": 336,
+   "gr": 261,
    "sp": [
     2748,
     2770,
     2777,
     2811,
     2887,
-    2944
+    2944,
+    3009
    ]
   },
   {
@@ -19091,10 +18910,9 @@
    ],
    "sub": "agent",
    "lg": "Rust",
-   "st": 2745,
+   "st": 2763,
    "fk": 253,
    "sp": [
-    2193,
     2211,
     2219,
     2231,
@@ -19123,7 +18941,8 @@
     2677,
     2696,
     2727,
-    2745
+    2745,
+    2763
    ]
   },
   {
@@ -19148,11 +18967,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 2741,
+   "st": 2743,
    "fk": 152,
-   "gr": 107,
+   "gr": 83,
    "sp": [
-    2597,
     2606,
     2609,
     2610,
@@ -19181,7 +18999,8 @@
     2734,
     2737,
     2738,
-    2741
+    2741,
+    2743
    ]
   },
   {
@@ -19205,11 +19024,10 @@
    ],
    "sub": "skill",
    "lg": "Python",
-   "st": 2739,
+   "st": 2740,
    "fk": 593,
-   "gr": 347,
+   "gr": 324,
    "sp": [
-    2349,
     2360,
     2368,
     2373,
@@ -19238,7 +19056,102 @@
     2681,
     2728,
     2735,
-    2739
+    2739,
+    2740
+   ]
+  },
+  {
+   "id": "b1e289bcfc",
+   "title": "fengyiqicoder/awesome-fable-5.2",
+   "summary": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
+   "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+   "source": "GitHub: مهارات",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "tool",
+   "company": "Anthropic",
+   "ts": "2026-12-12T01:42:37Z",
+   "fs": "2026-12-14T00:57:44.389Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ],
+   "sub": "skill",
+   "st": 2732,
+   "fk": 175,
+   "gr": 196,
+   "sp": [
+    2536,
+    2560,
+    2583,
+    2601,
+    2609,
+    2611,
+    2617,
+    2626,
+    2628,
+    2629,
+    2638,
+    2640,
+    2641,
+    2647,
+    2649,
+    2652,
+    2688,
+    2696,
+    2696,
+    2698,
+    2702,
+    2708,
+    2708,
+    2710,
+    2732
+   ]
+  },
+  {
+   "id": "46e68725da",
+   "title": "nexu-io/opentv",
+   "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+   "url": "https://github.com/nexu-io/opentv",
+   "source": "GitHub: وكلاء",
+   "country": "",
+   "region": "dev",
+   "cat": "المصادر المفتوحة",
+   "level": 2,
+   "n": 1,
+   "also": [],
+   "kind": "tool",
+   "company": "Anthropic",
+   "ts": "2026-12-25T14:50:55Z",
+   "fs": "2026-12-18T02:22:01.919Z",
+   "tags": [
+    "المصادر المفتوحة",
+    "الذكاء الاصطناعي"
+   ],
+   "sub": "agent",
+   "lg": "TypeScript",
+   "st": 2550,
+   "fk": 502,
+   "gr": 1464,
+   "sp": [
+    1086,
+    1276,
+    1397,
+    1445,
+    1466,
+    1512,
+    1563,
+    1597,
+    1614,
+    1622,
+    1652,
+    1702,
+    1735,
+    1769,
+    2550
    ]
   },
   {
@@ -19258,7 +19171,7 @@
    "ts": "2026-07-23T07:55:24.000Z",
    "fs": "2026-11-16T19:38:10.482Z",
    "tags": [],
-   "st": 17247,
+   "st": 17273,
    "dl": 3746539
   },
   {
@@ -19278,7 +19191,7 @@
    "ts": "2026-12-03T02:45:46.000Z",
    "fs": "2026-12-04T09:44:34.031Z",
    "tags": [],
-   "st": 11708,
+   "st": 11720,
    "dl": 536454
   },
   {
@@ -19300,7 +19213,7 @@
    "tags": [
     "الذكاء الاصطناعي"
    ],
-   "st": 5093,
+   "st": 5098,
    "dl": 210061
   },
   {
@@ -19320,7 +19233,7 @@
    "ts": "2026-12-04T06:23:33.000Z",
    "fs": "2026-12-05T10:45:03.038Z",
    "tags": [],
-   "st": 4985,
+   "st": 4993,
    "dl": 18919426
   },
   {
@@ -19340,7 +19253,7 @@
    "ts": "2026-12-03T04:11:31.000Z",
    "fs": "2026-12-04T09:44:34.031Z",
    "tags": [],
-   "st": 4809,
+   "st": 4813,
    "dl": 44439967
   },
   {
@@ -19360,7 +19273,7 @@
    "ts": "2026-12-16T13:29:19.000Z",
    "fs": "2026-12-17T22:49:31.313Z",
    "tags": [],
-   "st": 2760,
+   "st": 2777,
    "dl": 47052
   },
   {
@@ -19380,7 +19293,7 @@
    "ts": "2026-12-10T21:32:05.000Z",
    "fs": "2026-12-19T13:15:27.271Z",
    "tags": [],
-   "st": 1905,
+   "st": 1924,
    "dl": 64525
   },
   {
@@ -19400,7 +19313,7 @@
    "ts": "2026-12-18T22:33:28.000Z",
    "fs": "2026-12-20T22:26:10.107Z",
    "tags": [],
-   "st": 1094,
+   "st": 1101,
    "dl": 3696798
   },
   {
@@ -19422,7 +19335,7 @@
    "tags": [
     "الذكاء الاصطناعي"
    ],
-   "st": 1084,
+   "st": 1091,
    "dl": 18818
   },
   {
@@ -19442,7 +19355,7 @@
    "ts": "2026-12-14T20:22:01.000Z",
    "fs": "2026-12-19T18:28:08.837Z",
    "tags": [],
-   "st": 1020,
+   "st": 1023,
    "dl": 91089
   },
   {
@@ -19462,7 +19375,7 @@
    "ts": "2026-12-16T02:51:33.000Z",
    "fs": "2026-12-19T06:15:32.030Z",
    "tags": [],
-   "st": 1008,
+   "st": 1018,
    "dl": 467677
   },
   {
@@ -19502,7 +19415,7 @@
    "ts": "2026-12-18T22:10:22.000Z",
    "fs": "2026-12-22T01:28:11.722Z",
    "tags": [],
-   "st": 949,
+   "st": 960,
    "dl": 3129709
   },
   {
@@ -19522,7 +19435,7 @@
    "ts": "2026-12-01T12:44:53.000Z",
    "fs": "2026-12-23T17:21:09.469Z",
    "tags": [],
-   "st": 842,
+   "st": 857,
    "dl": 9103
   },
   {
@@ -19542,7 +19455,7 @@
    "ts": "2026-12-10T21:32:07.000Z",
    "fs": "2026-12-25T13:51:21.692Z",
    "tags": [],
-   "st": 507,
+   "st": 508,
    "dl": 1743989
   },
   {
@@ -19562,37 +19475,15 @@
    "ts": "2026-12-21T21:54:26.000Z",
    "fs": "2026-12-25T19:51:35.539Z",
    "tags": [],
-   "st": 461,
+   "st": 468,
    "dl": 737113
   },
   {
-   "id": "b9b2ff8734",
+   "id": "65a49acef2",
    "title": "llama.cpp",
-   "summary": "opencl : use subgroups for 128-wide max pooling ( #35794 ) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 ieeepyc@163.com Website: https://llama.app Attestations: https://github.com/ggml-org/",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
+   "summary": "opencl : add F32 POOL_1D support ( #35878 )",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13715",
    "source": "إصدارات ggml-org/llama.cpp",
-   "country": "",
-   "region": "dev",
-   "cat": "الذكاء الاصطناعي",
-   "level": 1,
-   "n": 1,
-   "also": [],
-   "kind": "release",
-   "company": "OpenAI",
-   "ts": "2026-12-25T16:09:59.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
-   "tags": [
-    "الذكاء الاصطناعي"
-   ],
-   "prev": "b13711",
-   "ver": "b13712"
-  },
-  {
-   "id": "45e000e1fd",
-   "title": "pytorch",
-   "summary": "[Testcase Refactoring][distributions] Reorganize test_transforms.py (…",
-   "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798217428",
-   "source": "إصدارات pytorch/pytorch",
    "country": "",
    "region": "dev",
    "cat": "البرمجيات والتطبيقات",
@@ -19601,11 +19492,33 @@
    "also": [],
    "kind": "release",
    "company": "",
-   "ts": "2026-12-25T12:49:09.000Z",
-   "fs": "2026-12-25T19:51:35.539Z",
+   "ts": "2026-12-25T23:39:04.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
    "tags": [],
-   "prev": "viable/strict/1798213794",
-   "ver": "viable/strict/1798217428"
+   "prev": "b13714",
+   "ver": "b13715"
+  },
+  {
+   "id": "e88ca4a8ff",
+   "title": "pytorch",
+   "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a 16-layer Llama for training takes 0.8% fewer instructions with this PR alone. T",
+   "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798233649",
+   "source": "إصدارات pytorch/pytorch",
+   "country": "",
+   "region": "dev",
+   "cat": "الذكاء الاصطناعي",
+   "level": 1,
+   "n": 1,
+   "also": [],
+   "kind": "release",
+   "company": "Anthropic",
+   "ts": "2026-12-25T16:58:53.000Z",
+   "fs": "2026-12-26T00:01:54.650Z",
+   "tags": [
+    "الذكاء الاصطناعي"
+   ],
+   "prev": "viable/strict/1798230048: [Inductor] Simplify the padded repeated-cat regression test (#209393)",
+   "ver": "viable/strict/1798233649: [partitioner] Use all_input_nodes when extracting a graph (#211110)"
   },
   {
    "id": "9295a0a963",
